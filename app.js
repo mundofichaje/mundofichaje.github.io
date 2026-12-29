@@ -402,8 +402,19 @@ function idMovimiento(m) {
   // id del esquema nuevo; fallback estable para datos de fase 1 sin id.
   return m.id || slugClub(`${m.jugador}-${m.fecha}`);
 }
+/* Enlaces internos reales a las páginas estáticas SEO que genera
+   generar_paginas.py (/noticia/<id>.html, /en/noticia/<id>.html...):
+   Google indexa cada noticia como página propia y el clic en imagen o
+   titular abre ese artículo (el popunder sigue armado igual, tras
+   consentimiento). Las rutas hash #/noticia/<id> y #/club/<slug> se
+   mantienen para enlaces antiguos ya compartidos. */
 function enlaceNoticia(m) {
-  return "#/noticia/" + encodeURIComponent(idMovimiento(m));
+  return (idioma === "es" ? "noticia/" : idioma + "/noticia/") +
+    encodeURIComponent(idMovimiento(m)) + ".html";
+}
+function enlaceClub(slug) {
+  return (idioma === "es" ? "club/" : idioma + "/club/") +
+    encodeURIComponent(slug) + ".html";
 }
 function articuloDe(m) {
   const traducido = idioma !== "es" && m.articulo_i18n ? m.articulo_i18n[idioma] : null;
@@ -608,7 +619,7 @@ function tarjeta(m) {
   const titular = titularDe(m);
   const enlace = enlaceNoticia(m);
   const vigente = esUltimaHoraVigente(m);
-  // Imagen y titular enlazan al artículo propio (#/noticia/<id>); el clic
+  // Imagen y titular enlazan al artículo estático (noticia/<id>.html); el clic
   // avisa al popunder (consentimiento.js) sin bloquear la navegación.
   // La fuente externa queda pequeña en el pie de la tarjeta.
   return `<article class="tarjeta ${claseEstado(m.estado)}">
@@ -651,15 +662,20 @@ function textoSobre(hex) {
 }
 function botonEscudo(e, esLiga) {
   const etiqueta = esLiga ? t().verLiga(e.nombre) : t().verFicha(e.nombre);
-  return `<button type="button" class="escudo-btn${esLiga ? " escudo-liga" : ""}"
-      data-liga="${esc(e.liga)}" data-buscar="${esc(esLiga ? "" : e.buscar)}" data-slug="${esc(esLiga ? "" : slugClub(e.nombre))}"
-      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">
-    <span class="escudo-disco">
+  const dentro = `<span class="escudo-disco">
       <img src="${esc(e.escudo)}" alt="" loading="lazy" referrerpolicy="no-referrer"
         data-iniciales="${esc(e.iniciales)}" data-color1="${esc(e.color1)}" data-color2="${esc(e.color2)}">
     </span>
-    <span class="escudo-nombre">${esc(e.nombre)}</span>
-  </button>`;
+    <span class="escudo-nombre">${esc(e.nombre)}</span>`;
+  if (!esLiga) {
+    // Equipo: enlace real a su ficha estática (club/<slug>.html), indexable.
+    return `<a class="escudo-btn" href="${esc(enlaceClub(slugClub(e.nombre)))}"
+      data-liga="${esc(e.liga)}" data-buscar="${esc(e.buscar)}" data-slug="${esc(slugClub(e.nombre))}"
+      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</a>`;
+  }
+  return `<button type="button" class="escudo-btn escudo-liga"
+      data-liga="${esc(e.liga)}" data-buscar="" data-slug=""
+      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</button>`;
 }
 function pintarEscudos() {
   const datos = window.ESCUDOS || { ligas: [], equipos: {} };
@@ -691,9 +707,7 @@ function pintarEscudos() {
   rejilla.querySelectorAll(".escudo-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       if (btn.dataset.slug) {
-        // Equipo: abre su ficha (#/club/<slug>); desde ahí, «Ver en el
-        // mercado» vuelve a la portada filtrando por ese club.
-        irA("#/club/" + encodeURIComponent(btn.dataset.slug));
+        // Equipo: es un enlace a su ficha estática; navegación normal.
         return;
       }
       // Liga: selecciona la liga, muestra sus equipos y vuelve a portada.
@@ -714,7 +728,7 @@ function marcarEscudoActivo() {
     const activo = (!!btn.dataset.buscar && btn.dataset.buscar.toLowerCase() === q) ||
       (ruta.tipo === "club" && btn.dataset.slug === ruta.slug);
     btn.classList.toggle("escudo-activo", activo);
-    btn.setAttribute("aria-pressed", activo ? "true" : "false");
+    if (btn.tagName === "BUTTON") btn.setAttribute("aria-pressed", activo ? "true" : "false");
   });
 }
 /* --- Vistas detalle: artículo y ficha de club (hash routing) --- */
@@ -939,7 +953,7 @@ function pintarResumenYCinta() {
     [n("Muy cerca"), t().resumen[2]], [n("Rumor"), t().resumen[3]],
   ].map(([c, r]) => `<div><div class="cifra">${c}</div><div class="rotulo">${esc(r)}</div></div>`).join("");
   $("cintaTexto").innerHTML = movimientos.slice(0, 10)
-    .map((m) => `<span><b>${esc((t().estados[m.estado] || m.estado).toUpperCase())}</b> ${esc(m.jugador)}: ${esc(m.desde)} ➜ ${esc(m.hacia)}</span>`).join("");
+    .map((m) => `<span><a href="${esc(enlaceNoticia(m))}" data-mf-popunder><b>${esc((t().estados[m.estado] || m.estado).toUpperCase())}</b> ${esc(m.jugador)}: ${esc(m.desde)} ➜ ${esc(m.hacia)}</a></span>`).join("");
   const act = new Date(datosMercado.actualizado);
   $("actualizado").textContent = t().actualizado +
     act.toLocaleString(LOCALES[idioma], { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) +
@@ -991,6 +1005,9 @@ async function cargar() {
     rellenarFiltro("filtroEstado", movimientos.map((m) => m.estado));
     rellenarFiltro("filtroLiga", movimientos.map((m) => m.liga));
     rellenarFiltro("filtroTipo", movimientos.map((m) => m.tipo));
+    // Las fichas estáticas enlazan «Ver en el mercado» a /?buscar=<club>.
+    const buscar = new URLSearchParams(window.location.search).get("buscar");
+    if (buscar) $("buscador").value = buscar;
     aplicarIdioma();
   } catch (e) {
     $("error").hidden = false;

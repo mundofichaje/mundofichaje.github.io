@@ -10,11 +10,14 @@ Web estática gratuita del canal **Mundo Fichaje**: rumores, oficiales, altas, b
 - `escudos.js` — escudos 2026-27 de las 5 ligas y sus 96 equipos (URLs de Wikipedia/Wikimedia, iniciales y colores de fallback, nombre de búsqueda en los datos).
 - `consentimiento.js` — banner de consentimiento de cookies y carga de la publicidad: ningún script de Adsterra se inyecta hasta que el visitante acepta (elección en `localStorage`, cambiable desde «Configurar cookies» en el pie).
 - `data/movimientos.json` — **los datos**. Es el único archivo que cambia en cada actualización.
-- `actualizar_datos.py` — validador del JSON antes de publicar.
+- `actualizar_datos.py` — validador del JSON y de las páginas estáticas antes de publicar.
+- `generar_paginas.py` — generador SEO: páginas estáticas por noticia y club en los 7 idiomas, `sitemap.xml` y `robots.txt` (ver sección SEO).
+- `estatico.js` — script mínimo de las páginas estáticas (idioma + caducidad del cartel ÚLTIMA HORA); el texto no depende de JS.
+- `noticia/`, `club/`, `en/`, `fr/`, `de/`, `ca/`, `it/`, `zh/` — páginas generadas; no editar a mano, se regeneran desde los datos.
 
 ## Cómo se actualiza (automático)
 
-La actualización la hace **Muse por cron** (mañana y tarde): busca las novedades del mercado, verifica cada movimiento en su fuente y reescribe `data/movimientos.json` con el mismo formato, actualizando el campo `actualizado`. Después valida con `python3 actualizar_datos.py` y sube el cambio al repositorio; GitHub Pages republica solo en 1-2 minutos. Jose no tiene que tocar nada.
+La actualización la hace **Muse por cron** en las rondas automáticas diurnas: busca las novedades del mercado, verifica cada movimiento en su fuente y reescribe `data/movimientos.json` con el mismo formato, actualizando el campo `actualizado`. Después, **siempre en este orden**: `python3 generar_paginas.py` (regenera páginas estáticas SEO + sitemap + robots), `python3 actualizar_datos.py` (valida datos y que exista página por cada noticia/club; `--sin-paginas` valida solo los datos antes de generar) y publicación del snapshot de texto a GitHub; GitHub Pages republica solo en 1-2 minutos. Jose no tiene que tocar nada.
 
 Reglas de datos:
 
@@ -115,3 +118,29 @@ Jose exige imágenes completamente nítidas. Norma:
 - Comprobar las dimensiones reales del original en Commons (`foto_ancho`/`foto_alto`, y `foto_ancho2` en dípticos) antes de publicar. Objetivo: original de **1200 px o más** de ancho. Nada de escalar artificialmente una imagen pequeña para fingir calidad.
 - Si no existe foto libre mayor, se usa la mayor disponible y se marca `foto_limitada: true` en el item para que conste; el validador rechaza originales de menos de 1000 px sin esa marca.
 - La copia local (`foto`, en `img-data.js` o SVG díptico) queda solo como respaldo si Commons no responde.
+
+
+## SEO: páginas estáticas por noticia y club (2026-12-29)
+
+Jose preguntó si la web aparece en Google al buscar una noticia. No aparecía: `site:mundofichaje.github.io` sin resultados, sin `robots.txt` ni `sitemap.xml`, y los artículos vivían en hash routing (`#/noticia/<id>`), que Google no indexa como páginas separadas. Solución: `generar_paginas.py` convierte los datos existentes en HTML estático indexable, sin tocar la experiencia de la portada.
+
+### Qué se genera
+
+- **Noticia por idioma:** `/noticia/<id>.html` (español) y `/en/noticia/<id>.html`, `/fr/…`, `/de/…`, `/ca/…`, `/it/…`, `/zh/…` — 37 noticias × 7 = 259 páginas. Contenido completo en el HTML servido (titular, entradilla, cuerpo entero, foto nítida de Commons con alt y crédito, banda origen→destino con enlaces a las fichas de club, estado, fecha, fuente enlazada, noticias relacionadas), sin depender de JS para el texto. Title y meta description propios por noticia e idioma, canonical a sí misma, hreflang entre las 7 versiones + `x-default` al español, Open Graph/Twitter con la foto y JSON-LD `NewsArticle` (headline, datePublished/dateModified, image, author/publisher Mundo Fichaje).
+- **Club por idioma:** `/club/<slug>.html` y equivalentes — 96 clubes × 7 = 672 páginas con ficha (fundación, estadio, aforo, ciudad, país), escudo, intro con esos datos y secciones vivas (noticias, altas, bajas, lesionados) enlazando a las noticias estáticas; JSON-LD `SportsTeam`.
+- **`sitemap.xml`** con las 934 URLs (portada, privacidad, cookies, noticias y clubes) y `lastmod` desde los datos; **`robots.txt`** permitiendo todo y apuntando al sitemap; `logo.svg` para el publisher de los datos estructurados.
+- **Enlaces internos reales:** imagen, titular, «Leer la noticia» y cinta de última hora de la portada enlazan a la página estática en el idioma elegido (el clic sigue abriendo el artículo y el Popunder sigue armado tras consentimiento, máximo una vez por sesión); el escudo de equipo enlaza a su ficha estática; las fichas (SPA y estáticas) enlazan a las noticias estáticas; la portada lleva además una lista `<noscript>` con todas las noticias y clubes para rastreadores sin JS. Las rutas hash `#/noticia/<id>` y `#/club/<slug>` siguen funcionando para enlaces antiguos ya compartidos.
+- Las páginas estáticas llevan cabecera con vuelta a portada, selector de idioma (enlaces a las 7 versiones; guardan `mf-idioma`), tema claro, cartel ÚLTIMA HORA parpadeante que caduca a las 6 horas también en estático (`estatico.js`) y los mismos huecos Adsterra con consentimiento previo (banner cabecera/pie + nativo dentro del artículo/ficha; ningún script se carga sin aceptar).
+
+### Flujo obligatorio tras cambiar datos
+
+1. Editar `data/movimientos.json` (sustituir, no acumular; mismo `id` = misma URL).
+2. `python3 generar_paginas.py` — regenera páginas, sitemap, robots y la lista noscript; borra en local las páginas de historias/clubes que ya no estén.
+3. `python3 actualizar_datos.py` — rechaza publicar si falta la página de alguna noticia/club en algún idioma o si el sitemap no la lista.
+4. Publicar el snapshot de texto a `mundofichaje/mundofichaje.github.io` (sin workflows ni JPG binarios). El snapshot completo ronda los 14,2 MiB / 956 archivos: por debajo del límite documentado del conector (2.000 archivos / 16 MiB), pero el intento de subirlo de una vez el 2026-12-29 devolvió `HTTP 413 request body too large` (el cuerpo JSON escapa el contenido y engorda), así que hay que publicarlo en varios snapshots de ~3 MiB: primero las páginas generadas por idiomas (es+en, fr+de, ca+it, zh) y al final el núcleo (index/app/styles/datos/sitemap/robots), para que la web en vivo nunca enlace a un 404. Cada snapshot pide su tarjeta de aprobación a Jose. En rondas normales basta subir los archivos cambiados (datos, páginas afectadas, sitemap, index). Ojo: el snapshot no puede borrar archivos remotos; si una historia se retira, su página deja de estar en el sitemap pero hay que borrarla a mano en GitHub para que desaparezca del todo.
+
+Para añadir un idioma en el futuro: añadirlo a `IDIOMAS`/`UI`/`MESES`/`PAISES` de `generar_paginas.py`, traducir `articulo_i18n`/`detalle_i18n` y el diccionario `I18N` de `app.js`. Si se compra dominio propio, cambiar `BASE` en `generar_paginas.py` (y canonical/sitemap de `index.html`) y regenerar.
+
+### Pendiente de Jose: Google Search Console
+
+La web ya es rastreable e indexable, pero para acelerar y medir hace falta que **Jose dé de alta `mundofichaje.github.io` en Google Search Console con su cuenta de Google y envíe el sitemap** `https://mundofichaje.github.io/sitemap.xml` (Muse no entra en su cuenta ni pide contraseñas). Aun así, la indexación tarda días y competir con medios grandes por búsquedas tipo «fichaje X» es difícil al principio: el tráfico inicial vendrá de YouTube y de búsquedas de marca y long-tail (jugador + club destino), que es justo lo que estas páginas capturan.

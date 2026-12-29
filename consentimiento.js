@@ -55,6 +55,12 @@
     zh: { aria: "Cookie 同意", antes: "我们使用 Adsterra 的第三方 Cookie 来展示广告。只有在你接受时才会加载；如果拒绝，你仍可正常阅读。更多信息见", enlace: "Cookie 政策", aceptar: "接受", rechazar: "拒绝", publicidad: "广告" }
   };
   function idiomaActual() {
+    // En las páginas estáticas SEO manda el idioma de la propia página
+    // (<html lang data-mf-static>), no el guardado de la portada.
+    var estatico = document.documentElement.getAttribute("data-mf-static");
+    if (estatico && TEXTOS[document.documentElement.lang]) {
+      return document.documentElement.lang;
+    }
     try {
       var guardado = window.localStorage.getItem("mf-idioma");
       if (TEXTOS[guardado]) return guardado;
@@ -245,7 +251,7 @@
     nodoTexto = document.createTextNode(textos.antes);
     texto.appendChild(nodoTexto);
     var enlace = document.createElement("a");
-    enlace.href = "cookies.html";
+    enlace.href = "/cookies.html";
     enlace.textContent = textos.enlace;
     enlaceCookies = enlace;
     texto.appendChild(enlace);

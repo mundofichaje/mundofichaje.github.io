@@ -1,14 +1,22 @@
 #!/usr/bin/env python3
 """Valida data/movimientos.json antes de publicar.
 
-Procedimiento de actualización (lo ejecuta Muse por cron, mañana y tarde):
+Procedimiento de actualización (rondas automáticas de Muse, ver README):
 1. Buscar novedades del mercado (oficiales, muy cerca, rumores, lesiones
    relevantes) en medios deportivos y anuncios de clubes.
 2. Reescribir data/movimientos.json manteniendo el formato y actualizando
    el campo "actualizado". Cada movimiento con fuente y URL verificadas,
    artículo propio (titular, entradilla, cuerpo) y sus traducciones.
-3. Ejecutar este script: si pasa, subir el cambio a GitHub (rama main) y
-   GitHub Pages republica la web automáticamente.
+   (Opcional, para comprobar solo los datos antes de generar:
+   python3 actualizar_datos.py --sin-paginas)
+3. Ejecutar python3 generar_paginas.py: regenera las páginas estáticas
+   SEO (noticia/<id>.html y club/<slug>.html en los 7 idiomas),
+   sitemap.xml y robots.txt. SIN este paso, una noticia nueva no tiene
+   página propia y Google no puede indexarla.
+4. Ejecutar este script (sin --sin-paginas): valida los datos Y que exista
+   página estática por cada noticia y club, y que el sitemap las liste.
+   Si pasa, publicar el snapshot de texto a GitHub (rama main); GitHub
+   Pages republica la web automáticamente.
 
 Regla SUSTITUIR, NO ACUMULAR: cada historia/personaje/rumor vive una sola
 vez en los datos. Cuando una historia se mueve (cambia el estado, el club
@@ -166,6 +174,48 @@ def main() -> int:
                                "(objetivo 1200px+) o marcar la limitacion")
         if m.get("foto") and not (RUTA.parent.parent / m["foto"]).exists():
             errores.append(f"Movimiento {i}: no existe el archivo {m['foto']}")
+    # Páginas estáticas SEO: una por noticia y club en los 7 idiomas, todas
+    # en el sitemap, y robots.txt apuntando al sitemap. Si falta alguna,
+    # casi seguro que no se ejecutó generar_paginas.py tras tocar los datos.
+    if "--sin-paginas" not in sys.argv:
+        raiz = RUTA.parent.parent
+        idiomas = ["es", "en", "fr", "de", "ca", "it", "zh"]
+        sitemap = raiz / "sitemap.xml"
+        texto_sitemap = sitemap.read_text(encoding="utf-8") if sitemap.exists() else ""
+        if not texto_sitemap:
+            errores.append("Falta sitemap.xml: ejecutar python3 generar_paginas.py")
+        robots = raiz / "robots.txt"
+        if not robots.exists() or "Sitemap: https://mundofichaje.github.io/sitemap.xml" \
+                not in robots.read_text(encoding="utf-8"):
+            errores.append("robots.txt debe permitir el rastreo y apuntar al sitemap "
+                           "(lo genera generar_paginas.py)")
+        for nombre in ("generar_paginas.py", "estatico.js", "logo.svg"):
+            if not (raiz / nombre).exists():
+                errores.append(f"Falta {nombre} (SEO estático)")
+        faltan = []
+        for m in movimientos:
+            for idioma in idiomas:
+                prefijo = "" if idioma == "es" else idioma + "/"
+                ruta = raiz / prefijo / "noticia" / f"{m.get('id')}.html"
+                url = f"https://mundofichaje.github.io/{prefijo}noticia/{m.get('id')}.html"
+                if not ruta.exists() or ruta.stat().st_size == 0:
+                    faltan.append(str(ruta.relative_to(raiz)))
+                elif url not in texto_sitemap:
+                    errores.append(f"sitemap.xml no lista {url}: regenerar páginas")
+        clubes_js = (raiz / "clubes.js").read_text(encoding="utf-8")
+        slugs_club = re.findall(r'"slug": "([^"]+)"', clubes_js)
+        for slug_club in slugs_club:
+            for idioma in idiomas:
+                prefijo = "" if idioma == "es" else idioma + "/"
+                ruta = raiz / prefijo / "club" / f"{slug_club}.html"
+                url = f"https://mundofichaje.github.io/{prefijo}club/{slug_club}.html"
+                if not ruta.exists() or ruta.stat().st_size == 0:
+                    faltan.append(str(ruta.relative_to(raiz)))
+                elif url not in texto_sitemap:
+                    errores.append(f"sitemap.xml no lista {url}: regenerar páginas")
+        if faltan:
+            errores.append(f"Faltan {len(faltan)} páginas estáticas (p. ej. {faltan[0]}): "
+                           "ejecutar python3 generar_paginas.py antes de publicar")
     if errores:
         print("JSON NO válido:")
         print("\n".join("- " + e for e in errores))

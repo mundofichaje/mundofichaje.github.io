@@ -334,3 +334,28 @@ body{background:#fbfbf9;color:var(--texto)}
 .diptico img:first-child{border-right:2px solid #fff}
 .foto-articulo .diptico{position:relative;aspect-ratio:16/9}
 .foto-articulo>img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+
+/* --- Páginas estáticas SEO (noticia/club, generar_paginas.py) ---
+   Mismo tema claro y mismas clases de artículo/ficha que la SPA; solo se
+   añaden cabecera de idiomas, migas, relacionadas y enlaces-boton. */
+.idiomas-estaticos{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.idiomas-estaticos a{color:#3a3e47;text-decoration:none;font-weight:700;font-size:.85rem;padding:5px 10px;border:1px solid var(--borde);border-radius:999px;background:#fff}
+.idiomas-estaticos a:hover{border-color:var(--rojo);color:var(--rojo2)}
+.idiomas-estaticos a.idioma-activo{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.migas{color:var(--suave);font-size:.9rem;margin-bottom:14px}
+.migas a{color:var(--rojo2);font-weight:700;text-decoration:none}
+.migas a:hover{text-decoration:underline}
+.boton-volver-enlace{display:inline-block;text-decoration:none}
+.articulo h1{font-size:clamp(1.6rem,4.5vw,2.4rem);font-weight:900;line-height:1.15;margin:14px 0 10px}
+.ficha-club h1{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;line-height:1.1}
+.club-intro{color:#26292f;font-size:1.02rem;line-height:1.65;margin-top:18px}
+.club-seccion h2{font-size:1.15rem;font-weight:900;text-transform:uppercase;letter-spacing:1px;border-left:4px solid var(--rojo);padding-left:10px;margin-bottom:12px}
+.relacionadas{margin-top:34px}
+.relacionadas h2{font-size:1.15rem;font-weight:900;text-transform:uppercase;letter-spacing:1px;border-left:4px solid var(--rojo);padding-left:10px;margin-bottom:12px}
+.enlace-club{color:inherit;text-decoration:none}
+.enlace-club:hover{color:var(--rojo2);text-decoration:underline}
+a.escudo-btn{text-decoration:none}
+.cinta-texto a{color:inherit;text-decoration:none}
+.cinta-texto a:hover{text-decoration:underline}
+.boton-mercado-enlace{display:inline-block;text-decoration:none}
+@media(max-width:560px){.idiomas-estaticos a{padding:4px 8px;font-size:.8rem}}

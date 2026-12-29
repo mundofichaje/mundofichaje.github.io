@@ -31,7 +31,7 @@ Dirección pública: **https://mundofichaje.github.io/** (organización `mundofi
 2. En el repositorio: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / (root)** y guardar.
 3. En 1-2 minutos la web estará en `https://mundofichaje.github.io/`.
 4. Cada actualización del JSON que se suba a `main` se publica sola. El `?v=timestamp` de `app.js` evita que el navegador sirva datos viejos de caché.
-5. **Adsterra:** el dominio registrado era `webchami-maker.github.io`; Jose debe añadir/actualizar el dominio a `mundofichaje.github.io` en su panel de Adsterra para que los anuncios se sirvan en la nueva dirección.
+5. **Adsterra:** Jose actualizó el dominio a `mundofichaje.github.io` y pasó códigos nuevos para ese dominio (nativo + 728x90 + 320x50), ya instalados en `consentimiento.js` con el mismo sistema de consentimiento previo.
 
 ## Probar en local
 

@@ -76,17 +76,17 @@
 
   function cargarNativo() {
     var hueco = document.querySelector("[data-adsterra-nativo]");
-    if (!hueco || document.getElementById("container-bc51cbdde17d040599f9ba45cf5f8e8a")) {
+    if (!hueco || document.getElementById("container-596a105e22a5edc4692802ff923c898d")) {
       return 0;
     }
     var contenedor = document.createElement("div");
-    contenedor.id = "container-bc51cbdde17d040599f9ba45cf5f8e8a";
+    contenedor.id = "container-596a105e22a5edc4692802ff923c898d";
     hueco.appendChild(contenedor);
     var script = document.createElement("script");
     script.async = true;
     script.setAttribute("fetchpriority", "high");
     script.setAttribute("data-cfasync", "false");
-    script.src = "https://bauval.org/21/bc51cbdde17d040599f9ba45cf5f8e8a";
+    script.src = "https://bauval.org/21/596a105e22a5edc4692802ff923c898d";
     hueco.appendChild(script);
     return 1;
   }
@@ -95,8 +95,8 @@
     /* Un solo tamaño por hueco según el ancho inicial (728x90 si cabe,
        320x50 en móvil). Cada banner va en un iframe srcdoc aislado, así
        atOptions nunca es global ni choca entre cabecera y pie. */
-    var ANCHO = { key: "131eb0c3741bc911df95198387ed6a70", width: 728, height: 90, src: "https://bauval.org/22/131eb0c3741bc911df95198387ed6a70" };
-    var MOVIL = { key: "2706e0aab79213d5a0964adceef26282", width: 320, height: 50, src: "https://bauval.org/22/2706e0aab79213d5a0964adceef26282" };
+    var ANCHO = { key: "bf398abee24766e74411826d8314db58", width: 728, height: 90, src: "https://bauval.org/22/bf398abee24766e74411826d8314db58" };
+    var MOVIL = { key: "31879a672564dfc5dbaf79c114fc4d8d", width: 320, height: 50, src: "https://bauval.org/22/31879a672564dfc5dbaf79c114fc4d8d" };
     var cfg = window.matchMedia("(min-width: 768px)").matches ? ANCHO : MOVIL;
     var inyectados = 0;
     document.querySelectorAll("[data-adsterra-banner]").forEach(function (hueco) {

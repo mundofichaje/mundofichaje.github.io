@@ -439,6 +439,45 @@ function creditoFoto(m) {
 function fotoSrc(m) {
   return (window.IMG_DATA || {})[m.foto] || m.foto || "";
 }
+/* Imagenes nitidas (norma de Jose 2026-12-29): se sirve la miniatura
+   grande de Wikimedia Commons (foto_url 1280px / foto_url_640) con
+   srcset segun el hueco; nunca se escala una imagen pequena. Si
+   Commons falla, se cae a la copia local (img-data.js / SVG diptico).
+   Los dipticos se pintan como dos fotografias reales lado a lado,
+   cada una en alta resolucion (foto_url + foto_url2). */
+function imgFoto(m, sizes, encuadre, lazy) {
+  const alt = esc(altFoto(m));
+  const pos = `object-position:${encuadre}`;
+  if (m.foto_url && m.foto_url2) {
+    return `<span class="diptico" data-local="${esc(m.foto)}" role="img" aria-label="${alt}">` +
+      `<img src="${esc(m.foto_url)}" alt="" ${lazy ? 'loading="lazy" ' : ""}referrerpolicy="no-referrer" style="${pos}">` +
+      `<img src="${esc(m.foto_url2)}" alt="" ${lazy ? 'loading="lazy" ' : ""}referrerpolicy="no-referrer" style="${pos}"></span>`;
+  }
+  if (m.foto_url) {
+    const srcset = m.foto_url_640 && m.foto_url_640 !== m.foto_url
+      ? ` srcset="${esc(m.foto_url_640)} 640w, ${esc(m.foto_url)} 1280w" sizes="${sizes}"` : "";
+    return `<img src="${esc(m.foto_url_640 || m.foto_url)}"${srcset} alt="${alt}" ${lazy ? 'loading="lazy" ' : ""}referrerpolicy="no-referrer" data-local="${esc(m.foto)}" style="${pos}">`;
+  }
+  return `<img src="${esc(fotoSrc(m))}" alt="${alt}" ${lazy ? 'loading="lazy" ' : ""}style="${pos}">`;
+}
+document.addEventListener("error", (ev) => {
+  const img = ev.target;
+  if (!(img instanceof HTMLImageElement)) return;
+  const diptico = img.closest(".diptico[data-local]");
+  if (diptico) {
+    const local = diptico.dataset.local;
+    const replazo = document.createElement("img");
+    replazo.src = (window.IMG_DATA || {})[local] || local;
+    replazo.alt = diptico.getAttribute("aria-label") || "";
+    diptico.replaceWith(replazo);
+    return;
+  }
+  if (img.dataset.local && !img.dataset.fallback) {
+    img.dataset.fallback = "1";
+    img.removeAttribute("srcset");
+    img.src = (window.IMG_DATA || {})[img.dataset.local] || img.dataset.local;
+  }
+}, true);
 function altFoto(m) {
   return m.foto_fuente2 ? t().altDiptico(m.desde, m.hacia) : t().altPartido(m.jugador);
 }
@@ -524,12 +563,16 @@ function bandaRuta(m, grande, estatica) {
 }
 // Encuadre de cada foto (object-position) para que se vea la acción y la cara.
 const ENCUADRE = {
-  "alejandro-garnacho.jpg": "50% 12%", "alexander-sorloth.jpg": "50% 18%", "alvaro-carreras.jpg": "50% 18%",
+  "alejandro-garnacho.jpg": "50% 30%", "alexander-sorloth.jpg": "50% 18%", "alvaro-carreras.jpg": "55% 30%",
   "amad-diallo.jpg": "50% 14%", "artem-dovbyk.jpg": "55% 22%", "eder-garcia.jpg": "45% 32%",
   "endrick.jpg": "50% 18%", "formose-mendy.jpg": "50% 18%", "ilias-akhomach.jpg": "50% 26%",
   "kenan-yildiz.jpg": "50% 14%", "marcus-rashford.jpg": "50% 14%", "mauro-arambarri.jpg": "50% 28%",
   "ollie-watkins.jpg": "50% 14%", "rayan-ait-nouri.jpg": "50% 32%", "richarlison.jpg": "58% 30%",
   "sergio-akieme.jpg": "50% 22%",
+  "samu-aghehowa-tottenham.jpg": "45% 25%", "romelu-lukaku-celta.jpg": "50% 30%",
+  "vinicius-junior-arsenal.jpg": "50% 30%", "lisandro-martinez-barcelona.jpg": "50% 30%",
+  "rayan-cherki-manchester-city.jpg": "50% 30%", "kevin-de-bruyne-psv.jpg": "50% 30%",
+  "dodi-lukebakio-laliga.jpg": "50% 30%", "wataru-endo-gladbach.jpg": "50% 18%",
   "german-valera-partido.svg": "50% 50%", "thiago-pitarch-partido.svg": "50% 50%",
   "ilyes-hamache-partido.svg": "50% 50%", "roberto-fernandez-partido.svg": "50% 50%",
   "dominik-prpic-partido.svg": "50% 50%",
@@ -570,7 +613,7 @@ function tarjeta(m) {
   // La fuente externa queda pequeña en el pie de la tarjeta.
   return `<article class="tarjeta ${claseEstado(m.estado)}">
     <figure class="cabecera-tarjeta${vigente ? " con-ultima-hora" : ""}">
-      <a class="enlace-foto" href="${esc(enlace)}" data-mf-popunder aria-label="${esc(titular)}"><img src="${esc(fotoSrc(m))}" alt="${esc(altFoto(m))}" loading="lazy" style="object-position:${ENCUADRE[archivo] || "50% 18%"}"></a>
+      <a class="enlace-foto" href="${esc(enlace)}" data-mf-popunder aria-label="${esc(titular)}">${imgFoto(m, "(max-width:760px) 100vw, 400px", ENCUADRE[archivo] || "50% 18%", true)}</a>
       <div class="velo"></div>
       ${cartelUltimaHora(m)}
       <div class="fila-etiquetas">
@@ -718,7 +761,7 @@ function vistaArticulo(m) {
   <article class="articulo">
     ${esUltimaHoraVigente(m) ? `<p class="cartel-ultima-hora cartel-articulo" role="status">${esc(t().ultimaHora)}</p>` : ""}
     <figure class="foto-articulo">
-      <img src="${esc(fotoSrc(m))}" alt="${esc(altFoto(m))}" style="object-position:${ENCUADRE[archivo] || "50% 18%"}">
+      ${imgFoto(m, "(max-width:860px) 100vw, 820px", ENCUADRE[archivo] || "50% 18%", false)}
       <figcaption class="credito">${creditoFoto(m)}</figcaption>
     </figure>
     ${bandaRuta(m, true, true)}

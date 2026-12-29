@@ -327,3 +327,10 @@ body{background:#fbfbf9;color:var(--texto)}
 .club-vacio{background:#f7f7f5;border:1px dashed #cfd3db;color:var(--suave)}
 .club-lista li{background:#fff;border:1px solid var(--borde)}
 .club-lista a{color:#16181d}.club-lista a:hover{color:var(--rojo2)}
+
+/* Díptico de dos fotos reales en alta resolución (origen | destino) */
+.diptico{position:absolute;inset:0;display:flex}
+.diptico img{position:relative;flex:1 1 50%;width:50%;height:100%;object-fit:cover;display:block}
+.diptico img:first-child{border-right:2px solid #fff}
+.foto-articulo .diptico{position:relative;aspect-ratio:16/9}
+.foto-articulo>img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}

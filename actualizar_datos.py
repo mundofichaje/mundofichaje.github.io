@@ -145,6 +145,25 @@ def main() -> int:
                 errores.append(f"Movimiento {i}: foto_fuente2 no es una ficha de Commons")
         else:
             errores.append(f"Movimiento {i}: licencia de foto no permitida '{lic}'")
+        # Imagenes nitidas: URL grande de Commons + dimensiones reales.
+        # Original <1000px solo si consta foto_limitada (no hay libre mayor).
+        for campo_url, campo_ancho in (("foto_url", "foto_ancho"),
+                                       ("foto_url2", "foto_ancho2")):
+            if campo_url == "foto_url2" and not m.get("foto_fuente2"):
+                continue
+            url_foto = str(m.get(campo_url, ""))
+            if not (url_foto.startswith("https://thumb.wikimedia.org/")
+                    or url_foto.startswith("https://upload.wikimedia.org/")):
+                errores.append(f"Movimiento {i} ({quien}): {campo_url} debe ser "
+                               "la miniatura grande de Wikimedia Commons")
+            ancho = m.get(campo_ancho)
+            if not isinstance(ancho, int) or ancho <= 0:
+                errores.append(f"Movimiento {i} ({quien}): falta {campo_ancho} "
+                               "(ancho real del original en Commons)")
+            elif ancho < 1000 and not m.get("foto_limitada"):
+                errores.append(f"Movimiento {i} ({quien}): original de {ancho}px "
+                               "sin foto_limitada; buscar foto libre mayor "
+                               "(objetivo 1200px+) o marcar la limitacion")
         if m.get("foto") and not (RUTA.parent.parent / m["foto"]).exists():
             errores.append(f"Movimiento {i}: no existe el archivo {m['foto']}")
     if errores:

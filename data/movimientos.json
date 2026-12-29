@@ -137,10 +137,15 @@
    "ultima_hora": true,
    "ultima_hora_en": "2026-12-29T17:42:00+01:00",
    "foto": "img/jugadores/kevin-danois-partido.svg",
-   "foto_autor": "YoyoAJA89 / Екатерина Лаут",
-   "foto_licencia": "CC BY-SA 4.0 / CC BY-SA 3.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Photo_de_match,_Auxerre_-_Clermont.png",
-   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:Dynamo_team_2022.jpg"
+   "foto_autor": "Supporterhéninois / Екатерина Лаут",
+   "foto_licencia": "CC0 / CC BY-SA 3.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_AJ_Auxerre_(09-03-2019)_95.jpg",
+   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:Dynamo_team_2022.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/RC_Lens_-_AJ_Auxerre_%2809-03-2019%29_95.jpg/1280px-RC_Lens_-_AJ_Auxerre_%2809-03-2019%29_95.jpg",
+   "foto_url2": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dynamo_team_2022.jpg",
+   "foto_ancho": 3194,
+   "foto_alto": 2395,
+   "foto_ancho2": 1129
   },
   {
    "id": "lorenzo-lucca-genoa",
@@ -281,7 +286,11 @@
    "foto": "img/jugadores/lorenzo-lucca-genoa.jpg",
    "foto_autor": "Giova36",
    "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Lorenzo_Lucca_Pisa.jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Lorenzo_Lucca_Pisa.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lorenzo_Lucca_Pisa.jpg/1280px-Lorenzo_Lucca_Pisa.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lorenzo_Lucca_Pisa.jpg/960px-Lorenzo_Lucca_Pisa.jpg",
+   "foto_ancho": 5472,
+   "foto_alto": 3648
   },
   {
    "id": "wataru-endo-gladbach",
@@ -415,7 +424,11 @@
    "foto": "img/jugadores/wataru-endo-gladbach.jpg",
    "foto_autor": "Timmy96",
    "foto_licencia": "CC0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Wataru_End%C5%8D_06042025_(1).jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Wataru_End%C5%8D_06042025_(2).jpg",
+   "foto_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Wataru_End%C5%8D_06042025_%282%29.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wataru_End%C5%8D_06042025_%282%29.jpg/960px-Wataru_End%C5%8D_06042025_%282%29.jpg",
+   "foto_ancho": 1207,
+   "foto_alto": 1777
   },
   {
    "id": "lisandro-martinez-barcelona",
@@ -554,9 +567,13 @@
    "ultima_hora": true,
    "ultima_hora_en": "2026-12-29T12:35:00+01:00",
    "foto": "img/jugadores/lisandro-martinez-barcelona.jpg",
-   "foto_autor": "Ardfern",
+   "foto_autor": "Bryan Berlin",
    "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_2022.jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg/1280px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg/960px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg",
+   "foto_ancho": 5000,
+   "foto_alto": 3333
   },
   {
    "id": "rayan-cherki-manchester-city",
@@ -688,9 +705,13 @@
    "ultima_hora": true,
    "ultima_hora_en": "2026-12-29T11:58:00+01:00",
    "foto": "img/jugadores/rayan-cherki-manchester-city.jpg",
-   "foto_autor": "Кирилл Венедиктов",
-   "foto_licencia": "CC BY-SA 3.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Rayan_Cherki_2019.jpg"
+   "foto_autor": "Bryan Berlin",
+   "foto_licencia": "CC BY-SA 4.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Rayan_Cherki_France_v_Senegal_16_June_2026-497.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rayan_Cherki_France_v_Senegal_16_June_2026-497.jpg/1280px-Rayan_Cherki_France_v_Senegal_16_June_2026-497.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rayan_Cherki_France_v_Senegal_16_June_2026-497.jpg/960px-Rayan_Cherki_France_v_Senegal_16_June_2026-497.jpg",
+   "foto_ancho": 5000,
+   "foto_alto": 3333
   },
   {
    "id": "mika-biereth-bundesliga",
@@ -832,7 +853,12 @@
    "foto_autor": "Supporterhéninois / Patrick Kiss",
    "foto_licencia": "CC0 / CC BY 2.0",
    "foto_fuente": "https://commons.wikimedia.org/wiki/File:Monaco_-_Lens_(26-03-2014)_19.JPG",
-   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:HSV_Fulham_2010.jpg"
+   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:HSV_Fulham_2010.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Monaco_-_Lens_%2826-03-2014%29_19.JPG/1280px-Monaco_-_Lens_%2826-03-2014%29_19.JPG",
+   "foto_url2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HSV_Fulham_2010.jpg/1280px-HSV_Fulham_2010.jpg",
+   "foto_ancho": 2816,
+   "foto_alto": 2112,
+   "foto_ancho2": 1600
   },
   {
    "id": "josh-cullen-west-ham",
@@ -966,7 +992,11 @@
    "foto": "img/jugadores/josh-cullen-west-ham.jpg",
    "foto_autor": "Timmy96",
    "foto_licencia": "CC0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Brentford_v_Burnley_29112025_(10).jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Brentford_v_Burnley_29112025_(10).jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Brentford_v_Burnley_29112025_%2810%29.jpg/1280px-Brentford_v_Burnley_29112025_%2810%29.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Brentford_v_Burnley_29112025_%2810%29.jpg/960px-Brentford_v_Burnley_29112025_%2810%29.jpg",
+   "foto_ancho": 4032,
+   "foto_alto": 3024
   },
   {
    "id": "dodi-lukebakio-laliga",
@@ -1105,9 +1135,13 @@
    "ultima_hora": true,
    "ultima_hora_en": "2026-12-29T09:00:00+01:00",
    "foto": "img/jugadores/dodi-lukebakio-laliga.jpg",
-   "foto_autor": "Werner100359",
+   "foto_autor": "Bryan Berlin",
    "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Dodi_Lukebakio_2021.jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Dodi_Luk%C3%A9bakio_USMNT_v_Belgium_Mar_28_2026-212.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dodi_Luk%C3%A9bakio_USMNT_v_Belgium_Mar_28_2026-212.jpg/1280px-Dodi_Luk%C3%A9bakio_USMNT_v_Belgium_Mar_28_2026-212.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dodi_Luk%C3%A9bakio_USMNT_v_Belgium_Mar_28_2026-212.jpg/960px-Dodi_Luk%C3%A9bakio_USMNT_v_Belgium_Mar_28_2026-212.jpg",
+   "foto_ancho": 5000,
+   "foto_alto": 3333
   },
   {
    "desde": "Villarreal",
@@ -1248,7 +1282,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ilias_Akhomach_at_the_Olympic_Games_2024_%28cropped%29.jpg/1280px-Ilias_Akhomach_at_the_Olympic_Games_2024_%28cropped%29.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ilias_Akhomach_at_the_Olympic_Games_2024_%28cropped%29.jpg/960px-Ilias_Akhomach_at_the_Olympic_Games_2024_%28cropped%29.jpg",
+   "foto_ancho": 2198,
+   "foto_alto": 3460
   },
   {
    "desde": "Real Madrid",
@@ -1390,7 +1428,12 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/FC_RB_Salzburg_v.Real_Madrid_%28Testspiel%2C_7._August_2019%29_44.jpg/1280px-FC_RB_Salzburg_v.Real_Madrid_%28Testspiel%2C_7._August_2019%29_44.jpg",
+   "foto_url2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pontevedra_CF_-_Racing_de_Santander.jpg/1280px-Pontevedra_CF_-_Racing_de_Santander.jpg",
+   "foto_ancho": 3300,
+   "foto_alto": 2071,
+   "foto_ancho2": 4000
   },
   {
    "desde": "Elche",
@@ -1532,7 +1575,12 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Elche_vs_Mallorca_7.JPG/1280px-Elche_vs_Mallorca_7.JPG",
+   "foto_url2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_52.jpg/1280px-FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_52.jpg",
+   "foto_ancho": 4272,
+   "foto_alto": 2848,
+   "foto_ancho2": 6000
   },
   {
    "desde": "Al Hilal",
@@ -1666,7 +1714,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg/1280px-Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg/960px-Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg",
+   "foto_ancho": 3333,
+   "foto_alto": 5000
   },
   {
    "desde": "Juventus",
@@ -1800,7 +1852,12 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kenan_Y%C4%B1ld%C4%B1z.jpg",
+   "foto_url_640": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kenan_Y%C4%B1ld%C4%B1z.jpg",
+   "foto_ancho": 469,
+   "foto_alto": 968,
+   "foto_limitada": true
   },
   {
    "desde": "Real Madrid",
@@ -1822,9 +1879,9 @@
    "tipo": "Salida",
    "url": "https://www.flashscore.co.uk/news/football-premier-league-transfer-tracker-jan27/nkMGINMh/",
    "foto": "img/jugadores/alvaro-carreras.jpg",
-   "foto_autor": "Sport Lisboa e Benfica",
-   "foto_licencia": "CC BY 3.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:%C3%81lvaroCarreras.jpg",
+   "foto_autor": "Estevoaei",
+   "foto_licencia": "CC BY-SA 4.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_108.jpg",
    "id": "alvaro-carreras-chelsea",
    "articulo": {
     "titular": "Chelsea, Liverpool y Roma miran a Carreras; el Madrid cierra la puerta",
@@ -1941,7 +1998,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_108.jpg/1280px-Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_108.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_108.jpg/960px-Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_108.jpg",
+   "foto_ancho": 6000,
+   "foto_alto": 4000
   },
   {
    "id": "kevin-de-bruyne-psv",
@@ -2080,9 +2141,13 @@
    "ultima_hora": false,
    "ultima_hora_en": null,
    "foto": "img/jugadores/kevin-de-bruyne-psv.jpg",
-   "foto_autor": "Кирилл Венедиктов",
-   "foto_licencia": "CC BY-SA 3.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_201807091.jpg"
+   "foto_autor": "Bryan Berlin",
+   "foto_licencia": "CC BY-SA 4.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg/1280px-Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg/960px-Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg",
+   "foto_ancho": 5000,
+   "foto_alto": 3333
   },
   {
    "id": "eliesse-ben-seghir-rennes",
@@ -2217,7 +2282,12 @@
    "foto_autor": "Janko Hoener / Supporterhéninois",
    "foto_licencia": "CC BY-SA 3.0 / CC0",
    "foto_fuente": "https://commons.wikimedia.org/wiki/File:Fortuna_K%C3%B6ln_vs._Bayer_Leverkusen_Einwurf_Bayer.JPG",
-   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:Lens_-_Stade_Rennais_(20-08-2023)_10.jpg"
+   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:Lens_-_Stade_Rennais_(20-08-2023)_10.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Fortuna_K%C3%B6ln_vs._Bayer_Leverkusen_Einwurf_Bayer.JPG/1280px-Fortuna_K%C3%B6ln_vs._Bayer_Leverkusen_Einwurf_Bayer.JPG",
+   "foto_url2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Lens_-_Stade_Rennais_%2820-08-2023%29_10.jpg/1280px-Lens_-_Stade_Rennais_%2820-08-2023%29_10.jpg",
+   "foto_ancho": 4000,
+   "foto_alto": 3000,
+   "foto_ancho2": 4608
   },
   {
    "desde": "Cambuur",
@@ -2359,7 +2429,13 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kellian_van_der_Kaap_Cambuur.jpg",
+   "foto_url2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Manchester_United_v_Villarreal_CF%2C_29_September_2021_%2829%29.jpg/1280px-Manchester_United_v_Villarreal_CF%2C_29_September_2021_%2829%29.jpg",
+   "foto_ancho": 799,
+   "foto_alto": 1200,
+   "foto_ancho2": 2560,
+   "foto_limitada": true
   },
   {
    "desde": "Córdoba",
@@ -2500,7 +2576,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Eder_Garcia.jpg/1280px-Eder_Garcia.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Eder_Garcia.jpg/960px-Eder_Garcia.jpg",
+   "foto_ancho": 2777,
+   "foto_alto": 2556
   },
   {
    "desde": "Roma (cedido en el Bolonia)",
@@ -2634,7 +2714,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Artem_Dovbyk_2025_%28cropped%29.jpeg/960px-Artem_Dovbyk_2025_%28cropped%29.jpeg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Artem_Dovbyk_2025_%28cropped%29.jpeg/960px-Artem_Dovbyk_2025_%28cropped%29.jpeg",
+   "foto_ancho": 1200,
+   "foto_alto": 1680
   },
   {
    "desde": "Espanyol",
@@ -2769,7 +2853,12 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Espanyol_v_Rayo_Vallecano.jpg/1280px-Espanyol_v_Rayo_Vallecano.jpg",
+   "foto_url2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Merseyside_Derby_2017_%281%29_-_Everton_Football_Club.png/1280px-Merseyside_Derby_2017_%281%29_-_Everton_Football_Club.png",
+   "foto_ancho": 4000,
+   "foto_alto": 3000,
+   "foto_ancho2": 3478
   },
   {
    "desde": "Manchester United",
@@ -2903,7 +2992,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg/960px-Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg",
+   "foto_ancho": 1202,
+   "foto_alto": 1803
   },
   {
    "desde": "Chelsea (cedido en el Aston Villa)",
@@ -2925,9 +3018,9 @@
    "tipo": "Cesión",
    "url": "https://www.flashscore.co.uk/news/football-premier-league-transfer-tracker-jan27/nkMGINMh/",
    "foto": "img/jugadores/alejandro-garnacho.jpg",
-   "foto_autor": "Ardfern",
-   "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Alejandro_Garnacho_7_August_2022_(cropped).jpg",
+   "foto_autor": "Sebas",
+   "foto_licencia": "CC BY 3.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Argentina_2-0_Per%C3%BA_-_Copa_Am%C3%A9rica_2024_-_Garnacho_se_lamenta.jpg",
    "id": "alejandro-garnacho-roma",
    "articulo": {
     "titular": "Garnacho busca salida y la Roma vuelve a aparecer en su camino",
@@ -3044,7 +3137,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Argentina_2-0_Per%C3%BA_-_Copa_Am%C3%A9rica_2024_-_Garnacho_se_lamenta.jpg/1280px-Argentina_2-0_Per%C3%BA_-_Copa_Am%C3%A9rica_2024_-_Garnacho_se_lamenta.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Argentina_2-0_Per%C3%BA_-_Copa_Am%C3%A9rica_2024_-_Garnacho_se_lamenta.jpg/960px-Argentina_2-0_Per%C3%BA_-_Copa_Am%C3%A9rica_2024_-_Garnacho_se_lamenta.jpg",
+   "foto_ancho": 1920,
+   "foto_alto": 1080
   },
   {
    "desde": "Manchester United",
@@ -3178,7 +3275,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg/1280px-Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg/960px-Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg",
+   "foto_ancho": 3333,
+   "foto_alto": 5000
   },
   {
    "desde": "Real Madrid",
@@ -3200,9 +3301,9 @@
    "tipo": "Salida",
    "url": "https://betbrothers.es/noticias/mercado-de-fichajes/",
    "foto": "img/jugadores/endrick.jpg",
-   "foto_autor": "YantsImages",
+   "foto_autor": "Sepguilherme",
    "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_(Endrick).jpg",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Endrick-Palmeiras-Liverpool-abr24-3.jpg",
    "id": "endrick-milan",
    "articulo": {
     "titular": "El Milan insiste por Endrick y el Real Madrid cierra la puerta de enero",
@@ -3319,7 +3420,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Endrick-Palmeiras-Liverpool-abr24-3.jpg/1280px-Endrick-Palmeiras-Liverpool-abr24-3.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Endrick-Palmeiras-Liverpool-abr24-3.jpg/960px-Endrick-Palmeiras-Liverpool-abr24-3.jpg",
+   "foto_ancho": 2500,
+   "foto_alto": 3335
   },
   {
    "desde": "Lorient",
@@ -3460,7 +3565,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Formose_Mendy_03042026_%284%29.jpg/1280px-Formose_Mendy_03042026_%284%29.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Formose_Mendy_03042026_%284%29.jpg/960px-Formose_Mendy_03042026_%284%29.jpg",
+   "foto_ancho": 2541,
+   "foto_alto": 2331
   },
   {
    "id": "romelu-lukaku-celta",
@@ -3592,9 +3701,13 @@
    "ultima_hora": false,
    "ultima_hora_en": null,
    "foto": "img/jugadores/romelu-lukaku-celta.jpg",
-   "foto_autor": "Дмитрий Садовников",
-   "foto_licencia": "CC BY-SA 3.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Bel-Tun_(7)_(cropped).jpg"
+   "foto_autor": "Bryan Berlin",
+   "foto_licencia": "CC BY-SA 4.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Antonee_Robinson_Romelu_Lukaku_Belgium_v_USA_6_July_2026-220.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Antonee_Robinson_Romelu_Lukaku_Belgium_v_USA_6_July_2026-220.jpg/1280px-Antonee_Robinson_Romelu_Lukaku_Belgium_v_USA_6_July_2026-220.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Antonee_Robinson_Romelu_Lukaku_Belgium_v_USA_6_July_2026-220.jpg/960px-Antonee_Robinson_Romelu_Lukaku_Belgium_v_USA_6_July_2026-220.jpg",
+   "foto_ancho": 5000,
+   "foto_alto": 3333
   },
   {
    "id": "vinicius-junior-arsenal",
@@ -3726,9 +3839,13 @@
    "ultima_hora": false,
    "ultima_hora_en": null,
    "foto": "img/jugadores/vinicius-junior-arsenal.jpg",
-   "foto_autor": "Hossein Zohrevand",
-   "foto_licencia": "CC BY 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Brazil_vs_Serbia_WC2022_Vinicius_Jr_and_serbian_players.jpg"
+   "foto_autor": "Bryan Berlin",
+   "foto_licencia": "CC BY-SA 4.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg/1280px-Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg/960px-Brahim_Diaz_Vinicius_Junior_Brazil_V_Morocco_13_June_2026-128.jpg",
+   "foto_ancho": 5000,
+   "foto_alto": 3333
   },
   {
    "id": "adu-ares-krasnodar",
@@ -3862,7 +3979,11 @@
    "foto": "img/jugadores/adu-ares-krasnodar.jpg",
    "foto_autor": "Montxohache",
    "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:AduAres2022.jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:AduAres2022.jpg",
+   "foto_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/AduAres2022.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/AduAres2022.jpg/960px-AduAres2022.jpg",
+   "foto_ancho": 1125,
+   "foto_alto": 1951
   },
   {
    "id": "samu-aghehowa-tottenham",
@@ -3994,9 +4115,13 @@
    "ultima_hora": false,
    "ultima_hora_en": null,
    "foto": "img/jugadores/samu-aghehowa-tottenham.jpg",
-   "foto_autor": "Like tears in rain",
+   "foto_autor": "Werner100359",
    "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Uzbekistan_vs._Spain,_2024_Summer_Olympic_men%27s_association_football,_2024-07-24_(471)_-_Samu.jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_FC_Porto_(2025-09-25_UEFA_Euro_League_)_66.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FC_Salzburg_gegen_FC_Porto_%282025-09-25_UEFA_Euro_League_%29_66.jpg/1280px-FC_Salzburg_gegen_FC_Porto_%282025-09-25_UEFA_Euro_League_%29_66.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FC_Salzburg_gegen_FC_Porto_%282025-09-25_UEFA_Euro_League_%29_66.jpg/960px-FC_Salzburg_gegen_FC_Porto_%282025-09-25_UEFA_Euro_League_%29_66.jpg",
+   "foto_ancho": 5224,
+   "foto_alto": 3403
   },
   {
    "id": "cody-gakpo-tottenham",
@@ -4130,7 +4255,11 @@
    "foto": "img/jugadores/cody-gakpo-tottenham.jpg",
    "foto_autor": "Steindy ( talk ) 23:01, 30 March 2017 (UTC)",
    "foto_licencia": "CC BY 3.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(078).jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Austria_U-18_vs._Netherlands_U-18_2017-03-23_(078).jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28078%29.jpg/1280px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28078%29.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28078%29.jpg/960px-Austria_U-18_vs._Netherlands_U-18_2017-03-23_%28078%29.jpg",
+   "foto_ancho": 2000,
+   "foto_alto": 3000
   },
   {
    "id": "gianluigi-donnarumma-inter",
@@ -4271,7 +4400,11 @@
    "foto": "img/jugadores/gianluigi-donnarumma-inter.jpg",
    "foto_autor": "Werner100359",
    "foto_licencia": "CC BY-SA 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_89.jpg"
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_89.jpg",
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_89.jpg/1280px-FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_89.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_89.jpg/960px-FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_89.jpg",
+   "foto_ancho": 1862,
+   "foto_alto": 3063
   },
   {
    "desde": "Oporto",
@@ -4293,10 +4426,10 @@
    "tipo": "Cesión",
    "url": "https://futbollibreehd.online/noticias/fichajes/",
    "foto": "img/jugadores/dominik-prpic-partido.svg",
-   "foto_autor": "Богдан Заяц / Carlos RM",
-   "foto_licencia": "CC BY-SA 3.0 / CC BY 2.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:F.C._Porto2014.jpg",
-   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:Obafemi_Martins_Llevant.jpg",
+   "foto_autor": "Ludovic Péron / Adolfo Beneto",
+   "foto_licencia": "CC BY-SA 3.0 / CC BY-SA 4.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:OM_-_FC_Porto_-_Valais_Cup_2013_-_deux_joueurs_et_ballon.jpg",
+   "foto_fuente2": "https://commons.wikimedia.org/wiki/File:Plantilla_Llevant_2019-20.jpg",
    "id": "dominik-prpic-levante",
    "articulo": {
     "titular": "Oficial: Prpić refuerza la defensa del Levante cedido por el Oporto, con opción de 7 millones",
@@ -4406,7 +4539,12 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/OM_-_FC_Porto_-_Valais_Cup_2013_-_deux_joueurs_et_ballon.jpg/1280px-OM_-_FC_Porto_-_Valais_Cup_2013_-_deux_joueurs_et_ballon.jpg",
+   "foto_url2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Plantilla_Llevant_2019-20.jpg/1280px-Plantilla_Llevant_2019-20.jpg",
+   "foto_ancho": 4481,
+   "foto_alto": 2987,
+   "foto_ancho2": 5171
   },
   {
    "desde": "Atlético de Madrid",
@@ -4540,7 +4678,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-141.jpg/1280px-Alexander_Sorloth_Morocco_v_Norway_7_June_2026-141.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Alexander_Sorloth_Morocco_v_Norway_7_June_2026-141.jpg/960px-Alexander_Sorloth_Morocco_v_Norway_7_June_2026-141.jpg",
+   "foto_ancho": 3333,
+   "foto_alto": 5000
   },
   {
    "desde": "Manchester City",
@@ -4681,7 +4823,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg/1280px-Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg/960px-Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg",
+   "foto_ancho": 3561,
+   "foto_alto": 3495
   },
   {
    "desde": "River Plate",
@@ -4705,7 +4851,7 @@
    "foto": "img/jugadores/mauro-arambarri.jpg",
    "foto_autor": "Soccer.ru",
    "foto_licencia": "CC BY-SA 3.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Mauro_Arambarri_(cropped).jpg",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Mauro_Arambarri.jpg",
    "id": "mauro-arambarri-osasuna",
    "articulo": {
     "titular": "Arambarri, muy cerca de Osasuna: principio de acuerdo con River y un fleco por cerrar",
@@ -4815,7 +4961,12 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Mauro_Arambarri.jpg",
+   "foto_url_640": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Mauro_Arambarri.jpg",
+   "foto_ancho": 501,
+   "foto_alto": 401,
+   "foto_limitada": true
   },
   {
    "desde": "Tottenham",
@@ -4837,9 +4988,9 @@
    "tipo": "Fichaje",
    "url": "https://futbollibreehd.online/noticias/fichajes/",
    "foto": "img/jugadores/richarlison.jpg",
-   "foto_autor": "Hossein Zohrevand",
-   "foto_licencia": "CC BY 4.0",
-   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Brazil_vs_Serbia_WC2022_Richarlison,_Pavlovic_and_Lukic.jpg",
+   "foto_autor": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "foto_licencia": "CC BY-SA 2.0",
+   "foto_fuente": "https://commons.wikimedia.org/wiki/File:Everton_2_Chelsea_0_(47471909111).jpg",
    "id": "richarlison-trabzonspor",
    "articulo": {
     "cuerpo": [
@@ -4949,7 +5100,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Everton_2_Chelsea_0_%2847471909111%29.jpg/1280px-Everton_2_Chelsea_0_%2847471909111%29.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Everton_2_Chelsea_0_%2847471909111%29.jpg/960px-Everton_2_Chelsea_0_%2847471909111%29.jpg",
+   "foto_ancho": 3091,
+   "foto_alto": 3091
   },
   {
    "desde": "Stade de Reims",
@@ -5083,7 +5238,11 @@
     }
    },
    "ultima_hora": false,
-   "ultima_hora_en": null
+   "ultima_hora_en": null,
+   "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sergio_Akieme_2015_SBS_Cup.jpg/1280px-Sergio_Akieme_2015_SBS_Cup.jpg",
+   "foto_url_640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sergio_Akieme_2015_SBS_Cup.jpg/960px-Sergio_Akieme_2015_SBS_Cup.jpg",
+   "foto_ancho": 1768,
+   "foto_alto": 3298
   }
  ]
 }

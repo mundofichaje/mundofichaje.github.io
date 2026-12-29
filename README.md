@@ -102,3 +102,16 @@ Los artículos de la fase 2 quedaron diminutos (media 161 palabras) y Jose orden
 
 - El logotipo de cada liga **es** el botón entero: llena todo el botón (sin recorte) sobre fondo claro teñido con el color de la liga y franja de acento; en móvil los cinco botones van en una fila tocable. Los escudos de equipo siguen como antes, ajustados al fondo claro.
 - **Tema claro:** fondo blanco/casi blanco, tarjetas claras, texto oscuro legible, cabecera clara con el toque rojo de marca. La banda origen→destino y el titular sobre la foto de tarjeta siguen en oscuro porque van encima de la imagen; en el artículo la banda va clara. Estados, cartel ÚLTIMA HORA parpadeante, fichas de club, banner de cookies y huecos publicitarios revisados en el nuevo tema. Sin imágenes generadas.
+
+### Reutilizar al sustituir (última hora sobre artículo existente)
+
+Cuando una noticia cambia y llega la última hora, la noticia nueva **se apoya en el artículo ya creado**: se conserva la historia del jugador, el contexto de clubes y la estructura, y solo se reescribe lo que ha cambiado (gancho de apertura, la novedad, escenarios, fecha/estado y marca de última hora), en español y en las 6 traducciones. Nada de reescribirlo todo desde cero en cada ronda: así el artículo crece con la historia y la ronda automática es rápida. Sigue valiendo sustituir-no-acumular: mismo `id`, un solo item por historia, y el artículo resultante mantiene el mínimo de 600 palabras.
+
+### Imágenes nítidas y de buena calidad (obligatorio)
+
+Jose exige imágenes completamente nítidas. Norma:
+
+- Servir siempre la versión grande de Wikimedia Commons: `foto_url` (miniatura de 1280 px de ancho) y `foto_url_640` para `srcset` en tarjetas; en el artículo manda la de 1280. En dípticos, `foto_url` y `foto_url2` son las dos fotografías reales (origen/destino) en alta resolución, pintadas lado a lado.
+- Comprobar las dimensiones reales del original en Commons (`foto_ancho`/`foto_alto`, y `foto_ancho2` en dípticos) antes de publicar. Objetivo: original de **1200 px o más** de ancho. Nada de escalar artificialmente una imagen pequeña para fingir calidad.
+- Si no existe foto libre mayor, se usa la mayor disponible y se marca `foto_limitada: true` en el item para que conste; el validador rechaza originales de menos de 1000 px sin esa marca.
+- La copia local (`foto`, en `img-data.js` o SVG díptico) queda solo como respaldo si Commons no responde.

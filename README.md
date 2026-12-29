@@ -59,3 +59,31 @@ Bajo la cabecera hay una franja de escudos: con «Todas las ligas» muestra los 
 ## Publicidad (Adsterra, activa)
 
 Tres huecos marcados «Publicidad»: cabecera y pie con banner responsive (728x90 en pantallas anchas, 320x50 en móvil; carga condicional por ancho e iframes `srcdoc` aislados para que `atOptions` no choque entre huecos) y banner nativo una sola vez entre las 6 primeras tarjetas y el resto (`app.js` pinta dos rejillas para no recrearlo al filtrar). **Consentimiento previo obligatorio:** ningún script de Adsterra está en el HTML ni se carga al abrir la web; `consentimiento.js` muestra un banner discreto abajo (Aceptar / Rechazar, enlace a `cookies.html`), guarda la elección en `localStorage` (`mf-consentimiento-cookies`) y solo inyecta el nativo y los banners si el visitante acepta. Si rechaza, no se carga publicidad y la web funciona igual. La elección se puede cambiar con «Configurar cookies» en el pie (pasar de aceptar a rechazar recarga la página sin anuncios). `privacidad.html` y `cookies.html` informan de ello.
+
+## Fase 2: artículos propios, fichas de club y última hora (2026-12-29)
+
+Cada noticia es un **artículo nuestro**: pinchar la imagen o el titular de una tarjeta abre la vista de artículo `#/noticia/<id>` (compartible, con botón volver, imagen grande con crédito, banda origen→destino, estado, fecha, cuerpo, fuente enlazada al final y hueco publicitario dentro del artículo reutilizando el consentimiento; por seguridad técnica ese hueco usa el banner responsive, porque el nativo de Adsterra admite un solo contenedor por página). Pinchar un escudo de equipo abre su **ficha** `#/club/<slug>`: escudo, liga, fundación, estadio, aforo, ciudad/país y secciones vivas (noticias, altas, bajas, lesionados) alimentadas por los movimientos que mencionan al club, con botón «Ver en el mercado» para volver a portada filtrando por ese club y vuelta a «Todas las ligas». Todo en los 7 idiomas.
+
+Archivos nuevos: `clubes.js` (fichas históricas de los 96 equipos 2026-27 desde Wikipedia/Wikidata, con `fuente` por club; slug = nombre sin acentos en minúsculas con guiones).
+
+### Esquema de datos (obligatorio, lo valida `actualizar_datos.py`)
+
+Cada movimiento lleva, además de los campos de la fase 1:
+
+- `id`: slug único y estable de la historia (p. ej. `ilias-akhomach-valencia`). Es la URL del artículo.
+- `articulo`: `{titular, entradilla, cuerpo: [párrafos]}` redactado por nosotros a partir de los hechos conocidos, sin copiar texto de fuentes; la fuente va enlazada al final del artículo (`fuente`/`url`).
+- `articulo_i18n`: el mismo artículo en `en`, `fr`, `de`, `ca`, `it` y `zh` (nombres propios y cifras intactos).
+- `ultima_hora` (true/false) y `ultima_hora_en` (marca ISO con zona cuando es true): la web muestra el cartel rojo parpadeante «ÚLTIMA HORA» (traducido) en tarjeta y artículo solo si la marca tiene **menos de 6 horas**; pasado ese plazo caduca solo. Marcar solo cambios genuinamente recientes.
+- `tipo` admite también `Lesión` para lesionados/problemas de plantilla relevantes con fuente (sección de la ficha de club).
+
+### Regla: sustituir, no acumular
+
+Cada historia/personaje/rumor vive **una sola vez** en los datos. Cuando se mueve (cambia estado, destino, cifra…), se **sustituye el item existente conservando su `id`** y se actualizan `fecha`, `detalle`, artículo, traducciones y `ultima_hora`. Nunca un segundo item para la misma historia: el validador rechaza ids duplicados y dos items con el mismo jugador y tipo.
+
+### Popunder de Adsterra (pendiente del código de Jose)
+
+El gancho está preparado en `consentimiento.js`: constante `POPUNDER` con `codigo: ""` marcado «PEGAR AQUÍ». Cuando Jose pase el código Popunder de Adsterra, se pega ahí (vale el snippet `<script>` completo o solo la URL). Solo se inyecta si el visitante aceptó las cookies, como máximo **una vez por sesión**, al primer clic en imagen/titular de una tarjeta, sin bloquear la apertura del artículo. Sin código, no hace nada.
+
+### Imágenes y vídeos
+
+Solo imágenes libres de derechos: foto del jugador de Wikimedia Commons (CC0/CC BY/CC BY-SA con crédito) o díptico de fotografías reales de partido origen/destino, como en la fase 1. Vídeos de entrenamientos solo si tienen licencia libre verificable con crédito; nada de vídeos de clubes, prensa o YouTube sin licencia clara. A 2026-12-29 no se encontró ninguno verificable, así que la web no lleva vídeos.

@@ -20,7 +20,7 @@ const I18N = {
     filtrosAria: "Filtros", publicidad: "Publicidad", publicidadAria: "Espacio publicitario",
     resumen: ["Movimientos", "Oficiales", "Muy cerca", "Rumores"],
     estados: { "Oficial": "Oficial", "Muy cerca": "Muy cerca", "Rumor": "Rumor" },
-    tipos: { "Fichaje": "Fichaje", "Cesión": "Cesión", "Salida": "Salida", "Renovación": "Renovación" },
+    tipos: { "Fichaje": "Fichaje", "Cesión": "Cesión", "Salida": "Salida", "Renovación": "Renovación", "Lesión": "Lesión" },
     fuente: "Fuente", leerNoticia: "Leer la noticia", foto: "Foto", fotosReales: "Fotos reales",
     origen: "origen", destino: "destino",
     altPartido: (j) => `${j} en un partido`,
@@ -46,6 +46,13 @@ const I18N = {
     volverTodas: "← Todas las ligas",
     verLiga: (l) => `Ver equipos y movimientos de ${l}`,
     filtrarClub: (c) => `Filtrar movimientos de ${c}`,
+    volver: "← Volver", verEnMercado: "Ver en el mercado", verFicha: (c) => `Ver la ficha de ${c}`,
+    noEncontrada: "No hemos encontrado esa página",
+    noEncontradaTexto: "Puede que la noticia o el club ya no estén en la web. Vuelve a la portada para ver los movimientos de hoy.",
+    clubLiga: "Liga", clubFundacion: "Fundación", clubEstadio: "Estadio", clubAforo: "Aforo",
+    clubCiudad: "Ciudad", clubPais: "País", datosFuente: "Datos: Wikipedia",
+    noticiasClub: "Noticias", altas: "Altas", bajas: "Bajas", lesionados: "Lesionados y problemas",
+    sinMovimientosClub: "Sin movimientos registrados en la web todavía",
   },
   en: {
     titulo: "Mundo Fichaje — Transfer rumours, done deals and latest market news",
@@ -58,7 +65,7 @@ const I18N = {
     filtrosAria: "Filters", publicidad: "Advertisement", publicidadAria: "Advertising space",
     resumen: ["Moves", "Done deals", "Very close", "Rumours"],
     estados: { "Oficial": "Official", "Muy cerca": "Very close", "Rumor": "Rumour" },
-    tipos: { "Fichaje": "Signing", "Cesión": "Loan", "Salida": "Departure", "Renovación": "Renewal" },
+    tipos: { "Fichaje": "Signing", "Cesión": "Loan", "Salida": "Departure", "Renovación": "Renewal", "Lesión": "Injury" },
     fuente: "Source", leerNoticia: "Read the story", foto: "Photo", fotosReales: "Real photos",
     origen: "origin", destino: "destination",
     altPartido: (j) => `${j} in a match`,
@@ -84,6 +91,13 @@ const I18N = {
     volverTodas: "← All leagues",
     verLiga: (l) => `See ${l} teams and moves`,
     filtrarClub: (c) => `Filter ${c} moves`,
+    volver: "← Back", verEnMercado: "See in the market", verFicha: (c) => `See the ${c} profile`,
+    noEncontrada: "We could not find that page",
+    noEncontradaTexto: "The story or club may no longer be on the site. Head back to the front page for today's moves.",
+    clubLiga: "League", clubFundacion: "Founded", clubEstadio: "Stadium", clubAforo: "Capacity",
+    clubCiudad: "City", clubPais: "Country", datosFuente: "Data: Wikipedia",
+    noticiasClub: "News", altas: "Arrivals", bajas: "Departures", lesionados: "Injuries and problems",
+    sinMovimientosClub: "No moves registered on this site yet",
   },
   fr: {
     titulo: "Mundo Fichaje — Rumeurs, officialisations et dernières nouvelles du mercato",
@@ -96,7 +110,7 @@ const I18N = {
     filtrosAria: "Filtres", publicidad: "Publicité", publicidadAria: "Espace publicitaire",
     resumen: ["Mouvements", "Officiels", "Très proche", "Rumeurs"],
     estados: { "Oficial": "Officiel", "Muy cerca": "Très proche", "Rumor": "Rumeur" },
-    tipos: { "Fichaje": "Recrutement", "Cesión": "Prêt", "Salida": "Départ", "Renovación": "Prolongation" },
+    tipos: { "Fichaje": "Recrutement", "Cesión": "Prêt", "Salida": "Départ", "Renovación": "Prolongation", "Lesión": "Blessure" },
     fuente: "Source", leerNoticia: "Lire l'article", foto: "Photo", fotosReales: "Photos réelles",
     origen: "origine", destino: "destination",
     altPartido: (j) => `${j} en match`,
@@ -122,6 +136,13 @@ const I18N = {
     volverTodas: "← Tous les championnats",
     verLiga: (l) => `Voir les équipes et mouvements de ${l}`,
     filtrarClub: (c) => `Filtrer les mouvements de ${c}`,
+    volver: "← Retour", verEnMercado: "Voir sur le mercato", verFicha: (c) => `Voir la fiche de ${c}`,
+    noEncontrada: "Page introuvable",
+    noEncontradaTexto: "L'article ou le club n'est peut-être plus sur le site. Revenez à la page d'accueil pour les mouvements du jour.",
+    clubLiga: "Championnat", clubFundacion: "Fondation", clubEstadio: "Stade", clubAforo: "Capacité",
+    clubCiudad: "Ville", clubPais: "Pays", datosFuente: "Données : Wikipédia",
+    noticiasClub: "Actualités", altas: "Arrivées", bajas: "Départs", lesionados: "Blessés et problèmes",
+    sinMovimientosClub: "Aucun mouvement enregistré sur le site pour le moment",
   },
   de: {
     titulo: "Mundo Fichaje — Gerüchte, offizielle Transfers und Aktuelles vom Markt",
@@ -134,7 +155,7 @@ const I18N = {
     filtrosAria: "Filter", publicidad: "Werbung", publicidadAria: "Werbefläche",
     resumen: ["Transfers", "Offiziell", "Sehr nah", "Gerüchte"],
     estados: { "Oficial": "Offiziell", "Muy cerca": "Sehr nah", "Rumor": "Gerücht" },
-    tipos: { "Fichaje": "Verpflichtung", "Cesión": "Leihe", "Salida": "Abgang", "Renovación": "Verlängerung" },
+    tipos: { "Fichaje": "Verpflichtung", "Cesión": "Leihe", "Salida": "Abgang", "Renovación": "Verlängerung", "Lesión": "Verletzung" },
     fuente: "Quelle", leerNoticia: "Artikel lesen", foto: "Foto", fotosReales: "Echte Fotos",
     origen: "Herkunft", destino: "Ziel",
     altPartido: (j) => `${j} in einem Spiel`,
@@ -160,6 +181,13 @@ const I18N = {
     volverTodas: "← Alle Ligen",
     verLiga: (l) => `Teams und Transfers der ${l} ansehen`,
     filtrarClub: (c) => `Transfers von ${c} filtern`,
+    volver: "← Zurück", verEnMercado: "Auf dem Markt ansehen", verFicha: (c) => `Profil von ${c} ansehen`,
+    noEncontrada: "Diese Seite wurde nicht gefunden",
+    noEncontradaTexto: "Der Artikel oder Verein ist vielleicht nicht mehr auf der Seite. Zurück zur Startseite für die Transfers von heute.",
+    clubLiga: "Liga", clubFundacion: "Gründung", clubEstadio: "Stadion", clubAforo: "Kapazität",
+    clubCiudad: "Stadt", clubPais: "Land", datosFuente: "Daten: Wikipedia",
+    noticiasClub: "Nachrichten", altas: "Zugänge", bajas: "Abgänge", lesionados: "Verletzte und Probleme",
+    sinMovimientosClub: "Noch keine Transfers auf dieser Seite registriert",
   },
   ca: {
     titulo: "Mundo Fichaje — Rumors, oficials i última hora del mercat",
@@ -172,7 +200,7 @@ const I18N = {
     filtrosAria: "Filtres", publicidad: "Publicitat", publicidadAria: "Espai publicitari",
     resumen: ["Moviments", "Oficials", "Molt a prop", "Rumors"],
     estados: { "Oficial": "Oficial", "Muy cerca": "Molt a prop", "Rumor": "Rumor" },
-    tipos: { "Fichaje": "Fitxatge", "Cesión": "Cessió", "Salida": "Sortida", "Renovación": "Renovació" },
+    tipos: { "Fichaje": "Fitxatge", "Cesión": "Cessió", "Salida": "Sortida", "Renovación": "Renovació", "Lesión": "Lesió" },
     fuente: "Font", leerNoticia: "Llegeix la notícia", foto: "Foto", fotosReales: "Fotos reals",
     origen: "origen", destino: "destinació",
     altPartido: (j) => `${j} en un partit`,
@@ -198,6 +226,13 @@ const I18N = {
     volverTodas: "← Totes les lligues",
     verLiga: (l) => `Veure equips i moviments de ${l}`,
     filtrarClub: (c) => `Filtrar moviments de ${c}`,
+    volver: "← Tornar", verEnMercado: "Veure al mercat", verFicha: (c) => `Veure la fitxa de ${c}`,
+    noEncontrada: "No hem trobat aquesta pàgina",
+    noEncontradaTexto: "Pot ser que la notícia o el club ja no siguin a la web. Torna a la portada per veure els moviments d'avui.",
+    clubLiga: "Lliga", clubFundacion: "Fundació", clubEstadio: "Estadi", clubAforo: "Aforament",
+    clubCiudad: "Ciutat", clubPais: "País", datosFuente: "Dades: Viquipèdia",
+    noticiasClub: "Notícies", altas: "Altes", bajas: "Baixes", lesionados: "Lesionats i problemes",
+    sinMovimientosClub: "Encara no hi ha moviments registrats a la web",
   },
   it: {
     titulo: "Mundo Fichaje — Voci, ufficialità e ultime notizie di mercato",
@@ -210,7 +245,7 @@ const I18N = {
     filtrosAria: "Filtri", publicidad: "Pubblicità", publicidadAria: "Spazio pubblicitario",
     resumen: ["Movimenti", "Ufficiali", "Molto vicino", "Voci"],
     estados: { "Oficial": "Ufficiale", "Muy cerca": "Molto vicino", "Rumor": "Voce" },
-    tipos: { "Fichaje": "Acquisto", "Cesión": "Prestito", "Salida": "Cessione", "Renovación": "Rinnovo" },
+    tipos: { "Fichaje": "Acquisto", "Cesión": "Prestito", "Salida": "Cessione", "Renovación": "Rinnovo", "Lesión": "Infortunio" },
     fuente: "Fonte", leerNoticia: "Leggi la notizia", foto: "Foto", fotosReales: "Foto reali",
     origen: "origine", destino: "destinazione",
     altPartido: (j) => `${j} in partita`,
@@ -236,6 +271,13 @@ const I18N = {
     volverTodas: "← Tutti i campionati",
     verLiga: (l) => `Vedi squadre e movimenti de ${l}`,
     filtrarClub: (c) => `Filtra i movimenti de ${c}`,
+    volver: "← Indietro", verEnMercado: "Vedi nel mercato", verFicha: (c) => `Vedi la scheda de ${c}`,
+    noEncontrada: "Pagina non trovata",
+    noEncontradaTexto: "La notizia o il club potrebbero non essere più sul sito. Torna alla home per i movimenti di oggi.",
+    clubLiga: "Campionato", clubFundacion: "Fondazione", clubEstadio: "Stadio", clubAforo: "Capienza",
+    clubCiudad: "Città", clubPais: "Paese", datosFuente: "Dati: Wikipedia",
+    noticiasClub: "Notizie", altas: "Acquisti", bajas: "Cessioni", lesionados: "Infortunati e problemi",
+    sinMovimientosClub: "Nessun movimento ancora registrato sul sito",
   },
   zh: {
     titulo: "Mundo Fichaje — 转会传闻、官宣与市场最新消息",
@@ -248,7 +290,7 @@ const I18N = {
     filtrosAria: "筛选", publicidad: "广告", publicidadAria: "广告位",
     resumen: ["转会动态", "已官宣", "非常接近", "传闻"],
     estados: { "Oficial": "已官宣", "Muy cerca": "非常接近", "Rumor": "传闻" },
-    tipos: { "Fichaje": "引援", "Cesión": "租借", "Salida": "离队", "Renovación": "续约" },
+    tipos: { "Fichaje": "引援", "Cesión": "租借", "Salida": "离队", "Renovación": "续约", "Lesión": "伤病" },
     fuente: "来源", leerNoticia: "阅读新闻", foto: "照片", fotosReales: "真实照片",
     origen: "原俱乐部", destino: "目标俱乐部",
     altPartido: (j) => `${j} 在比赛中`,
@@ -274,6 +316,13 @@ const I18N = {
     volverTodas: "← 全部联赛",
     verLiga: (l) => `查看 ${l} 的球队与转会动态`,
     filtrarClub: (c) => `筛选 ${c} 的转会动态`,
+    volver: "← 返回", verEnMercado: "在转会市场中查看", verFicha: (c) => `查看 ${c} 的资料`,
+    noEncontrada: "未找到该页面",
+    noEncontradaTexto: "该新闻或俱乐部可能已不在本站。返回首页查看今日动态。",
+    clubLiga: "联赛", clubFundacion: "成立", clubEstadio: "球场", clubAforo: "容量",
+    clubCiudad: "城市", clubPais: "国家", datosFuente: "数据来源：维基百科",
+    noticiasClub: "新闻", altas: "引援", bajas: "离队", lesionados: "伤病与问题",
+    sinMovimientosClub: "本站暂无登记的转会动态",
   },
 };
 function idiomaInicial() {
@@ -300,6 +349,98 @@ function claseEstado(e) {
 function fechaBonita(iso) {
   const d = new Date(iso + "T12:00:00");
   return isNaN(d) ? iso : d.toLocaleDateString(LOCALES[idioma], { day: "numeric", month: "short" });
+}
+function fechaLarga(iso) {
+  const d = new Date(iso + "T12:00:00");
+  return isNaN(d) ? iso : d.toLocaleDateString(LOCALES[idioma], { day: "numeric", month: "long", year: "numeric" });
+}
+
+/* --- Fase 2: artículos, última hora y fichas de club ---
+   Datos nuevos por movimiento (los fusiona el coordinador): id (slug),
+   articulo {titular, entradilla, cuerpo[]}, articulo_i18n {en,fr,de,ca,it,zh},
+   ultima_hora (bool) y ultima_hora_en (ISO o null). Todo con fallback: sin
+   esos campos la web se comporta como en la fase 1. Las fichas de club viven
+   en clubes.js (window.CLUBES_FICHA); si el archivo aún no existe, se usa
+   solo lo que ya trae escudos.js y nada se inventa. */
+/* MF-PURAS-INICIO (funciones sin DOM, probadas con node extrayendo este bloque) */
+function normalizar(s) {
+  return String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+}
+function slugClub(nombre) {
+  return normalizar(nombre).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+const ULTIMA_HORA_MS = 6 * 60 * 60 * 1000;
+function esUltimaHoraVigente(m, ahora) {
+  if (!m || m.ultima_hora !== true || !m.ultima_hora_en) return false;
+  const cuando = new Date(m.ultima_hora_en).getTime();
+  if (isNaN(cuando)) return false;
+  const edad = (ahora ?? Date.now()) - cuando;
+  // Vigente solo dentro de las 6 horas siguientes (con 5 min de margen por
+  // si el reloj de quien publica va un pelín por delante). Caducado = no se
+  // muestra aunque ultima_hora siga a true.
+  return edad >= -5 * 60 * 1000 && edad <= ULTIMA_HORA_MS;
+}
+function parseRuta(hash) {
+  const h = String(hash ?? "");
+  if (h === "" || h === "#" || h === "#/") return { tipo: "portada" };
+  let m = h.match(/^#\/noticia\/(.+)$/);
+  if (m) { try { return { tipo: "noticia", id: decodeURIComponent(m[1]) }; } catch (e) { return { tipo: "noticia", id: m[1] }; } }
+  m = h.match(/^#\/club\/(.+)$/);
+  if (m) { try { return { tipo: "club", slug: decodeURIComponent(m[1]) }; } catch (e) { return { tipo: "club", slug: m[1] }; } }
+  return { tipo: "no-encontrada" };
+}
+function mencionaClub(texto, terminos) {
+  const limpio = normalizar(texto);
+  return terminos.some((termino) => {
+    if (!termino) return false;
+    const escapado = termino.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp("(^|[^a-z0-9])" + escapado + "([^a-z0-9]|$)").test(limpio);
+  });
+}
+/* MF-PURAS-FIN */
+function idMovimiento(m) {
+  // id del esquema nuevo; fallback estable para datos de fase 1 sin id.
+  return m.id || slugClub(`${m.jugador}-${m.fecha}`);
+}
+function enlaceNoticia(m) {
+  return "#/noticia/" + encodeURIComponent(idMovimiento(m));
+}
+function articuloDe(m) {
+  const traducido = idioma !== "es" && m.articulo_i18n ? m.articulo_i18n[idioma] : null;
+  const base = m.articulo || null;
+  if (!traducido && !base) return null;
+  // Por campo: si la traducción trae titular pero no cuerpo, el cuerpo cae
+  // al artículo en español en vez de dejar la vista vacía.
+  return {
+    titular: (traducido && traducido.titular) || (base && base.titular) || "",
+    entradilla: (traducido && traducido.entradilla) || (base && base.entradilla) || "",
+    cuerpo: (traducido && Array.isArray(traducido.cuerpo) && traducido.cuerpo.length ? traducido.cuerpo : null) ||
+      (base && Array.isArray(base.cuerpo) ? base.cuerpo : []),
+  };
+}
+function titularDe(m) {
+  const a = articuloDe(m);
+  return (a && a.titular) || m.jugador;
+}
+function detalleDe(m) {
+  const a = articuloDe(m);
+  return (a && a.entradilla) || (m.detalle_i18n && m.detalle_i18n[idioma]) || m.detalle || "";
+}
+function cartelUltimaHora(m) {
+  return esUltimaHoraVigente(m)
+    ? `<span class="cartel-ultima-hora" role="status">${esc(t().ultimaHora)}</span>` : "";
+}
+function creditoFoto(m) {
+  if (!m.foto_fuente) return "";
+  return m.foto_fuente2
+    ? `${t().fotosReales}: <a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">${t().origen}</a> · <a href="${esc(m.foto_fuente2)}" target="_blank" rel="noopener noreferrer">${t().destino}</a> · ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons`
+    : `<a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">${t().foto}: ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons</a>`;
+}
+function fotoSrc(m) {
+  return (window.IMG_DATA || {})[m.foto] || m.foto || "";
+}
+function altFoto(m) {
+  return m.foto_fuente2 ? t().altDiptico(m.desde, m.hacia) : t().altPartido(m.jugador);
 }
 function cuentaAtras(mercado) {
   const ahora = new Date(), abre = new Date(mercado.apertura), cierra = new Date(mercado.cierre);
@@ -374,8 +515,8 @@ function ladoRuta(clubes, clase) {
     <span class="nombre-club">${esc(nombres)}${clubes.nota ? `<small>${esc(traducirNota(clubes.nota))}</small>` : ""}</span>
   </div>`;
 }
-function bandaRuta(m, grande) {
-  return `<div class="banda-ruta ${claseEstado(m.estado)}${grande ? " banda-grande" : ""}" aria-label="${esc(t().deA(m.desde, m.hacia))}">
+function bandaRuta(m, grande, estatica) {
+  return `<div class="banda-ruta ${claseEstado(m.estado)}${grande ? " banda-grande" : ""}${estatica ? " banda-estatica" : ""}" aria-label="${esc(t().deA(m.desde, m.hacia))}">
     ${ladoRuta(parseClubes(m.desde), "lado-desde")}
     <span class="flecha-ruta" aria-hidden="true"><i>›</i><i>›</i><i>›</i></span>
     ${ladoRuta(parseClubes(m.hacia), "lado-hacia")}
@@ -420,29 +561,30 @@ function etiquetarFiltros() {
   $("filtros").setAttribute("aria-label", t().filtrosAria);
 }
 function tarjeta(m) {
-  const credito = m.foto_fuente2
-    ? `${t().fotosReales}: <a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">${t().origen}</a> · <a href="${esc(m.foto_fuente2)}" target="_blank" rel="noopener noreferrer">${t().destino}</a> · ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons`
-    : `<a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">${t().foto}: ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons</a>`;
   const archivo = String(m.foto || "").split("/").pop();
-  const alt = m.foto_fuente2 ? t().altDiptico(m.desde, m.hacia) : t().altPartido(m.jugador);
-  const detalle = (m.detalle_i18n && m.detalle_i18n[idioma]) || m.detalle;
-  const cabecera = `<img src="${esc((window.IMG_DATA || {})[m.foto] || m.foto)}" alt="${esc(alt)}" loading="lazy" style="object-position:${ENCUADRE[archivo] || "50% 18%"}">`;
+  const titular = titularDe(m);
+  const enlace = enlaceNoticia(m);
+  const vigente = esUltimaHoraVigente(m);
+  // Imagen y titular enlazan al artículo propio (#/noticia/<id>); el clic
+  // avisa al popunder (consentimiento.js) sin bloquear la navegación.
+  // La fuente externa queda pequeña en el pie de la tarjeta.
   return `<article class="tarjeta ${claseEstado(m.estado)}">
-    <figure class="cabecera-tarjeta">
-      ${cabecera}
+    <figure class="cabecera-tarjeta${vigente ? " con-ultima-hora" : ""}">
+      <a class="enlace-foto" href="${esc(enlace)}" data-mf-popunder aria-label="${esc(titular)}"><img src="${esc(fotoSrc(m))}" alt="${esc(altFoto(m))}" loading="lazy" style="object-position:${ENCUADRE[archivo] || "50% 18%"}"></a>
       <div class="velo"></div>
+      ${cartelUltimaHora(m)}
       <div class="fila-etiquetas">
         <span class="etiqueta ${claseEstado(m.estado)}">${esc(t().estados[m.estado] || m.estado)}</span>
         <span class="etiqueta etiqueta-liga">${esc(m.liga)}</span>
         <span class="etiqueta etiqueta-tipo">${esc(t().tipos[m.tipo] || m.tipo)}</span>
         <span class="fecha">${esc(fechaBonita(m.fecha))}</span>
       </div>
-      <h3>${esc(m.jugador)}</h3>
+      <h3${titular !== m.jugador ? ' class="titular-largo"' : ""}><a class="enlace-titular" href="${esc(enlace)}" data-mf-popunder>${esc(titular)}</a></h3>
       ${bandaRuta(m, false)}
     </figure>
-    <figcaption class="credito">${credito}</figcaption>
-    <p class="detalle">${esc(detalle)}</p>
-    <p class="fuente">${t().fuente}: ${esc(m.fuente)} · <a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${t().leerNoticia}</a></p>
+    <figcaption class="credito">${creditoFoto(m)}</figcaption>
+    <p class="detalle">${esc(detalleDe(m))}</p>
+    <p class="fuente">${t().fuente}: ${m.url ? `<a class="fuente-externa" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${esc(m.fuente)}</a>` : esc(m.fuente)} · <a href="${esc(enlace)}">${t().leerNoticia}</a></p>
   </article>`;
 }
 function pintar() {
@@ -465,9 +607,9 @@ function textoSobre(hex) {
   return lum > 0.72 ? "#14141c" : "#ffffff";
 }
 function botonEscudo(e, esLiga) {
-  const etiqueta = esLiga ? t().verLiga(e.nombre) : t().filtrarClub(e.nombre);
+  const etiqueta = esLiga ? t().verLiga(e.nombre) : t().verFicha(e.nombre);
   return `<button type="button" class="escudo-btn${esLiga ? " escudo-liga" : ""}"
-      data-liga="${esc(e.liga)}" data-buscar="${esc(esLiga ? "" : e.buscar)}"
+      data-liga="${esc(e.liga)}" data-buscar="${esc(esLiga ? "" : e.buscar)}" data-slug="${esc(esLiga ? "" : slugClub(e.nombre))}"
       title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">
     <span class="escudo-disco">
       <img src="${esc(e.escudo)}" alt="" loading="lazy" referrerpolicy="no-referrer"
@@ -505,28 +647,245 @@ function pintarEscudos() {
   });
   rejilla.querySelectorAll(".escudo-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      if (btn.dataset.buscar) {
-        // Equipo: filtra por ese club con el nombre usado en los datos.
-        $("buscador").value = btn.dataset.buscar;
-      } else {
-        // Liga: selecciona la liga y muestra sus equipos.
-        $("filtroLiga").value = btn.dataset.liga;
-        $("buscador").value = "";
-        pintarEscudos();
+      if (btn.dataset.slug) {
+        // Equipo: abre su ficha (#/club/<slug>); desde ahí, «Ver en el
+        // mercado» vuelve a la portada filtrando por ese club.
+        irA("#/club/" + encodeURIComponent(btn.dataset.slug));
+        return;
       }
+      // Liga: selecciona la liga, muestra sus equipos y vuelve a portada.
+      $("filtroLiga").value = btn.dataset.liga;
+      $("buscador").value = "";
+      pintarEscudos();
       pintar();
       marcarEscudoActivo();
+      if (parseRuta(window.location.hash).tipo !== "portada") irA("#/");
     });
   });
   marcarEscudoActivo();
 }
 function marcarEscudoActivo() {
   const q = $("buscador").value.trim().toLowerCase();
+  const ruta = parseRuta(window.location.hash);
   document.querySelectorAll(".escudo-btn").forEach((btn) => {
-    const activo = !!btn.dataset.buscar && btn.dataset.buscar.toLowerCase() === q;
+    const activo = (!!btn.dataset.buscar && btn.dataset.buscar.toLowerCase() === q) ||
+      (ruta.tipo === "club" && btn.dataset.slug === ruta.slug);
     btn.classList.toggle("escudo-activo", activo);
     btn.setAttribute("aria-pressed", activo ? "true" : "false");
   });
+}
+/* --- Vistas detalle: artículo y ficha de club (hash routing) --- */
+let navegacionesInternas = 0; // cambios de hash dentro de la web (para «Volver»)
+let bajarAlMercado = false;   // «Ver en el mercado»: bajar a los filtros al llegar
+function irA(hash) {
+  if (window.location.hash === hash) pintarVista(true);
+  else window.location.hash = hash;
+}
+function botonVolver() {
+  return `<button type="button" class="boton-volver" data-volver>${esc(t().volver)}</button>`;
+}
+function vistaNoEncontrada() {
+  return `${botonVolver()}
+    <div class="no-encontrada"><h2>${esc(t().noEncontrada)}</h2><p>${esc(t().noEncontradaTexto)}</p></div>`;
+}
+function filaEtiquetas(m, conFechaLarga) {
+  return `<div class="fila-etiquetas-articulo">
+    <span class="etiqueta ${claseEstado(m.estado)}">${esc(t().estados[m.estado] || m.estado)}</span>
+    <span class="etiqueta etiqueta-liga">${esc(m.liga)}</span>
+    <span class="etiqueta etiqueta-tipo">${esc(t().tipos[m.tipo] || m.tipo)}</span>
+    <span class="fecha-articulo">${esc(conFechaLarga ? fechaLarga(m.fecha) : fechaBonita(m.fecha))}</span>
+  </div>`;
+}
+function huecoPublicidadArticulo() {
+  // Contenedor que consentimiento.js rellena solo tras aceptar las cookies
+  // (window.MF_ads.pintarNativoArticulo). Sin consentimiento queda vacío.
+  return `<aside class="slot-publicidad slot-articulo" aria-label="${esc(t().publicidadAria)}">
+    <span class="slot-etiqueta">${esc(t().publicidad)}</span>
+    <div class="slot-banner" data-adsterra-nativo-articulo></div>
+  </aside>`;
+}
+function vistaArticulo(m) {
+  const a = articuloDe(m) || { titular: "", entradilla: "", cuerpo: [] };
+  const titular = a.titular || m.jugador;
+  const entradilla = a.entradilla || detalleDe(m);
+  const archivo = String(m.foto || "").split("/").pop();
+  const parrafos = a.cuerpo.filter((p) => String(p).trim()).map((p) => `<p>${esc(p)}</p>`);
+  // Publicidad dentro del artículo: tras el segundo párrafo si hay cuerpo
+  // suficiente; si no, tras la entradilla.
+  const corte = parrafos.length >= 3 ? 2 : 0;
+  const cuerpoHtml = parrafos.slice(0, corte).join("") + huecoPublicidadArticulo() + parrafos.slice(corte).join("");
+  return `${botonVolver()}
+  <article class="articulo">
+    ${esUltimaHoraVigente(m) ? `<p class="cartel-ultima-hora cartel-articulo" role="status">${esc(t().ultimaHora)}</p>` : ""}
+    <figure class="foto-articulo">
+      <img src="${esc(fotoSrc(m))}" alt="${esc(altFoto(m))}" style="object-position:${ENCUADRE[archivo] || "50% 18%"}">
+      <figcaption class="credito">${creditoFoto(m)}</figcaption>
+    </figure>
+    ${bandaRuta(m, true, true)}
+    ${filaEtiquetas(m, true)}
+    <h2>${esc(titular)}</h2>
+    ${entradilla ? `<p class="entradilla">${esc(entradilla)}</p>` : ""}
+    <div class="cuerpo-articulo">${cuerpoHtml}</div>
+    <p class="fuente fuente-articulo">${t().fuente}: ${esc(m.fuente)}${m.url ? ` · <a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${t().leerNoticia} ↗</a>` : ""}</p>
+  </article>`;
+}
+/* Ficha de club: clubes.js (window.CLUBES_FICHA) manda; escudos.js aporta
+   escudo/colores y, si clubes.js aún no existe, nombre/buscar/liga. Los
+   campos null o vacíos se omiten: nunca se inventan datos. */
+function escudoEquipoPorSlug(slug) {
+  const equipos = (window.ESCUDOS && window.ESCUDOS.equipos) || {};
+  for (const lista of Object.values(equipos)) {
+    const e = lista.find((x) => slugClub(x.nombre) === slug || slugClub(x.buscar) === slug);
+    if (e) return e;
+  }
+  return null;
+}
+function fichaClub(slug) {
+  const fichas = (typeof window.CLUBES_FICHA === "object" && window.CLUBES_FICHA) || {};
+  let ficha = fichas[slug] || null;
+  if (!ficha) {
+    // Por si el slug de clubes.js sale de «buscar» y no del nombre completo.
+    ficha = Object.values(fichas).find((f) => f && (f.slug === slug ||
+      slugClub(f.nombre || "") === slug || slugClub(f.buscar || "") === slug)) || null;
+  }
+  const escudo = escudoEquipoPorSlug(slug) ||
+    (ficha ? escudoEquipoPorSlug(slugClub(ficha.nombre || "")) || escudoEquipoPorSlug(slugClub(ficha.buscar || "")) : null);
+  if (!ficha && !escudo) return null;
+  return {
+    slug,
+    nombre: (ficha && ficha.nombre) || escudo.nombre,
+    buscar: (ficha && ficha.buscar) || (escudo && escudo.buscar) || (ficha && ficha.nombre),
+    liga: (ficha && ficha.liga) || (escudo && escudo.liga) || null,
+    fundacion: ficha ? ficha.fundacion : null,
+    estadio: ficha ? ficha.estadio : null,
+    aforo: ficha ? ficha.aforo : null,
+    ciudad: ficha ? ficha.ciudad : null,
+    pais: ficha ? ficha.pais : null,
+    fuente: ficha ? ficha.fuente : null,
+    escudo,
+  };
+}
+function terminosClub(ficha) {
+  const nombres = [ficha.buscar, ficha.nombre,
+    ficha.escudo && ficha.escudo.buscar, ficha.escudo && ficha.escudo.nombre];
+  return [...new Set(nombres.filter(Boolean).map(normalizar))].filter((x) => x.length >= 3);
+}
+function listaMovimientosClub(lista) {
+  if (!lista.length) return `<p class="club-vacio">${esc(t().sinMovimientosClub)}</p>`;
+  return `<ul class="club-lista">${lista.map((m) => `<li>
+    <a href="${esc(enlaceNoticia(m))}">${esc(titularDe(m))}</a>
+    <span class="club-lista-meta"><span class="etiqueta ${claseEstado(m.estado)}">${esc(t().estados[m.estado] || m.estado)}</span>
+    ${esc(t().deA(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span>
+  </li>`).join("")}</ul>`;
+}
+function vistaClub(ficha) {
+  const terminos = terminosClub(ficha);
+  const desde = movimientos.filter((m) => mencionaClub(m.desde, terminos));
+  const hacia = movimientos.filter((m) => mencionaClub(m.hacia, terminos));
+  const noticias = movimientos.filter((m) => mencionaClub(m.desde, terminos) || mencionaClub(m.hacia, terminos));
+  const lesionados = noticias.filter((m) => normalizar(m.tipo) === "lesion");
+  const dato = (etiqueta, valor) => (valor === null || valor === undefined || valor === "")
+    ? "" : `<div><dt>${esc(etiqueta)}</dt><dd>${esc(valor)}</dd></div>`;
+  const aforo = typeof ficha.aforo === "number" && isFinite(ficha.aforo)
+    ? ficha.aforo.toLocaleString(LOCALES[idioma]) : ficha.aforo;
+  const datos = [
+    dato(t().clubLiga, ficha.liga),
+    dato(t().clubFundacion, ficha.fundacion),
+    dato(t().clubEstadio, ficha.estadio),
+    dato(t().clubAforo, aforo),
+    dato(t().clubCiudad, ficha.ciudad),
+    dato(t().clubPais, ficha.pais),
+  ].join("");
+  const e = ficha.escudo;
+  const disco = e
+    ? `<span class="escudo-disco escudo-grande"><img class="club-escudo-img" src="${esc(e.escudo)}" alt="" referrerpolicy="no-referrer"
+        data-iniciales="${esc(e.iniciales)}" data-color1="${esc(e.color1)}" data-color2="${esc(e.color2)}"></span>`
+    : (() => { const c = datosClub(ficha.nombre);
+        return `<span class="escudo-disco escudo-grande"><span class="escudo-fallback" style="background:linear-gradient(135deg,${c.c1} 58%,${c.c2} 58%);color:${c.fg}">${esc(c.ini)}</span></span>`; })();
+  const seccion = (titulo, lista) => `<section class="club-seccion"><h3>${esc(titulo)}</h3>${listaMovimientosClub(lista)}</section>`;
+  return `${botonVolver()}
+  <article class="ficha-club">
+    <header class="club-cabecera">
+      ${disco}
+      <div>
+        <h2>${esc(ficha.nombre)}</h2>
+        ${ficha.liga ? `<p class="club-liga">${esc(ficha.liga)}</p>` : ""}
+        <button type="button" class="boton-mercado" data-ver-mercado data-buscar="${esc(ficha.buscar || ficha.nombre)}" data-liga="${esc(ficha.liga || "")}">${esc(t().verEnMercado)}</button>
+      </div>
+    </header>
+    ${datos ? `<dl class="club-datos">${datos}</dl>` : ""}
+    ${ficha.fuente ? `<p class="club-fuente"><a href="${esc(ficha.fuente)}" target="_blank" rel="noopener noreferrer">${esc(t().datosFuente)}</a></p>` : ""}
+    ${seccion(t().noticiasClub, noticias)}
+    ${seccion(t().altas, hacia)}
+    ${seccion(t().bajas, desde)}
+    ${seccion(t().lesionados, lesionados)}
+  </article>`;
+}
+function pintarVista(subir) {
+  const ruta = parseRuta(window.location.hash);
+  const detalle = $("vistaDetalle");
+  if (ruta.tipo === "portada") {
+    document.body.dataset.vista = "portada";
+    detalle.hidden = true;
+    detalle.innerHTML = "";
+    document.title = t().titulo;
+    if (subir) {
+      if (bajarAlMercado) { bajarAlMercado = false; $("filtros").scrollIntoView({ block: "start" }); }
+      else window.scrollTo(0, 0);
+    }
+    marcarEscudoActivo();
+    return;
+  }
+  document.body.dataset.vista = "detalle";
+  detalle.hidden = false;
+  if (!datosMercado) {
+    // Enlace compartido abierto antes de cargar los datos: se repinta al
+    // llegar el JSON (aplicarIdioma llama aquí de nuevo).
+    detalle.innerHTML = `<p class="cargando-detalle">${esc(t().cargandoMov)}</p>`;
+  } else if (ruta.tipo === "noticia") {
+    const m = movimientos.find((x) => idMovimiento(x) === ruta.id);
+    detalle.innerHTML = m ? vistaArticulo(m) : vistaNoEncontrada();
+    if (m) document.title = `${titularDe(m)} — Mundo Fichaje`;
+  } else if (ruta.tipo === "club") {
+    const ficha = fichaClub(ruta.slug);
+    detalle.innerHTML = ficha ? vistaClub(ficha) : vistaNoEncontrada();
+    if (ficha) document.title = `${ficha.nombre} — Mundo Fichaje`;
+  } else {
+    detalle.innerHTML = vistaNoEncontrada();
+  }
+  if (ruta.tipo !== "noticia" && ruta.tipo !== "club") document.title = t().titulo;
+  // Botón volver: historial interno si lo hay; si se aterrizó directo en el
+  // enlace compartido, a la portada.
+  const volver = detalle.querySelector("[data-volver]");
+  if (volver) volver.addEventListener("click", () => {
+    if (navegacionesInternas > 0) window.history.back();
+    else irA("#/");
+  });
+  const mercado = detalle.querySelector("[data-ver-mercado]");
+  if (mercado) mercado.addEventListener("click", () => {
+    $("buscador").value = mercado.dataset.buscar || "";
+    const liga = mercado.dataset.liga;
+    if (liga && [...$("filtroLiga").options].some((o) => o.value === liga)) $("filtroLiga").value = liga;
+    pintarEscudos();
+    pintar();
+    bajarAlMercado = true;
+    irA("#/");
+  });
+  const imgEscudo = detalle.querySelector(".club-escudo-img");
+  if (imgEscudo) imgEscudo.addEventListener("error", () => {
+    const span = document.createElement("span");
+    span.className = "escudo-fallback";
+    span.textContent = imgEscudo.dataset.iniciales || "?";
+    span.style.background = `linear-gradient(135deg, ${imgEscudo.dataset.color1} 58%, ${imgEscudo.dataset.color2} 58%)`;
+    span.style.color = textoSobre(imgEscudo.dataset.color1 || "#333333");
+    imgEscudo.replaceWith(span);
+  }, { once: true });
+  const huecoAd = detalle.querySelector("[data-adsterra-nativo-articulo]");
+  if (huecoAd && window.MF_ads && window.MF_ads.pintarNativoArticulo) {
+    window.MF_ads.pintarNativoArticulo(huecoAd);
+  }
+  if (subir) window.scrollTo(0, 0);
+  marcarEscudoActivo();
 }
 function pintarResumenYCinta() {
   if (!datosMercado) return;
@@ -577,6 +936,7 @@ function aplicarIdioma() {
   pintarResumenYCinta();
   pintarEscudos();
   pintar();
+  pintarVista(false); // el cambio de idioma repinta también artículo/ficha
   window.dispatchEvent(new CustomEvent("mf-idioma", { detail: idioma }));
 }
 async function cargar() {
@@ -593,6 +953,11 @@ async function cargar() {
     $("error").hidden = false;
     $("error").textContent = t().error;
     $("cuentaAtras").textContent = t().mercadoNombre;
+    if (parseRuta(window.location.hash).tipo !== "portada") {
+      $("vistaDetalle").innerHTML = `${botonVolver()}<p class="error">${esc(t().error)}</p>`;
+      const volver = $("vistaDetalle").querySelector("[data-volver]");
+      if (volver) volver.addEventListener("click", () => irA("#/"));
+    }
   }
 }
 $("buscador").addEventListener("input", () => { pintar(); marcarEscudoActivo(); });
@@ -604,11 +969,23 @@ $("volverLigas").addEventListener("click", () => {
   $("buscador").value = "";
   pintarEscudos();
   pintar();
+  if (parseRuta(window.location.hash).tipo !== "portada") irA("#/");
 });
 $("selectorIdioma").addEventListener("change", (e) => {
   idioma = IDIOMAS.includes(e.target.value) ? e.target.value : "es";
   try { window.localStorage.setItem("mf-idioma", idioma); } catch (err) { /* sin almacenamiento */ }
   aplicarIdioma();
+});
+window.addEventListener("hashchange", () => {
+  navegacionesInternas += 1;
+  pintarVista(true);
+});
+// Popunder (preparado en consentimiento.js): primer clic en imagen/titular
+// de tarjeta. No bloquea la navegación; sin código pegado no hace nada.
+document.addEventListener("click", (e) => {
+  if (e.target.closest && e.target.closest("[data-mf-popunder]") && window.MF_popunderAlClic) {
+    window.MF_popunderAlClic();
+  }
 });
 aplicarIdioma();
 cargar();

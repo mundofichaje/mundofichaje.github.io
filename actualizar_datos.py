@@ -2,26 +2,46 @@
 """Valida data/movimientos.json antes de publicar.
 
 Procedimiento de actualización (lo ejecuta Muse por cron, mañana y tarde):
-1. Buscar novedades del mercado (oficiales, muy cerca, rumores) en medios
-   deportivos y anuncios de clubes.
+1. Buscar novedades del mercado (oficiales, muy cerca, rumores, lesiones
+   relevantes) en medios deportivos y anuncios de clubes.
 2. Reescribir data/movimientos.json manteniendo el formato y actualizando
-   el campo "actualizado". Cada movimiento con fuente y URL verificadas.
+   el campo "actualizado". Cada movimiento con fuente y URL verificadas,
+   artículo propio (titular, entradilla, cuerpo) y sus traducciones.
 3. Ejecutar este script: si pasa, subir el cambio a GitHub (rama main) y
    GitHub Pages republica la web automáticamente.
+
+Regla SUSTITUIR, NO ACUMULAR: cada historia/personaje/rumor vive una sola
+vez en los datos. Cuando una historia se mueve (cambia el estado, el club
+de destino, la cifra...), se SUSTITUYE el item existente conservando su
+"id", y se actualizan fecha, detalle, artículo y ultima_hora. Nunca se
+añade un segundo item para la misma historia. El validador rechaza ids
+duplicados y dos items con el mismo jugador y tipo.
 """
 import json
+import re
 import sys
+from datetime import datetime
 from pathlib import Path
 
 RUTA = Path(__file__).parent / "data" / "movimientos.json"
 ESTADOS = {"Oficial", "Muy cerca", "Rumor"}
-TIPOS = {"Fichaje", "Cesión", "Salida", "Renovación"}
-CAMPOS = ["jugador", "desde", "hacia", "tipo", "estado", "liga",
+TIPOS = {"Fichaje", "Cesión", "Salida", "Renovación", "Lesión"}
+CAMPOS = ["id", "jugador", "desde", "hacia", "tipo", "estado", "liga",
           "fecha", "detalle", "fuente", "url",
           "foto", "foto_autor", "foto_licencia"]
 # La web es multilingue (es/en/fr/de/ca/it/zh): cada movimiento lleva
-# detalle_i18n con el detalle traducido a los 6 idiomas no espanoles.
-IDIOMAS_DETALLE = {"en", "fr", "de", "ca", "it", "zh"}
+# detalle_i18n y articulo_i18n con las 6 traducciones no espanolas.
+IDIOMAS = {"en", "fr", "de", "ca", "it", "zh"}
+SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+
+
+def articulo_valido(a) -> bool:
+    return (isinstance(a, dict)
+            and bool(str(a.get("titular", "")).strip())
+            and bool(str(a.get("entradilla", "")).strip())
+            and isinstance(a.get("cuerpo"), list)
+            and len(a["cuerpo"]) >= 2
+            and all(str(p).strip() for p in a["cuerpo"]))
 
 
 def main() -> int:
@@ -32,18 +52,52 @@ def main() -> int:
     movimientos = datos.get("movimientos", [])
     if not movimientos:
         errores.append("No hay movimientos")
+    ids_vistos = {}
+    historias_vistas = {}
     for i, m in enumerate(movimientos):
+        quien = m.get("jugador", "?")
         for campo in CAMPOS:
             if not str(m.get(campo, "")).strip():
-                errores.append(f"Movimiento {i} ({m.get('jugador', '?')}): falta '{campo}'")
+                errores.append(f"Movimiento {i} ({quien}): falta '{campo}'")
+        # Sustituir, no acumular: un solo item por historia.
+        if m.get("id") in ids_vistos:
+            errores.append(f"Movimiento {i} ({quien}): id duplicado '{m.get('id')}' "
+                           f"(ya en {ids_vistos[m.get('id')]}) — sustituir, no acumular")
+        ids_vistos[m.get("id")] = i
+        if m.get("id") and not SLUG.match(str(m["id"])):
+            errores.append(f"Movimiento {i} ({quien}): id no es slug válido '{m['id']}'")
+        historia = (str(m.get("jugador", "")).strip().lower(), m.get("tipo"))
+        if historia in historias_vistas:
+            errores.append(f"Movimiento {i} ({quien}): historia duplicada "
+                           f"(mismo jugador y tipo que {historias_vistas[historia]}) "
+                           "— sustituir el item, no acumular")
+        historias_vistas[historia] = i
         if m.get("estado") not in ESTADOS:
             errores.append(f"Movimiento {i}: estado no válido '{m.get('estado')}'")
         if m.get("tipo") not in TIPOS:
             errores.append(f"Movimiento {i}: tipo no válido '{m.get('tipo')}'")
         i18n = m.get("detalle_i18n") or {}
-        if set(i18n) != IDIOMAS_DETALLE or not all(str(v).strip() for v in i18n.values()):
-            errores.append(f"Movimiento {i} ({m.get('jugador', '?')}): detalle_i18n debe "
+        if set(i18n) != IDIOMAS or not all(str(v).strip() for v in i18n.values()):
+            errores.append(f"Movimiento {i} ({quien}): detalle_i18n debe "
                            "traer en/fr/de/ca/it/zh no vacios")
+        # Artículo propio obligatorio, en español y en los 6 idiomas.
+        if not articulo_valido(m.get("articulo")):
+            errores.append(f"Movimiento {i} ({quien}): articulo debe traer titular, "
+                           "entradilla y cuerpo de 2+ párrafos")
+        ai18n = m.get("articulo_i18n") or {}
+        if set(ai18n) != IDIOMAS or not all(articulo_valido(ai18n.get(k)) for k in IDIOMAS):
+            errores.append(f"Movimiento {i} ({quien}): articulo_i18n debe traer "
+                           "en/fr/de/ca/it/zh con titular, entradilla y cuerpo")
+        # Última hora: booleano + marca temporal ISO cuando es true.
+        # La web solo muestra el cartel si la marca tiene menos de 6 horas.
+        if not isinstance(m.get("ultima_hora"), bool):
+            errores.append(f"Movimiento {i} ({quien}): ultima_hora debe ser true/false")
+        elif m["ultima_hora"]:
+            try:
+                datetime.fromisoformat(str(m.get("ultima_hora_en", "")))
+            except ValueError:
+                errores.append(f"Movimiento {i} ({quien}): ultima_hora_en debe ser "
+                               "una marca ISO válida cuando ultima_hora es true")
         if not str(m.get("url", "")).startswith("http"):
             errores.append(f"Movimiento {i}: URL no válida")
         # Foto real con licencia libre de Commons. En dípticos origen/destino,

@@ -13,6 +13,23 @@
   var banner = null;
   var botonAceptar = null;
 
+  /* ============================================================
+     POPUNDER DE ADSTERRA — PREPARADO, AÚN SIN CÓDIGO
+     ------------------------------------------------------------
+     Jose: cuando Adsterra te dé el código Popunder para
+     mundofichaje.github.io, pégalo entre las comillas de «codigo»
+     aquí abajo (el snippet completo <script ...></script> o solo
+     la URL del script, ambas formas valen). No hay que tocar nada
+     más: con el código pegado, el popunder se inyectará como
+     máximo UNA vez por sesión y solo si el visitante ha aceptado
+     las cookies, al primer clic en la imagen o el titular de una
+     tarjeta. Mientras «codigo» esté vacío, no se carga nada.
+     ============================================================ */
+  var POPUNDER = {
+    codigo: "" /* PEGAR AQUÍ el código Popunder de Adsterra cuando Jose lo pase */,
+    claveSesion: "mf-popunder-sesion"
+  };
+
   function leerEleccion() {
     try {
       var valor = window.localStorage.getItem(CLAVE);
@@ -91,39 +108,112 @@
     return 1;
   }
 
-  function cargarBanners() {
-    /* Un solo tamaño por hueco según el ancho inicial (728x90 si cabe,
-       320x50 en móvil). Cada banner va en un iframe srcdoc aislado, así
-       atOptions nunca es global ni choca entre cabecera y pie. */
+  /* Banner responsive (728x90 si cabe, 320x50 en móvil). Cada banner va en
+     un iframe srcdoc aislado, así atOptions nunca es global ni choca entre
+     huecos (cabecera, pie y artículo pueden coexistir). */
+  function cfgBanner() {
     var ANCHO = { key: "bf398abee24766e74411826d8314db58", width: 728, height: 90, src: "https://bauval.org/22/bf398abee24766e74411826d8314db58" };
     var MOVIL = { key: "31879a672564dfc5dbaf79c114fc4d8d", width: 320, height: 50, src: "https://bauval.org/22/31879a672564dfc5dbaf79c114fc4d8d" };
-    var cfg = window.matchMedia("(min-width: 768px)").matches ? ANCHO : MOVIL;
+    return window.matchMedia("(min-width: 768px)").matches ? ANCHO : MOVIL;
+  }
+  function pintarBannerEn(hueco) {
+    if (!hueco || hueco.querySelector("iframe")) {
+      return 0;
+    }
+    var cfg = cfgBanner();
+    var f = document.createElement("iframe");
+    f.width = cfg.width;
+    f.height = cfg.height;
+    f.title = textos.publicidad;
+    f.setAttribute("scrolling", "no");
+    f.style.cssText = "border:0;display:block;margin:0 auto;max-width:100%;overflow:hidden";
+    f.srcdoc = "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style></head><body>"
+      + "<script>atOptions = { 'key' : '" + cfg.key + "', 'format' : 'iframe', 'height' : " + cfg.height + ", 'width' : " + cfg.width + ", 'params' : {} };<\/script>"
+      + "<script src=\"" + cfg.src + "\"><\/script>"
+      + "</body></html>";
+    hueco.appendChild(f);
+    return 1;
+  }
+  function cargarBanners() {
     var inyectados = 0;
     document.querySelectorAll("[data-adsterra-banner]").forEach(function (hueco) {
-      if (hueco.querySelector("iframe")) {
-        return;
-      }
-      var f = document.createElement("iframe");
-      f.width = cfg.width;
-      f.height = cfg.height;
-      f.title = textos.publicidad;
-      f.setAttribute("scrolling", "no");
-      f.style.cssText = "border:0;display:block;margin:0 auto;max-width:100%;overflow:hidden";
-      f.srcdoc = "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style></head><body>"
-        + "<script>atOptions = { 'key' : '" + cfg.key + "', 'format' : 'iframe', 'height' : " + cfg.height + ", 'width' : " + cfg.width + ", 'params' : {} };<\/script>"
-        + "<script src=\"" + cfg.src + "\"><\/script>"
-        + "</body></html>";
-      hueco.appendChild(f);
-      inyectados += 1;
+      inyectados += pintarBannerEn(hueco);
     });
     return inyectados;
   }
 
+  /* Hueco publicitario dentro del artículo (app.js pinta el contenedor
+     [data-adsterra-nativo-articulo] y llama a MF_ads.pintarNativoArticulo).
+     DECISIÓN: no se duplica el nativo de portada. El nativo de Adsterra
+     usa un id de contenedor fijo (container-596a...) y un solo script por
+     página; un segundo nativo con el mismo id chocaría con el de portada
+     y probablemente no rellenaría. En su lugar, el artículo reutiliza el
+     banner responsive de arriba (iframe srcdoc aislado, sin choque de
+     atOptions). Idempotente: si el hueco ya tiene iframe, no repite; sin
+     consentimiento aceptado no inyecta nada y deja el hueco listo para
+     cuando el visitante acepte (cargarPublicidad lo rellena entonces). */
+  function pintarNativoArticulo(hueco) {
+    if (!hueco || hueco.querySelector("iframe")) {
+      return 0;
+    }
+    if (leerEleccion() !== ACEPTADO) {
+      return 0;
+    }
+    return pintarBannerEn(hueco);
+  }
+  window.MF_ads = { pintarNativoArticulo: pintarNativoArticulo };
+
+  /* Popunder: lo llama app.js al clic en imagen/titular de tarjeta
+     (window.MF_popunderAlClic). Solo actúa si hay código pegado en
+     POPUNDER.codigo, el visitante aceptó las cookies y aún no se ha
+     inyectado en esta sesión (sessionStorage). Nunca bloquea el clic. */
+  window.MF_popunderAlClic = function () {
+    try {
+      var codigo = String(POPUNDER.codigo || "").trim();
+      if (!codigo || leerEleccion() !== ACEPTADO) {
+        return;
+      }
+      if (window.sessionStorage.getItem(POPUNDER.claveSesion)) {
+        return;
+      }
+      window.sessionStorage.setItem(POPUNDER.claveSesion, "1");
+      if (/^https?:\/\/\S+$/.test(codigo)) {
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = codigo;
+        document.body.appendChild(s);
+        return;
+      }
+      if (codigo.indexOf("<") === -1) {
+        var inline = document.createElement("script");
+        inline.textContent = codigo;
+        document.body.appendChild(inline);
+        return;
+      }
+      /* Snippet HTML: los <script> metidos con innerHTML no se ejecutan,
+         así que se recrean uno a uno copiando src y atributos. */
+      var caja = document.createElement("div");
+      caja.innerHTML = codigo;
+      caja.querySelectorAll("script").forEach(function (viejo) {
+        var nuevo = document.createElement("script");
+        for (var i = 0; i < viejo.attributes.length; i++) {
+          nuevo.setAttribute(viejo.attributes[i].name, viejo.attributes[i].value);
+        }
+        nuevo.textContent = viejo.textContent;
+        document.body.appendChild(nuevo);
+      });
+    } catch (e) {
+      /* El popunder jamás debe romper la navegación. */
+    }
+  };
+
   function cargarPublicidad() {
+    var huecoArticulo = document.querySelector("[data-adsterra-nativo-articulo]");
+    var enArticulo = huecoArticulo ? pintarNativoArticulo(huecoArticulo) : 0;
     if (publicidadCargada) {
       return;
     }
-    if (cargarNativo() + cargarBanners() > 0) {
+    if (cargarNativo() + cargarBanners() + enArticulo > 0) {
       publicidadCargada = true;
     }
   }

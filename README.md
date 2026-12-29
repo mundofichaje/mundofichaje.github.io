@@ -80,9 +80,9 @@ Cada movimiento lleva, además de los campos de la fase 1:
 
 Cada historia/personaje/rumor vive **una sola vez** en los datos. Cuando se mueve (cambia estado, destino, cifra…), se **sustituye el item existente conservando su `id`** y se actualizan `fecha`, `detalle`, artículo, traducciones y `ultima_hora`. Nunca un segundo item para la misma historia: el validador rechaza ids duplicados y dos items con el mismo jugador y tipo.
 
-### Popunder de Adsterra (pendiente del código de Jose)
+### Popunder de Adsterra (instalado 2026-12-29)
 
-El gancho está preparado en `consentimiento.js`: constante `POPUNDER` con `codigo: ""` marcado «PEGAR AQUÍ». Cuando Jose pase el código Popunder de Adsterra, se pega ahí (vale el snippet `<script>` completo o solo la URL). Solo se inyecta si el visitante aceptó las cookies, como máximo **una vez por sesión**, al primer clic en imagen/titular de una tarjeta, sin bloquear la apertura del artículo. Sin código, no hace nada.
+Jose suministró el código Popunder de Adsterra para `mundofichaje.github.io` y quedó instalado en la constante `POPUNDER` de `consentimiento.js`. Se carga de forma diferida solo si el visitante aceptó las cookies, como máximo **una vez por sesión**, armado para que el clic que lo dispare sea el de la imagen/titular de la noticia en la medida de lo posible, sin bloquear la apertura del artículo.
 
 ### Imágenes y vídeos
 

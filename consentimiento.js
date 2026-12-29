@@ -14,19 +14,15 @@
   var botonAceptar = null;
 
   /* ============================================================
-     POPUNDER DE ADSTERRA — PREPARADO, AÚN SIN CÓDIGO
+     POPUNDER DE ADSTERRA — INSTALADO (código de Jose, 2026-12-29)
      ------------------------------------------------------------
-     Jose: cuando Adsterra te dé el código Popunder para
-     mundofichaje.github.io, pégalo entre las comillas de «codigo»
-     aquí abajo (el snippet completo <script ...></script> o solo
-     la URL del script, ambas formas valen). No hay que tocar nada
-     más: con el código pegado, el popunder se inyectará como
-     máximo UNA vez por sesión y solo si el visitante ha aceptado
-     las cookies, al primer clic en la imagen o el titular de una
-     tarjeta. Mientras «codigo» esté vacío, no se carga nada.
+     Se carga de forma diferida solo tras aceptar las cookies,
+     como máximo UNA vez por sesión, para que el clic que lo
+     dispare sea el de la imagen/noticia en la medida de lo
+     posible. Nunca bloquea la apertura del artículo.
      ============================================================ */
   var POPUNDER = {
-    codigo: "" /* PEGAR AQUÍ el código Popunder de Adsterra cuando Jose lo pase */,
+    codigo: '<script data-cfasync="false" src="https://abscloud.org/1/42078a9ca128c30d4b84fa8cb8ed261e"></script>',
     claveSesion: "mf-popunder-sesion"
   };
 
@@ -167,6 +163,16 @@
      (window.MF_popunderAlClic). Solo actúa si hay código pegado en
      POPUNDER.codigo, el visitante aceptó las cookies y aún no se ha
      inyectado en esta sesión (sessionStorage). Nunca bloquea el clic. */
+  var popunderProgramado = false;
+  function programarPopunder() {
+    if (popunderProgramado || leerEleccion() !== ACEPTADO) {
+      return;
+    }
+    popunderProgramado = true;
+    /* Diferido: da tiempo a que el visitante llegue a una noticia;
+       el script queda armado para el clic en la imagen/titular. */
+    window.setTimeout(function () { window.MF_popunderAlClic(); }, 1500);
+  }
   window.MF_popunderAlClic = function () {
     try {
       var codigo = String(POPUNDER.codigo || "").trim();
@@ -208,6 +214,7 @@
   };
 
   function cargarPublicidad() {
+    programarPopunder();
     var huecoArticulo = document.querySelector("[data-adsterra-nativo-articulo]");
     var enArticulo = huecoArticulo ? pintarNativoArticulo(huecoArticulo) : 0;
     if (publicidadCargada) {

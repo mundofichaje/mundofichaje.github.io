@@ -5,7 +5,7 @@ Web estática gratuita del canal **Mundo Fichaje**: rumores, oficiales, altas, b
 ## Archivos
 
 - `index.html` — estructura de la página.
-- `styles.css` — diseño rojo/negro del canal, responsive para móvil.
+- `styles.css` — tema claro en blanco tipo periódico deportivo (corrección de Jose 2026-12-29; el bloque final del archivo pisa el tema oscuro anterior), responsive para móvil.
 - `app.js` — carga los datos, pinta tarjetas, filtros, buscador, cinta de última hora, cuenta atrás, selector de idiomas (7) y franja de escudos.
 - `escudos.js` — escudos 2026-27 de las 5 ligas y sus 96 equipos (URLs de Wikipedia/Wikimedia, iniciales y colores de fallback, nombre de búsqueda en los datos).
 - `consentimiento.js` — banner de consentimiento de cookies y carga de la publicidad: ningún script de Adsterra se inyecta hasta que el visitante acepta (elección en `localStorage`, cambiable desde «Configurar cookies» en el pie).
@@ -54,7 +54,7 @@ Cada noticia lleva la foto del jugador del que se habla. Regla para todas las ac
 
 ## Escudos de ligas y equipos
 
-Bajo la cabecera hay una franja de escudos: con «Todas las ligas» muestra los logos de LaLiga, Premier League, Serie A, Bundesliga y Ligue 1 (clic = elegir esa liga); al seleccionar una liga aparecen los escudos de todos sus equipos 2026-27 (20/20/20/18/18) y el clic en un escudo filtra por ese club (rellena el buscador con el nombre usado en los datos). Las imágenes salen de la ficha (infobox) de cada club/liga en Wikipedia vía API y se sirven desde `thumb.wikimedia.org`; están en `escudos.js` con nombre, liga, URL, término de búsqueda, iniciales y colores. Uso solo identificativo/editorial: los escudos pertenecen a sus clubes/ligas, sin afiliación, y nunca como logo propio de la web. Si una imagen no carga, se muestra un círculo con iniciales y colores del club. Al cambiar de temporada, actualizar la lista de equipos de `escudos.js` (y verificar por HTTP que las URLs responden).
+Bajo la cabecera hay una franja de escudos: con «Todas las ligas» muestra cinco botones grandes donde el logotipo de cada liga (LaLiga, Premier League, Serie A, Bundesliga, Ligue 1) llena el botón entero sobre fondo claro teñido con el color de la liga (clic = elegir esa liga; nombre accesible vía aria-label); al seleccionar una liga aparecen los escudos de todos sus equipos 2026-27 (20/20/20/18/18) y el clic en un escudo filtra por ese club (rellena el buscador con el nombre usado en los datos). Las imágenes salen de la ficha (infobox) de cada club/liga en Wikipedia vía API y se sirven desde `thumb.wikimedia.org`; están en `escudos.js` con nombre, liga, URL, término de búsqueda, iniciales y colores. Uso solo identificativo/editorial: los escudos pertenecen a sus clubes/ligas, sin afiliación, y nunca como logo propio de la web. Si una imagen no carga, se muestra un círculo con iniciales y colores del club. Al cambiar de temporada, actualizar la lista de equipos de `escudos.js` (y verificar por HTTP que las URLs responden).
 
 ## Publicidad (Adsterra, activa)
 
@@ -87,3 +87,18 @@ Jose suministró el código Popunder de Adsterra para `mundofichaje.github.io` y
 ### Imágenes y vídeos
 
 Solo imágenes libres de derechos: foto del jugador de Wikimedia Commons (CC0/CC BY/CC BY-SA con crédito) o díptico de fotografías reales de partido origen/destino, como en la fase 1. Vídeos de entrenamientos solo si tienen licencia libre verificable con crédito; nada de vídeos de clubes, prensa o YouTube sin licencia clara. A 2026-12-29 no se encontró ninguno verificable, así que la web no lleva vídeos.
+
+## Correcciones de Jose (2026-12-29, tras ver la fase 2)
+
+### Artículos largos con chicha (mínimo obligatorio)
+
+Los artículos de la fase 2 quedaron diminutos (media 161 palabras) y Jose ordenó expandirlos: con un párrafo la gente se va, y hay que retener también el tráfico que llegue desde YouTube. Norma para esta y futuras rondas:
+
+- **Extensión: 600-900 palabras en español** por artículo (entradilla + cuerpo; más si la historia da de sí). `actualizar_datos.py` rechaza artículos de menos de 600 palabras o menos de 6 párrafos, traducciones de menos de 480 palabras (en/fr/de/ca/it) o menos de 900 caracteres (zh): las traducciones deben ser completas y equivalentes, nunca resúmenes.
+- **Estructura de retención:** gancho deportivo de apertura → historia del jugador (de dónde viene, trayectoria, momento de forma con datos verificados de la temporada) → contexto de los clubes implicados (qué necesitan, situación deportiva/económica si consta) → la noticia con estado claro y fuente nombrada → qué puede pasar ahora (escenarios, fechas, cláusula/contrato si constan) → cierre con pregunta al lector. Ejemplo de Jose: Germán Valera, ex del Valencia, trayectoria cortada, recalando en el Elche, de los mejores de la temporada, interés del Atlético, y después la noticia.
+- **Verificación:** trayectoria, cifras de temporada y contrato se comprueban en fuentes reales antes de escribir; nada inventado y nada copiado literal de la fuente. Si un dato no se puede verificar, se omite o se describe sin cifra. Redacción con la skill `escritura-anti-ia` y hooks deportivos.
+
+### Botones de liga a logo completo y tema blanco
+
+- El logotipo de cada liga **es** el botón entero: llena todo el botón (sin recorte) sobre fondo claro teñido con el color de la liga y franja de acento; en móvil los cinco botones van en una fila tocable. Los escudos de equipo siguen como antes, ajustados al fondo claro.
+- **Tema claro:** fondo blanco/casi blanco, tarjetas claras, texto oscuro legible, cabecera clara con el toque rojo de marca. La banda origen→destino y el titular sobre la foto de tarjeta siguen en oscuro porque van encima de la imagen; en el artículo la banda va clara. Estados, cartel ÚLTIMA HORA parpadeante, fichas de club, banner de cookies y huecos publicitarios revisados en el nuevo tema. Sin imágenes generadas.

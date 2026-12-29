@@ -217,3 +217,113 @@ body[data-vista="detalle"] .solo-portada{display:none!important}
 .club-lista a:hover{color:#ffd7d4;text-decoration:underline}
 .club-lista-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--suave);font-size:.86rem;margin-top:7px}
 @media(max-width:560px){.club-cabecera{flex-direction:column;text-align:center}.escudo-grande{width:92px;height:92px}.fecha-articulo{margin-left:0}}
+
+/* =====================================================================
+   Tema claro + botones de liga a logo completo (corrección de Jose,
+   2026-12-29): página en blanco tipo periódico deportivo. Este bloque
+   va al final y pisa el tema oscuro anterior; no borrar reglas de
+   arriba sin revisar qué pisa cada una. La banda origen→destino sobre
+   la foto de tarjeta y el titular sobre foto siguen en oscuro porque
+   van encima de la imagen; en el artículo (banda-estatica) va clara.
+   ===================================================================== */
+:root{--fondo:#ffffff;--panel:#ffffff;--panel2:#f3f4f6;--texto:#16181d;--suave:#5b606b;--rojo:#d90400;--rojo2:#b00300;--verde:#0d9d63;--ambar:#f5a300;--borde:#e3e5ea}
+body{background:#fbfbf9;color:var(--texto)}
+/* Cabecera clara con toque de marca rojo */
+.cabecera{background:linear-gradient(180deg,#ffffff,#fdf6f5);border-bottom:3px solid var(--rojo)}
+.cabecera::before{border-color:rgba(217,4,0,.07)}
+.cabecera::after{background:linear-gradient(180deg,transparent,rgba(22,24,29,.06),transparent)}
+.logo{text-shadow:none}.logo-mundo{color:#16181d}.logo-fichaje{background:var(--rojo);color:#fff}
+.marca-nombre{color:#16181d}.marca-nombre b{color:var(--rojo)}
+.marca-mf{box-shadow:0 4px 14px rgba(217,4,0,.25)}
+.lema{color:var(--suave)}
+.cuenta-atras{background:#fff;border:1px solid var(--borde);box-shadow:0 4px 16px rgba(22,24,29,.07);color:var(--texto)}
+.cuenta-atras b{color:var(--rojo)}
+.idioma-caja{background:#fff;border:1px solid var(--borde);color:var(--texto)}
+.idioma-globo{color:var(--rojo)}
+.idioma-caja select{color:var(--texto)}
+.cinta{background:#f3f4f6;border-top:1px solid var(--borde)}
+.cinta-etiqueta{background:var(--rojo);color:#fff}
+.cinta-texto{color:#2b2e36}.cinta-texto b{color:var(--rojo)}
+/* Resumen, filtros, tarjetas */
+.resumen div{background:#fff;border:1px solid var(--borde);box-shadow:0 2px 10px rgba(22,24,29,.04)}
+.filtros input,.filtros select{background:#fff;color:var(--texto);border:1px solid #cfd3db}
+.filtros input:focus,.filtros select:focus{outline:2px solid var(--rojo)}
+.tarjeta{background:#fff;border:1px solid var(--borde);box-shadow:0 3px 14px rgba(22,24,29,.06)}
+.tarjeta:hover{border-color:#c9cdd6;box-shadow:0 14px 30px rgba(22,24,29,.13)}
+.cabecera-tarjeta{background:var(--panel2)}
+.etiqueta.estado-oficial{background:#12b76a;color:#03240f}
+.etiqueta.estado-muy-cerca{background:#ffb300;color:#241700}
+.etiqueta.estado-rumor{background:#2f4a8a;color:#eaf0ff}
+.detalle{color:#2b2e36}
+.credito,.credito a{color:var(--suave)}
+.fuente{border-top:1px solid var(--borde);color:var(--suave)}
+.fuente a{color:var(--rojo2)}
+.fuente .fuente-externa{color:var(--suave)}
+.fuente .fuente-externa:hover{color:var(--texto)}
+.aviso{background:#fff;border:1px solid var(--borde);border-left:4px solid var(--rojo)}
+.aviso p{color:#2b2e36}
+.pie{border-top:1px solid var(--borde);color:var(--suave);background:#fff}
+.pie-enlaces a{color:#2b2e36}
+.pie-cookies{color:#2b2e36}.pie-cookies:hover{color:var(--rojo2)}
+.pagina p,.pagina li{color:#2b2e36}
+.pagina .volver{color:var(--rojo2)}
+.error{color:#b00300}
+/* Publicidad: hueco claro, etiqueta legible */
+.slot-publicidad{background:#f7f7f5;border:1px solid var(--borde)}
+.slot-etiqueta{color:#8a8f99}
+/* Consentimiento de cookies claro */
+.consentimiento-cookies{background:#fff;color:var(--texto);border:1px solid var(--borde);border-top:3px solid var(--rojo);box-shadow:0 16px 40px rgba(22,24,29,.18)}
+.consentimiento-cookies p{color:#2b2e36}
+.consentimiento-cookies a{color:var(--rojo2)}
+.consentimiento-rechazar{color:var(--texto);border:1px solid #b9bec8}
+/* Franja de escudos clara */
+.franja-escudos{background:#fff;border-bottom:1px solid var(--borde)}
+.escudos-titulo{color:var(--texto)}
+.volver-ligas{background:#fff;color:var(--texto);border:1px solid #cfd3db}
+.volver-ligas:hover{border-color:var(--rojo);color:var(--rojo2)}
+.escudo-btn{background:#fff;border:1px solid var(--borde);color:var(--texto)}
+.escudo-btn:hover{border-color:#b9bec8;background:#fafafa}
+.escudo-activo{border-color:var(--rojo);background:#fff2f1}
+.escudo-disco{background:#fff;box-shadow:inset 0 0 0 1px rgba(22,24,29,.08)}
+.escudo-nombre{color:#3a3e47}
+/* --- Botones de liga: el logotipo ES el botón entero ---
+   El logo llena todo el botón (contain, sin recorte), fondo claro
+   teñido con el color de cada liga y franja de acento inferior.
+   El nombre queda solo para lectores de pantalla (aria-label ya lo
+   dice) porque los logos ya traen el nombre de la liga. */
+.escudos-ligas{gap:12px}
+.escudo-liga{position:relative;padding:0;height:132px;border-radius:16px;overflow:hidden;border:1px solid var(--borde)}
+.escudo-liga .escudo-disco{position:absolute;inset:0;width:100%;height:100%;border-radius:0;background:transparent;box-shadow:none}
+.escudo-liga .escudo-disco img{width:100%;height:100%;object-fit:contain;padding:14px 18px}
+.escudo-liga .escudo-fallback{font-size:1.6rem}
+.escudo-liga .escudo-nombre{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.escudo-liga[data-liga="LaLiga"]{background:#fff5f3;box-shadow:inset 0 -5px 0 #ff4b44}
+.escudo-liga[data-liga="Premier League"]{background:#f4effc;box-shadow:inset 0 -5px 0 #3d195b}
+.escudo-liga[data-liga="Serie A"]{background:#eef5ff;box-shadow:inset 0 -5px 0 #024494}
+.escudo-liga[data-liga="Bundesliga"]{background:#fff2f2;box-shadow:inset 0 -5px 0 #d20515}
+.escudo-liga[data-liga="Ligue 1"]{background:#eef2fb;box-shadow:inset 0 -5px 0 #091c3e}
+.escudo-liga:hover{transform:translateY(-2px);box-shadow:inset 0 -5px 0 var(--rojo),0 10px 22px rgba(22,24,29,.12)}
+@media(max-width:760px){
+  .escudos-ligas{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;padding:2px 14px 8px;overflow:visible}
+  .escudo-liga{flex:none;height:94px;border-radius:12px}
+  .escudo-liga .escudo-disco img{padding:8px 6px}
+}
+/* Artículo y ficha de club claros */
+.boton-volver{background:#fff;color:var(--texto);border:1px solid #cfd3db}
+.boton-volver:hover{border-color:var(--rojo);color:var(--rojo2)}
+.no-encontrada{background:#fff;border:1px solid var(--borde);border-left:4px solid var(--rojo)}
+.no-encontrada p{color:#2b2e36}
+.foto-articulo{border:1px solid var(--borde);background:var(--panel2)}
+.banda-ruta.banda-estatica{background:#f3f4f6;border:1px solid var(--borde);backdrop-filter:none}
+.banda-estatica .nombre-club{color:#16181d;text-shadow:none}
+.banda-estatica .lado-desde .nombre-club{color:#5b606b}
+.banda-estatica .nombre-club small{color:#8a8f99}
+.fila-etiquetas-articulo .etiqueta-liga,.fila-etiquetas-articulo .etiqueta-tipo{background:#eef0f3;border:1px solid var(--borde);color:#2b2e36;backdrop-filter:none}
+.entradilla{color:#16181d;font-weight:600}
+.cuerpo-articulo p{color:#26292f}
+.club-cabecera{background:#fff;border:1px solid var(--borde);box-shadow:0 3px 14px rgba(22,24,29,.05)}
+.club-datos div{background:#fff;border:1px solid var(--borde)}
+.club-fuente a{color:var(--suave)}.club-fuente a:hover{color:var(--rojo2)}
+.club-vacio{background:#f7f7f5;border:1px dashed #cfd3db;color:var(--suave)}
+.club-lista li{background:#fff;border:1px solid var(--borde)}
+.club-lista a{color:#16181d}.club-lista a:hover{color:var(--rojo2)}

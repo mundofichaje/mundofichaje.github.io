@@ -33,6 +33,16 @@ CAMPOS = ["id", "jugador", "desde", "hacia", "tipo", "estado", "liga",
 # detalle_i18n y articulo_i18n con las 6 traducciones no espanolas.
 IDIOMAS = {"en", "fr", "de", "ca", "it", "zh"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+# Extension minima de articulo (correccion de Jose 2026-12-29: nada de
+# articulos diminutos de un parrafo; objetivo 600-900 palabras en
+# espanol). Se cuentan entradilla + cuerpo. Las traducciones deben ser
+# completas y equivalentes: minimo algo menor por compresion natural
+# de cada idioma (el aleman junta palabras); el chino se mide en
+# caracteres sin espacios.
+MIN_PALABRAS_ES = 600
+MIN_PALABRAS_I18N = 480
+MIN_CARACTERES_ZH = 900
+MIN_PARRAFOS = 6
 
 
 def articulo_valido(a) -> bool:
@@ -40,8 +50,18 @@ def articulo_valido(a) -> bool:
             and bool(str(a.get("titular", "")).strip())
             and bool(str(a.get("entradilla", "")).strip())
             and isinstance(a.get("cuerpo"), list)
-            and len(a["cuerpo"]) >= 2
+            and len(a["cuerpo"]) >= MIN_PARRAFOS
             and all(str(p).strip() for p in a["cuerpo"]))
+
+
+def palabras_articulo(a) -> int:
+    texto = str(a.get("entradilla", "")) + " " + " ".join(a.get("cuerpo", []))
+    return len(texto.split())
+
+
+def caracteres_articulo(a) -> int:
+    texto = str(a.get("entradilla", "")) + "".join(a.get("cuerpo", []))
+    return len(re.sub(r"\s+", "", texto))
 
 
 def main() -> int:
@@ -83,11 +103,26 @@ def main() -> int:
         # Artículo propio obligatorio, en español y en los 6 idiomas.
         if not articulo_valido(m.get("articulo")):
             errores.append(f"Movimiento {i} ({quien}): articulo debe traer titular, "
-                           "entradilla y cuerpo de 2+ párrafos")
+                           f"entradilla y cuerpo de {MIN_PARRAFOS}+ párrafos")
+        elif palabras_articulo(m["articulo"]) < MIN_PALABRAS_ES:
+            errores.append(f"Movimiento {i} ({quien}): articulo de "
+                           f"{palabras_articulo(m['articulo'])} palabras, minimo "
+                           f"{MIN_PALABRAS_ES} (objetivo 600-900)")
         ai18n = m.get("articulo_i18n") or {}
         if set(ai18n) != IDIOMAS or not all(articulo_valido(ai18n.get(k)) for k in IDIOMAS):
             errores.append(f"Movimiento {i} ({quien}): articulo_i18n debe traer "
                            "en/fr/de/ca/it/zh con titular, entradilla y cuerpo")
+        else:
+            for idioma in sorted(IDIOMAS):
+                if idioma == "zh":
+                    if caracteres_articulo(ai18n[idioma]) < MIN_CARACTERES_ZH:
+                        errores.append(f"Movimiento {i} ({quien}): articulo_i18n.zh de "
+                                       f"{caracteres_articulo(ai18n[idioma])} caracteres, "
+                                       f"minimo {MIN_CARACTERES_ZH}")
+                elif palabras_articulo(ai18n[idioma]) < MIN_PALABRAS_I18N:
+                    errores.append(f"Movimiento {i} ({quien}): articulo_i18n.{idioma} de "
+                                   f"{palabras_articulo(ai18n[idioma])} palabras, minimo "
+                                   f"{MIN_PALABRAS_I18N} (traduccion completa)")
         # Última hora: booleano + marca temporal ISO cuando es true.
         # La web solo muestra el cartel si la marca tiene menos de 6 horas.
         if not isinstance(m.get("ultima_hora"), bool):

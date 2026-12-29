@@ -19,6 +19,9 @@ TIPOS = {"Fichaje", "Cesión", "Salida", "Renovación"}
 CAMPOS = ["jugador", "desde", "hacia", "tipo", "estado", "liga",
           "fecha", "detalle", "fuente", "url",
           "foto", "foto_autor", "foto_licencia"]
+# La web es multilingue (es/en/fr/de/ca/it/zh): cada movimiento lleva
+# detalle_i18n con el detalle traducido a los 6 idiomas no espanoles.
+IDIOMAS_DETALLE = {"en", "fr", "de", "ca", "it", "zh"}
 
 
 def main() -> int:
@@ -37,6 +40,10 @@ def main() -> int:
             errores.append(f"Movimiento {i}: estado no válido '{m.get('estado')}'")
         if m.get("tipo") not in TIPOS:
             errores.append(f"Movimiento {i}: tipo no válido '{m.get('tipo')}'")
+        i18n = m.get("detalle_i18n") or {}
+        if set(i18n) != IDIOMAS_DETALLE or not all(str(v).strip() for v in i18n.values()):
+            errores.append(f"Movimiento {i} ({m.get('jugador', '?')}): detalle_i18n debe "
+                           "traer en/fr/de/ca/it/zh no vacios")
         if not str(m.get("url", "")).startswith("http"):
             errores.append(f"Movimiento {i}: URL no válida")
         # Foto real con licencia libre de Commons. En dípticos origen/destino,

@@ -1,7 +1,296 @@
 "use strict";
+/* Mundo Fichaje — interfaz en 7 idiomas (es, en, fr, de, ca, it, zh).
+   El idioma se guarda en localStorage (mf-idioma); la primera visita se
+   detecta del navegador si coincide con uno de los siete. Los datos de
+   data/movimientos.json siguen en español: estado/tipo se traducen aquí y
+   el detalle usa detalle_i18n[idioma] si existe (si no, el detalle en
+   español). Los nombres de clubes, ligas, jugadores y fuentes no se traducen. */
 const $ = (id) => document.getElementById(id);
+const IDIOMAS = ["es", "en", "fr", "de", "ca", "it", "zh"];
+const LOCALES = { es: "es-ES", en: "en-GB", fr: "fr-FR", de: "de-DE", ca: "ca-ES", it: "it-IT", zh: "zh-CN" };
+const I18N = {
+  es: {
+    titulo: "Mundo Fichaje — Rumores, oficiales y última hora del mercado",
+    descripcion: "Mercado de fichajes día a día: rumores, oficiales, altas, bajas y cesiones de LaLiga y las grandes ligas europeas, con su fuente.",
+    lema: "Rumores, oficiales y última hora del mercado", ultimaHora: "ÚLTIMA HORA",
+    cargandoMercado: "Cargando mercado…", cargandoMov: "Cargando movimientos…",
+    idiomaAria: "Idioma / Language", buscar: "Buscar jugador o club…",
+    todosEstados: "Todos los estados", todasLigas: "Todas las ligas", todosTipos: "Todos los tipos",
+    filtroEstado: "Filtrar por estado", filtroLiga: "Filtrar por liga", filtroTipo: "Filtrar por tipo",
+    filtrosAria: "Filtros", publicidad: "Publicidad", publicidadAria: "Espacio publicitario",
+    resumen: ["Movimientos", "Oficiales", "Muy cerca", "Rumores"],
+    estados: { "Oficial": "Oficial", "Muy cerca": "Muy cerca", "Rumor": "Rumor" },
+    tipos: { "Fichaje": "Fichaje", "Cesión": "Cesión", "Salida": "Salida", "Renovación": "Renovación" },
+    fuente: "Fuente", leerNoticia: "Leer la noticia", foto: "Foto", fotosReales: "Fotos reales",
+    origen: "origen", destino: "destino",
+    altPartido: (j) => `${j} en un partido`,
+    altDiptico: (a, b) => `Díptico de fotografías reales de partido: ${a} y ${b}`,
+    deA: (a, b) => `De ${a} a ${b}`, cedidoEn: (c) => `cedido en el ${c}`,
+    cuentaAbre: (d, f) => `El mercado de LaLiga abre en <b>${d} días</b> · cierra el ${f}`,
+    cuentaAbierto: (d, f) => `Mercado abierto · quedan <b>${d} días</b> para el cierre (${f})`,
+    mercadoCerrado: "Mercado de invierno cerrado. Nos vemos en verano.",
+    mercadoNombre: "Mercado de invierno 2027",
+    notaMercado: "LaLiga abre el 2 de enero y cierra el 2 de febrero a las 23:59. Premier League, Bundesliga y Ligue 1 abren el 1 de enero.",
+    actualizado: "Última actualización: ",
+    sinResultados: "Ningún movimiento encaja con esos filtros. Prueba a quitar alguno.",
+    error: "No se han podido cargar los movimientos. Recarga la página en unos minutos; si sigue fallando, avisa a Mundo Fichaje.",
+    avisoTitulo: "Cómo leer esta web",
+    avisoTexto: "<strong>Oficial</strong> significa que un club lo ha anunciado. <strong>Muy cerca</strong> significa que el acuerdo está cerrado o casi, a falta de reconocimiento médico o anuncio. <strong>Rumor</strong> es solo eso, un rumor publicado por un medio: hasta que un club lo hace oficial, todo puede caerse. Cada tarjeta lleva su fuente para que puedas comprobarla.",
+    pie1: "<strong>Mundo Fichaje</strong> · Mercado de invierno 2027 · Datos actualizados automáticamente con fuentes verificadas.",
+    pieNota1: "Web de aficionados sin afiliación con clubes ni ligas. Los escudos y nombres de clubes y ligas pertenecen a sus propietarios y se muestran solo para identificarlos.",
+    privacidad: "Política de privacidad", cookies: "Política de cookies", configurarCookies: "Configurar cookies",
+    pieNota2: "Fotos de jugadores: Wikimedia Commons con licencia libre, autor y licencia en cada tarjeta. Cuando no hay foto libre, se usa un díptico de fotografías reales de partido. En las tarjetas, los clubes se representan con círculos genéricos con iniciales.",
+    escudosAria: "Escudos de ligas y equipos",
+    eligeLiga: "Elige una liga para ver sus equipos",
+    equiposDe: (l) => `Equipos de ${l} · Temporada 2026-27`,
+    volverTodas: "← Todas las ligas",
+    verLiga: (l) => `Ver equipos y movimientos de ${l}`,
+    filtrarClub: (c) => `Filtrar movimientos de ${c}`,
+  },
+  en: {
+    titulo: "Mundo Fichaje — Transfer rumours, done deals and latest market news",
+    descripcion: "The transfer market day by day: rumours, done deals, signings, departures and loans from LaLiga and Europe's big leagues, each with its source.",
+    lema: "Transfer rumours, done deals and latest market news", ultimaHora: "BREAKING",
+    cargandoMercado: "Loading the market…", cargandoMov: "Loading moves…",
+    idiomaAria: "Language / Idioma", buscar: "Search player or club…",
+    todosEstados: "All statuses", todasLigas: "All leagues", todosTipos: "All types",
+    filtroEstado: "Filter by status", filtroLiga: "Filter by league", filtroTipo: "Filter by type",
+    filtrosAria: "Filters", publicidad: "Advertisement", publicidadAria: "Advertising space",
+    resumen: ["Moves", "Done deals", "Very close", "Rumours"],
+    estados: { "Oficial": "Official", "Muy cerca": "Very close", "Rumor": "Rumour" },
+    tipos: { "Fichaje": "Signing", "Cesión": "Loan", "Salida": "Departure", "Renovación": "Renewal" },
+    fuente: "Source", leerNoticia: "Read the story", foto: "Photo", fotosReales: "Real photos",
+    origen: "origin", destino: "destination",
+    altPartido: (j) => `${j} in a match`,
+    altDiptico: (a, b) => `Diptych of real match photographs: ${a} and ${b}`,
+    deA: (a, b) => `From ${a} to ${b}`, cedidoEn: (c) => `on loan at ${c}`,
+    cuentaAbre: (d, f) => `The LaLiga market opens in <b>${d} days</b> · closes on ${f}`,
+    cuentaAbierto: (d, f) => `Market open · <b>${d} days</b> left until it closes (${f})`,
+    mercadoCerrado: "Winter market closed. See you in the summer.",
+    mercadoNombre: "Winter transfer market 2027",
+    notaMercado: "LaLiga opens on 2 January and closes on 2 February at 23:59. The Premier League, Bundesliga and Ligue 1 open on 1 January.",
+    actualizado: "Last updated: ",
+    sinResultados: "No moves match those filters. Try removing one.",
+    error: "The moves could not be loaded. Reload the page in a few minutes; if it keeps failing, let Mundo Fichaje know.",
+    avisoTitulo: "How to read this site",
+    avisoTexto: "<strong>Official</strong> means a club has announced it. <strong>Very close</strong> means the deal is done or nearly done, pending a medical or an announcement. <strong>Rumour</strong> is just that, a rumour published by an outlet: until a club makes it official, anything can fall through. Every card carries its source so you can check it.",
+    pie1: "<strong>Mundo Fichaje</strong> · Winter market 2027 · Data updated automatically from verified sources.",
+    pieNota1: "Fan site with no affiliation to clubs or leagues. Club and league crests and names belong to their owners and are shown only to identify them.",
+    privacidad: "Privacy policy", cookies: "Cookie policy", configurarCookies: "Cookie settings",
+    pieNota2: "Player photos: Wikimedia Commons under a free licence, author and licence on each card. When no free photo exists, a diptych of real match photographs is used. On the cards, clubs are shown as generic circles with initials.",
+    escudosAria: "League and team crests",
+    eligeLiga: "Pick a league to see its teams",
+    equiposDe: (l) => `${l} teams · 2026-27 season`,
+    volverTodas: "← All leagues",
+    verLiga: (l) => `See ${l} teams and moves`,
+    filtrarClub: (c) => `Filter ${c} moves`,
+  },
+  fr: {
+    titulo: "Mundo Fichaje — Rumeurs, officialisations et dernières nouvelles du mercato",
+    descripcion: "Le mercato au jour le jour : rumeurs, officialisations, arrivées, départs et prêts de LaLiga et des grands championnats européens, avec leur source.",
+    lema: "Rumeurs, officialisations et dernières nouvelles du mercato", ultimaHora: "DERNIÈRE MINUTE",
+    cargandoMercado: "Chargement du mercato…", cargandoMov: "Chargement des mouvements…",
+    idiomaAria: "Langue / Idioma", buscar: "Rechercher un joueur ou un club…",
+    todosEstados: "Tous les statuts", todasLigas: "Tous les championnats", todosTipos: "Tous les types",
+    filtroEstado: "Filtrer par statut", filtroLiga: "Filtrer par championnat", filtroTipo: "Filtrer par type",
+    filtrosAria: "Filtres", publicidad: "Publicité", publicidadAria: "Espace publicitaire",
+    resumen: ["Mouvements", "Officiels", "Très proche", "Rumeurs"],
+    estados: { "Oficial": "Officiel", "Muy cerca": "Très proche", "Rumor": "Rumeur" },
+    tipos: { "Fichaje": "Recrutement", "Cesión": "Prêt", "Salida": "Départ", "Renovación": "Prolongation" },
+    fuente: "Source", leerNoticia: "Lire l'article", foto: "Photo", fotosReales: "Photos réelles",
+    origen: "origine", destino: "destination",
+    altPartido: (j) => `${j} en match`,
+    altDiptico: (a, b) => `Diptyque de photographies réelles de match : ${a} et ${b}`,
+    deA: (a, b) => `De ${a} à ${b}`, cedidoEn: (c) => `prêté à ${c}`,
+    cuentaAbre: (d, f) => `Le mercato de LaLiga ouvre dans <b>${d} jours</b> · il ferme le ${f}`,
+    cuentaAbierto: (d, f) => `Mercato ouvert · plus que <b>${d} jours</b> avant la fermeture (${f})`,
+    mercadoCerrado: "Mercato d'hiver fermé. À cet été.",
+    mercadoNombre: "Mercato d'hiver 2027",
+    notaMercado: "LaLiga ouvre le 2 janvier et ferme le 2 février à 23 h 59. La Premier League, la Bundesliga et la Ligue 1 ouvrent le 1er janvier.",
+    actualizado: "Dernière mise à jour : ",
+    sinResultados: "Aucun mouvement ne correspond à ces filtres. Essayez d'en retirer un.",
+    error: "Impossible de charger les mouvements. Rechargez la page dans quelques minutes ; si le problème persiste, prévenez Mundo Fichaje.",
+    avisoTitulo: "Comment lire ce site",
+    avisoTexto: "<strong>Officiel</strong> signifie qu'un club l'a annoncé. <strong>Très proche</strong> signifie que l'accord est bouclé ou presque, en attente de la visite médicale ou de l'annonce. <strong>Rumeur</strong> n'est que cela, une rumeur publiée par un média : tant qu'un club ne l'officialise pas, tout peut capoter. Chaque carte indique sa source pour que vous puissiez la vérifier.",
+    pie1: "<strong>Mundo Fichaje</strong> · Mercato d'hiver 2027 · Données mises à jour automatiquement à partir de sources vérifiées.",
+    pieNota1: "Site de supporters sans affiliation avec les clubs ni les ligues. Les écussons et noms des clubs et ligues appartiennent à leurs propriétaires et ne sont montrés que pour les identifier.",
+    privacidad: "Politique de confidentialité", cookies: "Politique de cookies", configurarCookies: "Configurer les cookies",
+    pieNota2: "Photos des joueurs : Wikimedia Commons sous licence libre, auteur et licence sur chaque carte. Quand il n'y a pas de photo libre, un diptyque de photographies réelles de match est utilisé. Sur les cartes, les clubs sont représentés par des cercles génériques avec initiales.",
+    escudosAria: "Écussons des ligues et des équipes",
+    eligeLiga: "Choisissez un championnat pour voir ses équipes",
+    equiposDe: (l) => `Équipes de ${l} · Saison 2026-27`,
+    volverTodas: "← Tous les championnats",
+    verLiga: (l) => `Voir les équipes et mouvements de ${l}`,
+    filtrarClub: (c) => `Filtrer les mouvements de ${c}`,
+  },
+  de: {
+    titulo: "Mundo Fichaje — Gerüchte, offizielle Transfers und Aktuelles vom Markt",
+    descripcion: "Der Transfermarkt Tag für Tag: Gerüchte, offizielle Transfers, Zugänge, Abgänge und Leihen aus LaLiga und Europas großen Ligen, jeweils mit Quelle.",
+    lema: "Gerüchte, offizielle Transfers und Aktuelles vom Markt", ultimaHora: "EILMELDUNG",
+    cargandoMercado: "Markt wird geladen…", cargandoMov: "Transfers werden geladen…",
+    idiomaAria: "Sprache / Idioma", buscar: "Spieler oder Verein suchen…",
+    todosEstados: "Alle Status", todasLigas: "Alle Ligen", todosTipos: "Alle Arten",
+    filtroEstado: "Nach Status filtern", filtroLiga: "Nach Liga filtern", filtroTipo: "Nach Art filtern",
+    filtrosAria: "Filter", publicidad: "Werbung", publicidadAria: "Werbefläche",
+    resumen: ["Transfers", "Offiziell", "Sehr nah", "Gerüchte"],
+    estados: { "Oficial": "Offiziell", "Muy cerca": "Sehr nah", "Rumor": "Gerücht" },
+    tipos: { "Fichaje": "Verpflichtung", "Cesión": "Leihe", "Salida": "Abgang", "Renovación": "Verlängerung" },
+    fuente: "Quelle", leerNoticia: "Artikel lesen", foto: "Foto", fotosReales: "Echte Fotos",
+    origen: "Herkunft", destino: "Ziel",
+    altPartido: (j) => `${j} in einem Spiel`,
+    altDiptico: (a, b) => `Diptychon echter Spielfotos: ${a} und ${b}`,
+    deA: (a, b) => `Von ${a} zu ${b}`, cedidoEn: (c) => `ausgeliehen an ${c}`,
+    cuentaAbre: (d, f) => `Der LaLiga-Markt öffnet in <b>${d} Tagen</b> · er schließt am ${f}`,
+    cuentaAbierto: (d, f) => `Markt geöffnet · noch <b>${d} Tage</b> bis zum Schluss (${f})`,
+    mercadoCerrado: "Wintermarkt geschlossen. Bis zum Sommer.",
+    mercadoNombre: "Wintertransfermarkt 2027",
+    notaMercado: "LaLiga öffnet am 2. Januar und schließt am 2. Februar um 23:59 Uhr. Premier League, Bundesliga und Ligue 1 öffnen am 1. Januar.",
+    actualizado: "Zuletzt aktualisiert: ",
+    sinResultados: "Kein Transfer passt zu diesen Filtern. Entferne einen davon.",
+    error: "Die Transfers konnten nicht geladen werden. Lade die Seite in ein paar Minuten neu; wenn es weiter fehlschlägt, sag Mundo Fichaje Bescheid.",
+    avisoTitulo: "So liest du diese Seite",
+    avisoTexto: "<strong>Offiziell</strong> heißt, ein Verein hat es bekannt gegeben. <strong>Sehr nah</strong> heißt, die Einigung ist erzielt oder fast, es fehlen Medizincheck oder Bekanntgabe. <strong>Gerücht</strong> ist nur das, ein von einem Medium veröffentlichtes Gerücht: Bis ein Verein es offiziell macht, kann alles platzen. Jede Karte nennt ihre Quelle, damit du sie prüfen kannst.",
+    pie1: "<strong>Mundo Fichaje</strong> · Wintermarkt 2027 · Daten automatisch aus geprüften Quellen aktualisiert.",
+    pieNota1: "Fanseite ohne Verbindung zu Vereinen oder Ligen. Wappen und Namen der Vereine und Ligen gehören ihren Eigentümern und werden nur zur Identifizierung gezeigt.",
+    privacidad: "Datenschutzerklärung", cookies: "Cookie-Richtlinie", configurarCookies: "Cookies konfigurieren",
+    pieNota2: "Spielerfotos: Wikimedia Commons unter freier Lizenz, Autor und Lizenz auf jeder Karte. Gibt es kein freies Foto, wird ein Diptychon echter Spielfotos verwendet. Auf den Karten stehen Vereine als generische Kreise mit Initialen.",
+    escudosAria: "Wappen der Ligen und Teams",
+    eligeLiga: "Wähle eine Liga, um ihre Teams zu sehen",
+    equiposDe: (l) => `Teams der ${l} · Saison 2026/27`,
+    volverTodas: "← Alle Ligen",
+    verLiga: (l) => `Teams und Transfers der ${l} ansehen`,
+    filtrarClub: (c) => `Transfers von ${c} filtern`,
+  },
+  ca: {
+    titulo: "Mundo Fichaje — Rumors, oficials i última hora del mercat",
+    descripcion: "Mercat de fitxatges dia a dia: rumors, oficials, altes, baixes i cessions de LaLiga i les grans lligues europees, amb la seva font.",
+    lema: "Rumors, oficials i última hora del mercat", ultimaHora: "ÚLTIMA HORA",
+    cargandoMercado: "Carregant el mercat…", cargandoMov: "Carregant moviments…",
+    idiomaAria: "Idioma / Language", buscar: "Cerca jugador o club…",
+    todosEstados: "Tots els estats", todasLigas: "Totes les lligues", todosTipos: "Tots els tipus",
+    filtroEstado: "Filtra per estat", filtroLiga: "Filtra per lliga", filtroTipo: "Filtra per tipus",
+    filtrosAria: "Filtres", publicidad: "Publicitat", publicidadAria: "Espai publicitari",
+    resumen: ["Moviments", "Oficials", "Molt a prop", "Rumors"],
+    estados: { "Oficial": "Oficial", "Muy cerca": "Molt a prop", "Rumor": "Rumor" },
+    tipos: { "Fichaje": "Fitxatge", "Cesión": "Cessió", "Salida": "Sortida", "Renovación": "Renovació" },
+    fuente: "Font", leerNoticia: "Llegeix la notícia", foto: "Foto", fotosReales: "Fotos reals",
+    origen: "origen", destino: "destinació",
+    altPartido: (j) => `${j} en un partit`,
+    altDiptico: (a, b) => `Díptic de fotografies reals de partit: ${a} i ${b}`,
+    deA: (a, b) => `De ${a} a ${b}`, cedidoEn: (c) => `cedit al ${c}`,
+    cuentaAbre: (d, f) => `El mercat de LaLiga obre en <b>${d} dies</b> · tanca el ${f}`,
+    cuentaAbierto: (d, f) => `Mercat obert · queden <b>${d} dies</b> per al tancament (${f})`,
+    mercadoCerrado: "Mercat d'hivern tancat. Ens veiem a l'estiu.",
+    mercadoNombre: "Mercat d'hivern 2027",
+    notaMercado: "LaLiga obre el 2 de gener i tanca el 2 de febrer a les 23:59. La Premier League, la Bundesliga i la Ligue 1 obren l'1 de gener.",
+    actualizado: "Última actualització: ",
+    sinResultados: "Cap moviment encaixa amb aquests filtres. Prova de treure'n algun.",
+    error: "No s'han pogut carregar els moviments. Torna a carregar la pàgina en uns minuts; si continua fallant, avisa Mundo Fichaje.",
+    avisoTitulo: "Com llegir aquesta web",
+    avisoTexto: "<strong>Oficial</strong> significa que un club ho ha anunciat. <strong>Molt a prop</strong> significa que l'acord està tancat o gairebé, a falta de reconeixement mèdic o anunci. <strong>Rumor</strong> és només això, un rumor publicat per un mitjà: fins que un club ho fa oficial, tot pot caure. Cada targeta porta la seva font perquè la puguis comprovar.",
+    pie1: "<strong>Mundo Fichaje</strong> · Mercat d'hivern 2027 · Dades actualitzades automàticament amb fonts verificades.",
+    pieNota1: "Web d'aficionats sense afiliació amb clubs ni lligues. Els escuts i noms de clubs i lligues pertanyen als seus propietaris i es mostren només per identificar-los.",
+    privacidad: "Política de privadesa", cookies: "Política de galetes", configurarCookies: "Configura les galetes",
+    pieNota2: "Fotos de jugadors: Wikimedia Commons amb llicència lliure, autor i llicència a cada targeta. Quan no hi ha foto lliure, s'usa un díptic de fotografies reals de partit. A les targetes, els clubs es representen amb cercles genèrics amb inicials.",
+    escudosAria: "Escuts de lligues i equips",
+    eligeLiga: "Tria una lliga per veure els seus equips",
+    equiposDe: (l) => `Equips de ${l} · Temporada 2026-27`,
+    volverTodas: "← Totes les lligues",
+    verLiga: (l) => `Veure equips i moviments de ${l}`,
+    filtrarClub: (c) => `Filtrar moviments de ${c}`,
+  },
+  it: {
+    titulo: "Mundo Fichaje — Voci, ufficialità e ultime notizie di mercato",
+    descripcion: "Il mercato giorno per giorno: voci, ufficialità, acquisti, cessioni e prestiti da LaLiga e dai grandi campionati europei, ognuno con la sua fonte.",
+    lema: "Voci, ufficialità e ultime notizie di mercato", ultimaHora: "ULTIM'ORA",
+    cargandoMercado: "Caricamento del mercato…", cargandoMov: "Caricamento dei movimenti…",
+    idiomaAria: "Lingua / Idioma", buscar: "Cerca giocatore o club…",
+    todosEstados: "Tutti gli stati", todasLigas: "Tutti i campionati", todosTipos: "Tutti i tipi",
+    filtroEstado: "Filtra per stato", filtroLiga: "Filtra per campionato", filtroTipo: "Filtra per tipo",
+    filtrosAria: "Filtri", publicidad: "Pubblicità", publicidadAria: "Spazio pubblicitario",
+    resumen: ["Movimenti", "Ufficiali", "Molto vicino", "Voci"],
+    estados: { "Oficial": "Ufficiale", "Muy cerca": "Molto vicino", "Rumor": "Voce" },
+    tipos: { "Fichaje": "Acquisto", "Cesión": "Prestito", "Salida": "Cessione", "Renovación": "Rinnovo" },
+    fuente: "Fonte", leerNoticia: "Leggi la notizia", foto: "Foto", fotosReales: "Foto reali",
+    origen: "origine", destino: "destinazione",
+    altPartido: (j) => `${j} in partita`,
+    altDiptico: (a, b) => `Dittico di fotografie reali di partita: ${a} e ${b}`,
+    deA: (a, b) => `Da ${a} a ${b}`, cedidoEn: (c) => `in prestito al ${c}`,
+    cuentaAbre: (d, f) => `Il mercato de LaLiga apre tra <b>${d} giorni</b> · chiude il ${f}`,
+    cuentaAbierto: (d, f) => `Mercato aperto · mancano <b>${d} giorni</b> alla chiusura (${f})`,
+    mercadoCerrado: "Mercato invernale chiuso. Ci vediamo in estate.",
+    mercadoNombre: "Mercato invernale 2027",
+    notaMercado: "LaLiga apre il 2 gennaio e chiude il 2 febbraio alle 23:59. Premier League, Bundesliga e Ligue 1 aprono il 1° gennaio.",
+    actualizado: "Ultimo aggiornamento: ",
+    sinResultados: "Nessun movimento corrisponde a questi filtri. Prova a toglierne uno.",
+    error: "Non è stato possibile caricare i movimenti. Ricarica la pagina tra qualche minuto; se continua a non funzionare, avvisa Mundo Fichaje.",
+    avisoTitulo: "Come leggere questo sito",
+    avisoTexto: "<strong>Ufficiale</strong> significa che un club lo ha annunciato. <strong>Molto vicino</strong> significa che l'accordo è chiuso o quasi, in attesa di visite mediche o annuncio. <strong>Voce</strong> è solo questo, una voce pubblicata da un media: finché un club non lo rende ufficiale, tutto può saltare. Ogni scheda riporta la sua fonte, così puoi verificarla.",
+    pie1: "<strong>Mundo Fichaje</strong> · Mercato invernale 2027 · Dati aggiornati automaticamente da fonti verificate.",
+    pieNota1: "Sito di tifosi senza affiliazione con club o leghe. Stemmi e nomi di club e leghe appartengono ai rispettivi proprietari e sono mostrati solo per identificarli.",
+    privacidad: "Informativa sulla privacy", cookies: "Informativa sui cookie", configurarCookies: "Configura i cookie",
+    pieNota2: "Foto dei giocatori: Wikimedia Commons con licenza libera, autore e licenza su ogni scheda. Quando non c'è una foto libera, si usa un dittico di fotografie reali di partita. Nelle schede i club sono rappresentati da cerchi generici con iniziali.",
+    escudosAria: "Stemmi di leghe e squadre",
+    eligeLiga: "Scegli un campionato per vedere le sue squadre",
+    equiposDe: (l) => `Squadre de ${l} · Stagione 2026-27`,
+    volverTodas: "← Tutti i campionati",
+    verLiga: (l) => `Vedi squadre e movimenti de ${l}`,
+    filtrarClub: (c) => `Filtra i movimenti de ${c}`,
+  },
+  zh: {
+    titulo: "Mundo Fichaje — 转会传闻、官宣与市场最新消息",
+    descripcion: "逐日跟踪转会市场：西甲与欧洲各大联赛的传闻、官宣、引援、离队与租借，每条都附来源。",
+    lema: "转会传闻、官宣与市场最新消息", ultimaHora: "最新消息",
+    cargandoMercado: "正在加载市场…", cargandoMov: "正在加载转会动态…",
+    idiomaAria: "语言 / Idioma", buscar: "搜索球员或俱乐部…",
+    todosEstados: "全部状态", todasLigas: "全部联赛", todosTipos: "全部类型",
+    filtroEstado: "按状态筛选", filtroLiga: "按联赛筛选", filtroTipo: "按类型筛选",
+    filtrosAria: "筛选", publicidad: "广告", publicidadAria: "广告位",
+    resumen: ["转会动态", "已官宣", "非常接近", "传闻"],
+    estados: { "Oficial": "已官宣", "Muy cerca": "非常接近", "Rumor": "传闻" },
+    tipos: { "Fichaje": "引援", "Cesión": "租借", "Salida": "离队", "Renovación": "续约" },
+    fuente: "来源", leerNoticia: "阅读新闻", foto: "照片", fotosReales: "真实照片",
+    origen: "原俱乐部", destino: "目标俱乐部",
+    altPartido: (j) => `${j} 在比赛中`,
+    altDiptico: (a, b) => `真实比赛照片双联图：${a} 与 ${b}`,
+    deA: (a, b) => `从 ${a} 到 ${b}`, cedidoEn: (c) => `租借效力于 ${c}`,
+    cuentaAbre: (d, f) => `西甲转会市场将在 <b>${d} 天</b>后开启 · ${f}关闭`,
+    cuentaAbierto: (d, f) => `市场已开启 · 距关闭还剩 <b>${d} 天</b>（${f}）`,
+    mercadoCerrado: "冬季转会市场已关闭。夏天见。",
+    mercadoNombre: "2027年冬季转会市场",
+    notaMercado: "西甲1月2日开启，2月2日23:59关闭。英超、德甲和法甲1月1日开启。",
+    actualizado: "最后更新：",
+    sinResultados: "没有符合这些筛选条件的动态。试着去掉一个筛选条件。",
+    error: "无法加载转会动态。请过几分钟刷新页面；如果仍然失败，请通知 Mundo Fichaje。",
+    avisoTitulo: "如何阅读本站",
+    avisoTexto: "<strong>已官宣</strong>表示俱乐部已经宣布。<strong>非常接近</strong>表示交易已敲定或接近敲定，只差体检或宣布。<strong>传闻</strong>就只是传闻，是媒体发布的消息：在俱乐部官宣之前，一切都可能告吹。每张卡片都附有来源，方便你核实。",
+    pie1: "<strong>Mundo Fichaje</strong> · 2027年冬季市场 · 数据根据已核实来源自动更新。",
+    pieNota1: "球迷网站，与任何俱乐部或联赛均无隶属关系。俱乐部与联赛的队徽和名称归其所有者所有，仅用于识别。",
+    privacidad: "隐私政策", cookies: "Cookie 政策", configurarCookies: "Cookie 设置",
+    pieNota2: "球员照片：来自 Wikimedia Commons 的自由许可图片，每张卡片均标注作者与许可。没有自由照片时，使用真实比赛照片双联图。卡片中俱乐部以带首字母的通用圆圈表示。",
+    escudosAria: "联赛与球队队徽",
+    eligeLiga: "选择一个联赛查看其球队",
+    equiposDe: (l) => `${l} 球队 · 2026-27 赛季`,
+    volverTodas: "← 全部联赛",
+    verLiga: (l) => `查看 ${l} 的球队与转会动态`,
+    filtrarClub: (c) => `筛选 ${c} 的转会动态`,
+  },
+};
+function idiomaInicial() {
+  try {
+    const guardado = window.localStorage.getItem("mf-idioma");
+    if (IDIOMAS.includes(guardado)) return guardado;
+  } catch (e) { /* sin almacenamiento: se detecta del navegador */ }
+  for (const l of navigator.languages || [navigator.language || "es"]) {
+    const codigo = String(l).toLowerCase().split("-")[0];
+    if (IDIOMAS.includes(codigo)) return codigo;
+  }
+  return "es";
+}
+let idioma = idiomaInicial();
 let movimientos = [];
-
+let datosMercado = null;
+const t = () => I18N[idioma];
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
@@ -10,23 +299,20 @@ function claseEstado(e) {
 }
 function fechaBonita(iso) {
   const d = new Date(iso + "T12:00:00");
-  return isNaN(d) ? iso : d.toLocaleDateString("es-ES", { day: "numeric", month: "short" });
+  return isNaN(d) ? iso : d.toLocaleDateString(LOCALES[idioma], { day: "numeric", month: "short" });
 }
 function cuentaAtras(mercado) {
   const ahora = new Date(), abre = new Date(mercado.apertura), cierra = new Date(mercado.cierre);
   const dias = (h) => Math.ceil((h - ahora) / 86400000);
-  if (ahora < abre) return `El mercado de LaLiga abre en <b>${dias(abre)} días</b> · cierra el 2 de febrero a las 23:59`;
-  if (ahora <= cierra) return `Mercado abierto · quedan <b>${dias(cierra)} días</b> para el cierre (2 de febrero, 23:59)`;
-  return "Mercado de invierno cerrado. Nos vemos en verano.";
+  const fechaCierre = cierra.toLocaleDateString(LOCALES[idioma], { day: "numeric", month: "long" }) +
+    " " + cierra.toLocaleTimeString(LOCALES[idioma], { hour: "2-digit", minute: "2-digit" });
+  if (ahora < abre) return t().cuentaAbre(dias(abre), fechaCierre);
+  if (ahora <= cierra) return t().cuentaAbierto(dias(cierra), fechaCierre);
+  return t().mercadoCerrado;
 }
-function rellenarFiltro(id, valores) {
-  const sel = $(id);
-  [...new Set(valores)].sort().forEach((v) => {
-    const o = document.createElement("option"); o.value = v; o.textContent = v; sel.appendChild(o);
-  });
-}
+
 // --- Gráfico de traspaso: círculo genérico con iniciales y color aproximado
-// del club (sin escudos ni logotipos oficiales). [iniciales, color1, color2, texto, rayas]
+// del club (círculos genéricos; los escudos reales van en la franja superior (escudos.js)). [iniciales, color1, color2, texto, rayas]
 const CLUBES = {
   "Villarreal": ["VIL", "#ffe667", "#005187", "#00335c"], "Valencia": ["VAL", "#ffffff", "#f5a300", "#111111"],
   "Real Madrid": ["RM", "#ffffff", "#febe10", "#1a2a6b"], "Racing de Santander": ["RAC", "#009444", "#ffffff", "#ffffff", 1],
@@ -85,11 +371,11 @@ function ladoRuta(clubes, clase) {
   const nombres = clubes.partes.map((c) => c.nombre).join(" / ");
   return `<div class="lado-ruta ${clase}">
     <span class="circulos">${clubes.partes.map((c) => circuloClub(c, mini)).join("")}</span>
-    <span class="nombre-club">${esc(nombres)}${clubes.nota ? `<small>${esc(clubes.nota)}</small>` : ""}</span>
+    <span class="nombre-club">${esc(nombres)}${clubes.nota ? `<small>${esc(traducirNota(clubes.nota))}</small>` : ""}</span>
   </div>`;
 }
 function bandaRuta(m, grande) {
-  return `<div class="banda-ruta ${claseEstado(m.estado)}${grande ? " banda-grande" : ""}" aria-label="De ${esc(m.desde)} a ${esc(m.hacia)}">
+  return `<div class="banda-ruta ${claseEstado(m.estado)}${grande ? " banda-grande" : ""}" aria-label="${esc(t().deA(m.desde, m.hacia))}">
     ${ladoRuta(parseClubes(m.desde), "lado-desde")}
     <span class="flecha-ruta" aria-hidden="true"><i>›</i><i>›</i><i>›</i></span>
     ${ladoRuta(parseClubes(m.hacia), "lado-hacia")}
@@ -107,31 +393,56 @@ const ENCUADRE = {
   "ilyes-hamache-partido.svg": "50% 50%", "roberto-fernandez-partido.svg": "50% 50%",
   "dominik-prpic-partido.svg": "50% 50%",
 };
+function traducirNota(nota) {
+  const m = String(nota).match(/^cedido en (?:el|la) (.+)$/i);
+  return m ? t().cedidoEn(m[1]) : nota;
+}
+function rellenarFiltro(id, valores) {
+  const sel = $(id);
+  [...new Set(valores)].sort().forEach((v) => {
+    const o = document.createElement("option"); o.value = v; o.textContent = v; sel.appendChild(o);
+  });
+}
+function etiquetarFiltros() {
+  const poner = (id, primera, mapa) => {
+    [...$(id).options].forEach((o, i) => {
+      o.textContent = i === 0 ? primera : (mapa && mapa[o.value]) || o.value;
+    });
+  };
+  poner("filtroEstado", t().todosEstados, t().estados);
+  poner("filtroLiga", t().todasLigas, null);
+  poner("filtroTipo", t().todosTipos, t().tipos);
+  $("buscador").placeholder = t().buscar;
+  $("buscador").setAttribute("aria-label", t().buscar);
+  $("filtroEstado").setAttribute("aria-label", t().filtroEstado);
+  $("filtroLiga").setAttribute("aria-label", t().filtroLiga);
+  $("filtroTipo").setAttribute("aria-label", t().filtroTipo);
+  $("filtros").setAttribute("aria-label", t().filtrosAria);
+}
 function tarjeta(m) {
   const credito = m.foto_fuente2
-    ? `Fotos reales: <a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">origen</a> · <a href="${esc(m.foto_fuente2)}" target="_blank" rel="noopener noreferrer">destino</a> · ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons`
-    : `<a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">Foto: ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons</a>`;
+    ? `${t().fotosReales}: <a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">${t().origen}</a> · <a href="${esc(m.foto_fuente2)}" target="_blank" rel="noopener noreferrer">${t().destino}</a> · ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons`
+    : `<a href="${esc(m.foto_fuente)}" target="_blank" rel="noopener noreferrer">${t().foto}: ${esc(m.foto_autor)} · ${esc(m.foto_licencia)} · Wikimedia Commons</a>`;
   const archivo = String(m.foto || "").split("/").pop();
-  const alt = m.foto_fuente2
-    ? `Díptico de fotografías reales de partido: ${m.desde} y ${m.hacia}`
-    : `${m.jugador} en un partido`;
+  const alt = m.foto_fuente2 ? t().altDiptico(m.desde, m.hacia) : t().altPartido(m.jugador);
+  const detalle = (m.detalle_i18n && m.detalle_i18n[idioma]) || m.detalle;
   const cabecera = `<img src="${esc((window.IMG_DATA || {})[m.foto] || m.foto)}" alt="${esc(alt)}" loading="lazy" style="object-position:${ENCUADRE[archivo] || "50% 18%"}">`;
   return `<article class="tarjeta ${claseEstado(m.estado)}">
     <figure class="cabecera-tarjeta">
       ${cabecera}
       <div class="velo"></div>
       <div class="fila-etiquetas">
-        <span class="etiqueta ${claseEstado(m.estado)}">${esc(m.estado)}</span>
+        <span class="etiqueta ${claseEstado(m.estado)}">${esc(t().estados[m.estado] || m.estado)}</span>
         <span class="etiqueta etiqueta-liga">${esc(m.liga)}</span>
-        <span class="etiqueta etiqueta-tipo">${esc(m.tipo)}</span>
+        <span class="etiqueta etiqueta-tipo">${esc(t().tipos[m.tipo] || m.tipo)}</span>
         <span class="fecha">${esc(fechaBonita(m.fecha))}</span>
       </div>
       <h3>${esc(m.jugador)}</h3>
       ${bandaRuta(m, false)}
     </figure>
     <figcaption class="credito">${credito}</figcaption>
-    <p class="detalle">${esc(m.detalle)}</p>
-    <p class="fuente">Fuente: ${esc(m.fuente)} · <a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">Leer la noticia</a></p>
+    <p class="detalle">${esc(detalle)}</p>
+    <p class="fuente">${t().fuente}: ${esc(m.fuente)} · <a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${t().leerNoticia}</a></p>
   </article>`;
 }
 function pintar() {
@@ -145,36 +456,159 @@ function pintar() {
   // el contenedor ni recargar el script.
   $("rejilla").innerHTML = visibles.slice(0, 6).map(tarjeta).join("");
   $("rejillaResto").innerHTML = visibles.slice(6).map(tarjeta).join("");
-  $("sinResultados").hidden = visibles.length > 0;
+  $("sinResultados").hidden = !datosMercado || visibles.length > 0;
+}
+/* --- Franja de escudos: ligas o equipos de la liga elegida (escudos.js) --- */
+function textoSobre(hex) {
+  const n = parseInt(hex.slice(1), 16);
+  const lum = (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255;
+  return lum > 0.72 ? "#14141c" : "#ffffff";
+}
+function botonEscudo(e, esLiga) {
+  const etiqueta = esLiga ? t().verLiga(e.nombre) : t().filtrarClub(e.nombre);
+  return `<button type="button" class="escudo-btn${esLiga ? " escudo-liga" : ""}"
+      data-liga="${esc(e.liga)}" data-buscar="${esc(esLiga ? "" : e.buscar)}"
+      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">
+    <span class="escudo-disco">
+      <img src="${esc(e.escudo)}" alt="" loading="lazy" referrerpolicy="no-referrer"
+        data-iniciales="${esc(e.iniciales)}" data-color1="${esc(e.color1)}" data-color2="${esc(e.color2)}">
+    </span>
+    <span class="escudo-nombre">${esc(e.nombre)}</span>
+  </button>`;
+}
+function pintarEscudos() {
+  const datos = window.ESCUDOS || { ligas: [], equipos: {} };
+  const liga = $("filtroLiga").value;
+  const rejilla = $("escudosRejilla");
+  $("franjaEscudos").setAttribute("aria-label", t().escudosAria);
+  $("volverLigas").hidden = !liga;
+  $("volverLigas").textContent = t().volverTodas;
+  if (liga && datos.equipos[liga]) {
+    $("escudosTitulo").textContent = t().equiposDe(liga);
+    rejilla.className = "escudos-rejilla escudos-equipos";
+    rejilla.innerHTML = datos.equipos[liga].map((e) => botonEscudo(e, false)).join("");
+  } else {
+    $("escudosTitulo").textContent = t().eligeLiga;
+    rejilla.className = "escudos-rejilla escudos-ligas";
+    rejilla.innerHTML = datos.ligas.map((e) => botonEscudo(e, true)).join("");
+  }
+  // Fallback elegante si un escudo no carga: círculo con iniciales y colores.
+  rejilla.querySelectorAll("img").forEach((img) => {
+    img.addEventListener("error", () => {
+      const span = document.createElement("span");
+      span.className = "escudo-fallback";
+      span.textContent = img.dataset.iniciales || "?";
+      span.style.background = `linear-gradient(135deg, ${img.dataset.color1} 58%, ${img.dataset.color2} 58%)`;
+      span.style.color = textoSobre(img.dataset.color1 || "#333333");
+      img.replaceWith(span);
+    }, { once: true });
+  });
+  rejilla.querySelectorAll(".escudo-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (btn.dataset.buscar) {
+        // Equipo: filtra por ese club con el nombre usado en los datos.
+        $("buscador").value = btn.dataset.buscar;
+      } else {
+        // Liga: selecciona la liga y muestra sus equipos.
+        $("filtroLiga").value = btn.dataset.liga;
+        $("buscador").value = "";
+        pintarEscudos();
+      }
+      pintar();
+      marcarEscudoActivo();
+    });
+  });
+  marcarEscudoActivo();
+}
+function marcarEscudoActivo() {
+  const q = $("buscador").value.trim().toLowerCase();
+  document.querySelectorAll(".escudo-btn").forEach((btn) => {
+    const activo = !!btn.dataset.buscar && btn.dataset.buscar.toLowerCase() === q;
+    btn.classList.toggle("escudo-activo", activo);
+    btn.setAttribute("aria-pressed", activo ? "true" : "false");
+  });
+}
+function pintarResumenYCinta() {
+  if (!datosMercado) return;
+  $("cuentaAtras").innerHTML = cuentaAtras(datosMercado.mercado);
+  const n = (e) => movimientos.filter((m) => m.estado === e).length;
+  $("resumen").innerHTML = [
+    [movimientos.length, t().resumen[0]], [n("Oficial"), t().resumen[1]],
+    [n("Muy cerca"), t().resumen[2]], [n("Rumor"), t().resumen[3]],
+  ].map(([c, r]) => `<div><div class="cifra">${c}</div><div class="rotulo">${esc(r)}</div></div>`).join("");
+  $("cintaTexto").innerHTML = movimientos.slice(0, 10)
+    .map((m) => `<span><b>${esc((t().estados[m.estado] || m.estado).toUpperCase())}</b> ${esc(m.jugador)}: ${esc(m.desde)} ➜ ${esc(m.hacia)}</span>`).join("");
+  const act = new Date(datosMercado.actualizado);
+  $("actualizado").textContent = t().actualizado +
+    act.toLocaleString(LOCALES[idioma], { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) +
+    " · " + (idioma === "es" && datosMercado.mercado.nota ? datosMercado.mercado.nota : t().notaMercado);
+}
+function aplicarIdioma() {
+  document.documentElement.lang = idioma;
+  document.title = t().titulo;
+  const meta = document.querySelector('meta[name="description"]');
+  if (meta) meta.setAttribute("content", t().descripcion);
+  const ogT = document.querySelector('meta[property="og:title"]');
+  if (ogT) ogT.setAttribute("content", t().titulo);
+  const ogD = document.querySelector('meta[property="og:description"]');
+  if (ogD) ogD.setAttribute("content", t().descripcion);
+  $("lema").textContent = t().lema;
+  $("cintaEtiqueta").textContent = t().ultimaHora;
+  $("cinta").setAttribute("aria-label", t().ultimaHora);
+  if (!datosMercado) {
+    $("cuentaAtras").textContent = t().cargandoMercado;
+    $("cintaTexto").textContent = t().cargandoMov;
+  }
+  document.querySelectorAll(".slot-etiqueta").forEach((el) => { el.textContent = t().publicidad; });
+  document.querySelectorAll(".slot-publicidad").forEach((el) => el.setAttribute("aria-label", t().publicidadAria));
+  $("avisoTitulo").textContent = t().avisoTitulo;
+  $("avisoTexto").innerHTML = t().avisoTexto;
+  $("pie1").innerHTML = t().pie1;
+  $("pieNota1").textContent = t().pieNota1;
+  $("pieNota2").textContent = t().pieNota2;
+  $("enlacePrivacidad").textContent = t().privacidad;
+  $("enlaceCookies").textContent = t().cookies;
+  $("botonCookies").textContent = t().configurarCookies;
+  $("sinResultados").textContent = t().sinResultados;
+  if (!$("error").hidden) $("error").textContent = t().error;
+  $("selectorIdioma").value = idioma;
+  $("selectorIdioma").setAttribute("aria-label", t().idiomaAria);
+  etiquetarFiltros();
+  pintarResumenYCinta();
+  pintarEscudos();
+  pintar();
+  window.dispatchEvent(new CustomEvent("mf-idioma", { detail: idioma }));
 }
 async function cargar() {
   try {
     const r = await fetch("data/movimientos.json?v=" + Date.now());
     if (!r.ok) throw new Error("HTTP " + r.status);
-    const datos = await r.json();
-    movimientos = (datos.movimientos || []).slice().sort((a, b) => b.fecha.localeCompare(a.fecha));
-    $("cuentaAtras").innerHTML = cuentaAtras(datos.mercado);
-    const n = (e) => movimientos.filter((m) => m.estado === e).length;
-    $("resumen").innerHTML = [
-      [movimientos.length, "Movimientos"], [n("Oficial"), "Oficiales"],
-      [n("Muy cerca"), "Muy cerca"], [n("Rumor"), "Rumores"],
-    ].map(([c, r]) => `<div><div class="cifra">${c}</div><div class="rotulo">${r}</div></div>`).join("");
-    $("cintaTexto").innerHTML = movimientos.slice(0, 10)
-      .map((m) => `<span><b>${esc(m.estado.toUpperCase())}</b> ${esc(m.jugador)}: ${esc(m.desde)} ➜ ${esc(m.hacia)}</span>`).join("");
-    const act = new Date(datos.actualizado);
-    $("actualizado").textContent = "Última actualización: " +
-      act.toLocaleString("es-ES", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) +
-      " · " + datos.mercado.nota;
+    datosMercado = await r.json();
+    movimientos = (datosMercado.movimientos || []).slice().sort((a, b) => b.fecha.localeCompare(a.fecha));
     rellenarFiltro("filtroEstado", movimientos.map((m) => m.estado));
     rellenarFiltro("filtroLiga", movimientos.map((m) => m.liga));
     rellenarFiltro("filtroTipo", movimientos.map((m) => m.tipo));
-    pintar();
+    aplicarIdioma();
   } catch (e) {
     $("error").hidden = false;
-    $("error").textContent = "No se han podido cargar los movimientos. Recarga la página en unos minutos; si sigue fallando, avisa a Mundo Fichaje.";
-    $("cuentaAtras").textContent = "Mercado de invierno 2027";
+    $("error").textContent = t().error;
+    $("cuentaAtras").textContent = t().mercadoNombre;
   }
 }
-["buscador", "filtroEstado", "filtroLiga", "filtroTipo"].forEach((id) =>
-  $(id).addEventListener("input", pintar));
+$("buscador").addEventListener("input", () => { pintar(); marcarEscudoActivo(); });
+$("filtroEstado").addEventListener("input", pintar);
+$("filtroTipo").addEventListener("input", pintar);
+$("filtroLiga").addEventListener("input", () => { pintarEscudos(); pintar(); });
+$("volverLigas").addEventListener("click", () => {
+  $("filtroLiga").value = "";
+  $("buscador").value = "";
+  pintarEscudos();
+  pintar();
+});
+$("selectorIdioma").addEventListener("change", (e) => {
+  idioma = IDIOMAS.includes(e.target.value) ? e.target.value : "es";
+  try { window.localStorage.setItem("mf-idioma", idioma); } catch (err) { /* sin almacenamiento */ }
+  aplicarIdioma();
+});
+aplicarIdioma();
 cargar();

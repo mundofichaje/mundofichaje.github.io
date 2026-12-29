@@ -10,6 +10,14 @@
     {
       "desde": "Villarreal",
       "detalle": "Acuerdo cerrado: cesión con compra obligatoria si el Valencia sigue en Primera, unos 4 millones más variables y contrato hasta 2031. Reconocimiento médico previsto hoy.",
+      "detalle_i18n": {
+        "en": "Deal done: loan with a mandatory purchase option if Valencia stay in the top flight, around 4 million plus add-ons and a contract until 2031. Medical scheduled for today.",
+        "fr": "Accord bouclé : prêt avec obligation d'achat si Valence reste en première division, environ 4 millions plus des bonus et un contrat jusqu'en 2031. Visite médicale prévue aujourd'hui.",
+        "de": "Einigung erzielt: Leihe mit Kaufpflicht, falls Valencia in der ersten Liga bleibt, rund 4 Millionen plus Boni und Vertrag bis 2031. Medizincheck für heute geplant.",
+        "ca": "Acord tancat: cessió amb compra obligatòria si el València continua a Primera, uns 4 milions més variables i contracte fins al 2031. Reconeixement mèdic previst per a avui.",
+        "it": "Accordo chiuso: prestito con obbligo di riscatto se il Valencia resta in prima divisione, circa 4 milioni più bonus e contratto fino al 2031. Visite mediche previste oggi.",
+        "zh": "交易已敲定：租借加盟，若瓦伦西亚留在西甲则强制买断，费用约400万欧元加浮动条款，合同至2031年。体检定于今日进行。"
+      },
       "estado": "Muy cerca",
       "fecha": "2026-12-29",
       "fuente": "Betbrothers (Romano, Moretto, COPE)",
@@ -26,6 +34,14 @@
     {
       "desde": "Real Madrid",
       "detalle": "Cesión hasta el 30 de junio sin opción de compra, con el visto bueno de Mourinho. Falta el reconocimiento médico y el anuncio oficial.",
+      "detalle_i18n": {
+        "en": "Loan until 30 June with no purchase option, approved by Mourinho. Only the medical and the official announcement are missing.",
+        "fr": "Prêt jusqu'au 30 juin sans option d'achat, avec l'accord de Mourinho. Il ne manque que la visite médicale et l'annonce officielle.",
+        "de": "Leihe bis zum 30. Juni ohne Kaufoption, mit Mourinhos Zustimmung. Es fehlen nur der Medizincheck und die offizielle Bekanntgabe.",
+        "ca": "Cessió fins al 30 de juny sense opció de compra, amb el vistiplau de Mourinho. Falta el reconeixement mèdic i l'anunci oficial.",
+        "it": "Prestito fino al 30 giugno senza opzione di riscatto, con il benestare di Mourinho. Mancano solo le visite mediche e l'annuncio ufficiale.",
+        "zh": "租借至6月30日，无买断选项，已获穆里尼奥批准。只差体检和官方宣布。"
+      },
       "estado": "Muy cerca",
       "fecha": "2026-12-29",
       "fuente": "Betbrothers (Romano, The Athletic, SER)",
@@ -43,6 +59,14 @@
     {
       "desde": "Elche",
       "detalle": "El Atlético negocia con el Elche y estaría dispuesto a pagar hasta 3 millones. Lo quiere como relevo de Grimaldo en la banda izquierda.",
+      "detalle_i18n": {
+        "en": "Atlético are negotiating with Elche and would be willing to pay up to 3 million. They want him as Grimaldo's understudy on the left flank.",
+        "fr": "L'Atlético négocie avec Elche et serait prêt à payer jusqu'à 3 millions. Le club le veut comme doublure de Grimaldo sur le flanc gauche.",
+        "de": "Atlético verhandelt mit Elche und wäre bereit, bis zu 3 Millionen zu zahlen. Er soll als Ersatz für Grimaldo auf der linken Seite kommen.",
+        "ca": "L'Atlètic negocia amb l'Elx i estaria disposat a pagar fins a 3 milions. El vol com a relleu de Grimaldo a la banda esquerra.",
+        "it": "L'Atlético sta trattando con l'Elche e sarebbe disposto a pagare fino a 3 milioni. Lo vuole come alternativa a Grimaldo sulla fascia sinistra.",
+        "zh": "马德里竞技正与埃尔切谈判，愿意支付最高300万欧元。俱乐部希望他担任格里马尔多在左路的替补。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-29",
       "fuente": "Flashscore / MARCA",
@@ -60,6 +84,14 @@
     {
       "desde": "Al Hilal",
       "detalle": "El United mantiene el interés por el exdelantero del Aston Villa para este invierno.",
+      "detalle_i18n": {
+        "en": "United are keeping up their interest in the former Aston Villa striker for this winter.",
+        "fr": "United maintient son intérêt pour l'ancien attaquant d'Aston Villa pour cet hiver.",
+        "de": "United hält an seinem Interesse am ehemaligen Stürmer von Aston Villa für diesen Winter fest.",
+        "ca": "El United manté l'interès per l'exdavanter de l'Aston Villa per a aquest hivern.",
+        "it": "Lo United mantiene l'interesse per l'ex attaccante dell'Aston Villa per questo inverno.",
+        "zh": "曼联仍对这位前阿斯顿维拉前锋保持兴趣，希望在今冬引进他。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-29",
       "fuente": "Flashscore / Daily Mail",
@@ -76,6 +108,14 @@
     {
       "desde": "Juventus",
       "detalle": "El Arsenal reactiva su interés por el extremo turco, valorado en unas 84 millones de libras.",
+      "detalle_i18n": {
+        "en": "Arsenal have revived their interest in the Turkish winger, valued at around 84 million pounds.",
+        "fr": "Arsenal relance son intérêt pour l'ailier turc, estimé à environ 84 millions de livres.",
+        "de": "Arsenal belebt sein Interesse am türkischen Flügelspieler neu, der auf rund 84 Millionen Pfund geschätzt wird.",
+        "ca": "L'Arsenal reactiva l'interès per l'extrem turc, valorat en unes 84 milions de lliures.",
+        "it": "L'Arsenal riattiva l'interesse per l'esterno turco, valutato circa 84 milioni di sterline.",
+        "zh": "阿森纳重新燃起对这位土耳其边锋的兴趣，他的估价约为8400万英镑。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-29",
       "fuente": "Flashscore / TEAMtalk",
@@ -92,6 +132,14 @@
     {
       "desde": "Real Madrid",
       "detalle": "Chelsea, Liverpool y Roma han mostrado interés por el lateral izquierdo, aunque el Madrid no quiere dejarlo salir en enero.",
+      "detalle_i18n": {
+        "en": "Chelsea, Liverpool and Roma have shown interest in the left-back, although Madrid do not want to let him leave in January.",
+        "fr": "Chelsea, Liverpool et la Roma ont manifesté leur intérêt pour le latéral gauche, même si Madrid ne veut pas le laisser partir en janvier.",
+        "de": "Chelsea, Liverpool und Roma haben Interesse am Linksverteidiger gezeigt, doch Madrid will ihn im Januar nicht ziehen lassen.",
+        "ca": "Chelsea, Liverpool i Roma han mostrat interès pel lateral esquerre, tot i que el Madrid no el vol deixar sortir al gener.",
+        "it": "Chelsea, Liverpool e Roma hanno mostrato interesse per il terzino sinistro, anche se il Madrid non vuole lasciarlo partire a gennaio.",
+        "zh": "切尔西、利物浦和罗马都对这位左后卫表示了兴趣，但皇马不愿在1月放他离开。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-29",
       "fuente": "Flashscore / Sport",
@@ -108,6 +156,14 @@
     {
       "desde": "Cambuur",
       "detalle": "Oficial: extremo de 23 años, firma hasta junio de 2032. Ocupa el hueco que deja Akhomach; la cifra rondaría los 8 millones.",
+      "detalle_i18n": {
+        "en": "Official: the 23-year-old winger signs until June 2032. He fills the gap left by Akhomach; the fee is said to be around 8 million.",
+        "fr": "Officiel : l'ailier de 23 ans signe jusqu'en juin 2032. Il occupe la place laissée par Akhomach ; le montant avoisinerait les 8 millions.",
+        "de": "Offiziell: Der 23-jährige Flügelspieler unterschreibt bis Juni 2032. Er füllt die Lücke, die Akhomach hinterlässt; die Ablöse soll bei rund 8 Millionen liegen.",
+        "ca": "Oficial: l'extrem de 23 anys signa fins al juny del 2032. Ocupa el buit que deixa Akhomach; la xifra rondaria els 8 milions.",
+        "it": "Ufficiale: l'esterno di 23 anni firma fino a giugno 2032. Occupa il posto lasciato da Akhomach; la cifra si aggirerebbe sugli 8 milioni.",
+        "zh": "官方消息：这位23岁边锋签约至2032年6月。他将填补阿霍马什留下的空缺，转会费据称约800万欧元。"
+      },
       "estado": "Oficial",
       "fecha": "2026-12-28",
       "fuente": "Betbrothers",
@@ -125,6 +181,14 @@
     {
       "desde": "Córdoba",
       "detalle": "Oficial: el Athletic rompe su cesión en el Córdoba y lo recupera por la lesión de cruzado de Beñat Prados.",
+      "detalle_i18n": {
+        "en": "Official: Athletic have cut short his loan at Córdoba and brought him back because of Beñat Prados' cruciate ligament injury.",
+        "fr": "Officiel : l'Athletic rompt son prêt à Cordoue et le récupère en raison de la rupture des ligaments croisés de Beñat Prados.",
+        "de": "Offiziell: Athletic beendet seine Leihe bei Córdoba vorzeitig und holt ihn wegen der Kreuzbandverletzung von Beñat Prados zurück.",
+        "ca": "Oficial: l'Athletic trenca la seva cessió al Còrdova i el recupera per la lesió de creuat de Beñat Prados.",
+        "it": "Ufficiale: l'Athletic interrompe il suo prestito al Córdoba e lo riporta indietro per l'infortunio al crociato di Beñat Prados.",
+        "zh": "官方消息：毕尔巴鄂竞技提前终止他在科尔多瓦的租借并将其召回，原因是贝尼亚特·普拉多斯十字韧带受伤。"
+      },
       "estado": "Oficial",
       "fecha": "2026-12-28",
       "fuente": "Betbrothers",
@@ -141,6 +205,14 @@
     {
       "desde": "Roma (cedido en el Bolonia)",
       "detalle": "Primera oferta del Valencia: cesión hasta junio, sueldo completo y opción de compra de unos 17 millones. La Roma pide además 1,5 millones por la cesión.",
+      "detalle_i18n": {
+        "en": "Valencia's first offer: loan until June, full salary covered and a purchase option of around 17 million. Roma are also asking for 1.5 million for the loan.",
+        "fr": "Première offre de Valence : prêt jusqu'en juin, salaire intégralement pris en charge et option d'achat d'environ 17 millions. La Roma demande en plus 1,5 million pour le prêt.",
+        "de": "Erstes Angebot von Valencia: Leihe bis Juni, volles Gehalt und Kaufoption von rund 17 Millionen. Roma verlangt zusätzlich 1,5 Millionen für die Leihe.",
+        "ca": "Primera oferta del València: cessió fins al juny, sou complet i opció de compra d'uns 17 milions. La Roma demana a més 1,5 milions per la cessió.",
+        "it": "Prima offerta del Valencia: prestito fino a giugno, stipendio intero e opzione di riscatto di circa 17 milioni. La Roma chiede inoltre 1,5 milioni per il prestito.",
+        "zh": "瓦伦西亚的首份报价：租借至6月、承担全部薪水，并附带约1700万欧元的买断选项。罗马还要求150万欧元的租借费。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-28",
       "fuente": "Betbrothers (Moretto, Di Marzio)",
@@ -157,6 +229,14 @@
     {
       "desde": "Espanyol",
       "detalle": "El Everton estaría dispuesto a pagar los 35 millones de su cláusula, pero el delantero prefiere seguir en el Espanyol por ahora.",
+      "detalle_i18n": {
+        "en": "Everton would be willing to pay his 35 million release clause, but the striker prefers to stay at Espanyol for now.",
+        "fr": "Everton serait prêt à payer sa clause libératoire de 35 millions, mais l'attaquant préfère rester à l'Espanyol pour le moment.",
+        "de": "Everton wäre bereit, seine Ausstiegsklausel von 35 Millionen zu zahlen, doch der Stürmer möchte vorerst bei Espanyol bleiben.",
+        "ca": "L'Everton estaria disposat a pagar els 35 milions de la seva clàusula, però el davanter prefereix continuar a l'Espanyol de moment.",
+        "it": "L'Everton sarebbe disposto a pagare i 35 milioni della sua clausola, ma l'attaccante per ora preferisce restare all'Espanyol.",
+        "zh": "埃弗顿愿意支付他3500万欧元的解约金，但这位前锋目前更希望留在西班牙人。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-28",
       "fuente": "Betbrothers (Romano, MARCA, COPE)",
@@ -174,6 +254,14 @@
     {
       "desde": "Manchester United",
       "detalle": "Milan y Atlético están entre los clubes interesados en el extremo marfileño.",
+      "detalle_i18n": {
+        "en": "Milan and Atlético are among the clubs interested in the Ivorian winger.",
+        "fr": "Milan et l'Atlético figurent parmi les clubs intéressés par l'ailier ivoirien.",
+        "de": "Milan und Atlético gehören zu den Vereinen, die sich für den ivorischen Flügelspieler interessieren.",
+        "ca": "El Milan i l'Atlètic són entre els clubs interessats en l'extrem marfileny.",
+        "it": "Milan e Atlético sono tra i club interessati all'esterno ivoriano.",
+        "zh": "AC米兰和马德里竞技都是对这位科特迪瓦边锋感兴趣的俱乐部之一。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-28",
       "fuente": "Flashscore / Mail",
@@ -190,6 +278,14 @@
     {
       "desde": "Chelsea (cedido en el Aston Villa)",
       "detalle": "La Roma se interesa por el argentino, que no cuenta en el Aston Villa donde está cedido.",
+      "detalle_i18n": {
+        "en": "Roma are interested in the Argentine, who is not in Aston Villa's plans while on loan there.",
+        "fr": "La Roma s'intéresse à l'Argentin, qui ne compte pas pour Aston Villa où il est prêté.",
+        "de": "Roma interessiert sich für den Argentinier, der bei Aston Villa, wo er ausgeliehen ist, keine Rolle spielt.",
+        "ca": "La Roma s'interessa per l'argentí, que no compta a l'Aston Villa on està cedit.",
+        "it": "La Roma è interessata all'argentino, che non rientra nei piani dell'Aston Villa dove è in prestito.",
+        "zh": "罗马对这位阿根廷球员感兴趣，他在租借效力阿斯顿维拉期间并不在球队计划中。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-28",
       "fuente": "Flashscore / Corriere dello Sport",
@@ -206,6 +302,14 @@
     {
       "desde": "Manchester United",
       "detalle": "El United busca una venta definitiva y el Bayern aparece como interesado ante la ausencia de Kane.",
+      "detalle_i18n": {
+        "en": "United are looking for a permanent sale and Bayern have emerged as a suitor given Kane's absence.",
+        "fr": "United cherche une vente définitive et le Bayern apparaît comme intéressé en raison de l'absence de Kane.",
+        "de": "United sucht einen festen Verkauf, und Bayern gilt angesichts von Kanes Ausfall als Interessent.",
+        "ca": "El United busca una venda definitiva i el Bayern apareix com a interessat davant l'absència de Kane.",
+        "it": "Lo United cerca una cessione definitiva e il Bayern è emerso come interessato vista l'assenza di Kane.",
+        "zh": "曼联希望将其永久出售，而在凯恩缺阵的情况下，拜仁成为有意引进的球队。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-28",
       "fuente": "Flashscore",
@@ -222,6 +326,14 @@
     {
       "desde": "Real Madrid",
       "detalle": "El Milan insiste, pero el Real Madrid no quiere negociar su salida en invierno.",
+      "detalle_i18n": {
+        "en": "Milan are pushing, but Real Madrid do not want to negotiate his departure this winter.",
+        "fr": "Milan insiste, mais le Real Madrid ne veut pas négocier son départ cet hiver.",
+        "de": "Milan drängt, doch Real Madrid will über seinen Abgang in diesem Winter nicht verhandeln.",
+        "ca": "El Milan insisteix, però el Reial Madrid no vol negociar la seva sortida a l'hivern.",
+        "it": "Il Milan insiste, ma il Real Madrid non vuole negoziare la sua partenza in inverno.",
+        "zh": "AC米兰仍在坚持，但皇家马德里不愿在今冬谈判他的离队。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-28",
       "fuente": "Betbrothers (AS, ESPN, Romano)",
@@ -238,6 +350,14 @@
     {
       "desde": "Lorient",
       "detalle": "Cedido hasta final de temporada.",
+      "detalle_i18n": {
+        "en": "Loaned until the end of the season.",
+        "fr": "Prêté jusqu'à la fin de la saison.",
+        "de": "Bis zum Saisonende ausgeliehen.",
+        "ca": "Cedit fins a final de temporada.",
+        "it": "In prestito fino a fine stagione.",
+        "zh": "租借至本赛季结束。"
+      },
       "estado": "Oficial",
       "fecha": "2026-12-28",
       "fuente": "TuFutbolero",
@@ -254,6 +374,14 @@
     {
       "desde": "Oporto",
       "detalle": "Cesión del central croata de 22 años hasta final de temporada, efectiva el 2 de enero, con opción de compra de 7 millones.",
+      "detalle_i18n": {
+        "en": "Loan deal for the 22-year-old Croatian centre-back until the end of the season, effective 2 January, with a 7 million purchase option.",
+        "fr": "Prêt du défenseur central croate de 22 ans jusqu'à la fin de la saison, effectif le 2 janvier, avec une option d'achat de 7 millions.",
+        "de": "Leihe des 22-jährigen kroatischen Innenverteidigers bis zum Saisonende, wirksam ab 2. Januar, mit Kaufoption über 7 Millionen.",
+        "ca": "Cessió del central croat de 22 anys fins a final de temporada, efectiva el 2 de gener, amb opció de compra de 7 milions.",
+        "it": "Prestito del difensore centrale croato di 22 anni fino a fine stagione, effettivo dal 2 gennaio, con opzione di riscatto di 7 milioni.",
+        "zh": "这位22岁的克罗地亚中后卫租借至本赛季结束，1月2日生效，附带700万欧元买断选项。"
+      },
       "estado": "Oficial",
       "fecha": "2026-12-27",
       "fuente": "FutbolLibre / comunicado del Oporto",
@@ -271,6 +399,14 @@
     {
       "desde": "Atlético de Madrid",
       "detalle": "El Fenerbahçe se ha puesto por delante y lo quiere para sustituir a Lukaku; la Juventus ha preguntado sin negociar aún.",
+      "detalle_i18n": {
+        "en": "Fenerbahçe have moved ahead and want him to replace Lukaku; Juventus have asked about him without negotiating yet.",
+        "fr": "Fenerbahçe a pris les devants et le veut pour remplacer Lukaku ; la Juventus s'est renseignée sans encore négocier.",
+        "de": "Fenerbahçe ist vorgeprescht und will ihn als Ersatz für Lukaku; Juventus hat angefragt, aber noch nicht verhandelt.",
+        "ca": "El Fenerbahçe s'ha posat per davant i el vol per substituir Lukaku; la Juventus ha preguntat sense negociar encara.",
+        "it": "Il Fenerbahçe è passato in vantaggio e lo vuole per sostituire Lukaku; la Juventus ha chiesto informazioni senza ancora negoziare.",
+        "zh": "费内巴切已抢占先机，希望他接替卢卡库；尤文图斯已询问情况，但尚未展开谈判。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-27",
       "fuente": "Betbrothers (Moretto)",
@@ -287,6 +423,14 @@
     {
       "desde": "Manchester City",
       "detalle": "La Juventus busca la cesión del lateral, sin minutos en el City.",
+      "detalle_i18n": {
+        "en": "Juventus are looking to loan the full-back, who is getting no minutes at City.",
+        "fr": "La Juventus cherche à obtenir le prêt du latéral, sans temps de jeu à City.",
+        "de": "Juventus möchte den Außenverteidiger ausleihen, der bei City keine Einsatzminuten bekommt.",
+        "ca": "La Juventus busca la cessió del lateral, sense minuts al City.",
+        "it": "La Juventus cerca il prestito del terzino, senza minuti al City.",
+        "zh": "尤文图斯希望租借这位在曼城得不到出场时间的边后卫。"
+      },
       "estado": "Rumor",
       "fecha": "2026-12-27",
       "fuente": "Flashscore / Di Marzio",
@@ -303,6 +447,14 @@
     {
       "desde": "River Plate",
       "detalle": "Principio de acuerdo para una cesión con opción de compra; falta pactar la condición de compra obligatoria y el anuncio oficial.",
+      "detalle_i18n": {
+        "en": "Agreement in principle for a loan with a purchase option; the mandatory purchase condition and the official announcement still need to be settled.",
+        "fr": "Accord de principe pour un prêt avec option d'achat ; il reste à fixer la condition d'achat obligatoire et l'annonce officielle.",
+        "de": "Grundsätzliche Einigung über eine Leihe mit Kaufoption; die Bedingung für die Kaufpflicht und die offizielle Bekanntgabe stehen noch aus.",
+        "ca": "Principi d'acord per a una cessió amb opció de compra; falta pactar la condició de compra obligatòria i l'anunci oficial.",
+        "it": "Accordo di principio per un prestito con opzione di riscatto; restano da definire la condizione di riscatto obbligatorio e l'annuncio ufficiale.",
+        "zh": "已就附带买断选项的租借达成原则协议；强制买断条件和官方宣布仍待敲定。"
+      },
       "estado": "Muy cerca",
       "fecha": "2026-12-26",
       "fuente": "Betbrothers (Germán García Grova)",
@@ -319,6 +471,14 @@
     {
       "desde": "Stade de Reims",
       "detalle": "Cesión hasta final de temporada con opción de compra, anunciada por el Málaga tras el reconocimiento médico.",
+      "detalle_i18n": {
+        "en": "Loan until the end of the season with a purchase option, announced by Málaga after his medical.",
+        "fr": "Prêt jusqu'à la fin de la saison avec option d'achat, annoncé par Málaga après sa visite médicale.",
+        "de": "Leihe bis zum Saisonende mit Kaufoption, von Málaga nach dem Medizincheck bekannt gegeben.",
+        "ca": "Cessió fins a final de temporada amb opció de compra, anunciada pel Màlaga després del reconeixement mèdic.",
+        "it": "Prestito fino a fine stagione con opzione di riscatto, annunciato dal Málaga dopo le visite mediche.",
+        "zh": "租借至本赛季结束并附带买断选项，马拉加在其体检后宣布了这一消息。"
+      },
       "estado": "Oficial",
       "fecha": "2026-12-21",
       "fuente": "FutbolLibre / Málaga CF",
@@ -335,6 +495,14 @@
     {
       "desde": "Tottenham",
       "detalle": "Traspaso anunciado el 24 de diciembre; se incorpora el 1 de enero de 2027. Importe fijo comunicado de 8 millones más variables.",
+      "detalle_i18n": {
+        "en": "Transfer announced on 24 December; he joins on 1 January 2027. Reported fixed fee of 8 million plus add-ons.",
+        "fr": "Transfert annoncé le 24 décembre ; il rejoindra le club le 1er janvier 2027. Montant fixe communiqué de 8 millions plus des bonus.",
+        "de": "Transfer am 24. Dezember bekannt gegeben; er stößt am 1. Januar 2027 dazu. Gemeldete fixe Ablöse von 8 Millionen plus Boni.",
+        "ca": "Traspàs anunciat el 24 de desembre; s'incorpora l'1 de gener del 2027. Import fix comunicat de 8 milions més variables.",
+        "it": "Trasferimento annunciato il 24 dicembre; si unirà alla squadra il 1° gennaio 2027. Importo fisso comunicato di 8 milioni più bonus.",
+        "zh": "转会于12月24日宣布，他将于2027年1月1日加盟。据报固定转会费为800万欧元，另加浮动条款。"
+      },
       "estado": "Oficial",
       "fecha": "2026-12-24",
       "fuente": "FutbolLibre / Trabzonspor y Tottenham",

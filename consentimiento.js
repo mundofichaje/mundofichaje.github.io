@@ -30,6 +30,48 @@
     }
   }
 
+
+  /* --- Idiomas del banner (mismo selector que app.js: mf-idioma) --- */
+  var TEXTOS = {
+    es: { aria: "Consentimiento de cookies", antes: "Usamos cookies de terceros de Adsterra para mostrar publicidad. Solo se cargan si aceptas; si rechazas, puedes seguir leyendo igual. Más información en la ", enlace: "política de cookies", aceptar: "Aceptar", rechazar: "Rechazar", publicidad: "Publicidad" },
+    en: { aria: "Cookie consent", antes: "We use third-party Adsterra cookies to show advertising. They only load if you accept; if you decline, you can keep reading as normal. More information in the ", enlace: "cookie policy", aceptar: "Accept", rechazar: "Decline", publicidad: "Advertisement" },
+    fr: { aria: "Consentement aux cookies", antes: "Nous utilisons des cookies tiers d'Adsterra pour afficher de la publicité. Ils ne se chargent que si vous acceptez ; si vous refusez, vous pouvez continuer à lire normalement. Plus d'informations dans la ", enlace: "politique de cookies", aceptar: "Accepter", rechazar: "Refuser", publicidad: "Publicité" },
+    de: { aria: "Cookie-Einwilligung", antes: "Wir verwenden Cookies von Drittanbieter Adsterra, um Werbung anzuzeigen. Sie werden nur geladen, wenn du zustimmst; wenn du ablehnst, kannst du normal weiterlesen. Mehr Informationen in der ", enlace: "Cookie-Richtlinie", aceptar: "Akzeptieren", rechazar: "Ablehnen", publicidad: "Werbung" },
+    ca: { aria: "Consentiment de galetes", antes: "Fem servir galetes de tercers d'Adsterra per mostrar publicitat. Només es carreguen si acceptes; si rebutges, pots continuar llegint igual. Més informació a la ", enlace: "política de galetes", aceptar: "Accepta", rechazar: "Rebutja", publicidad: "Publicitat" },
+    it: { aria: "Consenso ai cookie", antes: "Usiamo cookie di terze parti di Adsterra per mostrare pubblicità. Si caricano solo se accetti; se rifiuti, puoi continuare a leggere normalmente. Maggiori informazioni nell'", enlace: "informativa sui cookie", aceptar: "Accetta", rechazar: "Rifiuta", publicidad: "Pubblicità" },
+    zh: { aria: "Cookie 同意", antes: "我们使用 Adsterra 的第三方 Cookie 来展示广告。只有在你接受时才会加载；如果拒绝，你仍可正常阅读。更多信息见", enlace: "Cookie 政策", aceptar: "接受", rechazar: "拒绝", publicidad: "广告" }
+  };
+  function idiomaActual() {
+    try {
+      var guardado = window.localStorage.getItem("mf-idioma");
+      if (TEXTOS[guardado]) return guardado;
+    } catch (e) { /* sin almacenamiento */ }
+    var langs = navigator.languages || [navigator.language || "es"];
+    for (var i = 0; i < langs.length; i++) {
+      var codigo = String(langs[i]).toLowerCase().split("-")[0];
+      if (TEXTOS[codigo]) return codigo;
+    }
+    return "es";
+  }
+  var textos = TEXTOS[idiomaActual()];
+  var nodoTexto = null;
+  var enlaceCookies = null;
+  var botonRechazarRef = null;
+  function aplicarTextosBanner() {
+    if (!banner) return;
+    banner.setAttribute("aria-label", textos.aria);
+    if (nodoTexto) nodoTexto.nodeValue = textos.antes;
+    if (enlaceCookies) enlaceCookies.textContent = textos.enlace;
+    if (botonAceptar) botonAceptar.textContent = textos.aceptar;
+    if (botonRechazarRef) botonRechazarRef.textContent = textos.rechazar;
+  }
+  window.addEventListener("mf-idioma", function (e) {
+    if (TEXTOS[e.detail]) {
+      textos = TEXTOS[e.detail];
+      aplicarTextosBanner();
+    }
+  });
+
   /* --- Publicidad: solo se llama tras aceptar --- */
 
   function cargarNativo() {
@@ -64,7 +106,7 @@
       var f = document.createElement("iframe");
       f.width = cfg.width;
       f.height = cfg.height;
-      f.title = "Publicidad";
+      f.title = textos.publicidad;
       f.setAttribute("scrolling", "no");
       f.style.cssText = "border:0;display:block;margin:0 auto;max-width:100%;overflow:hidden";
       f.srcdoc = "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style></head><body>"
@@ -98,19 +140,17 @@
     banner = document.createElement("div");
     banner.className = "consentimiento-cookies";
     banner.setAttribute("role", "dialog");
-    banner.setAttribute("aria-label", "Consentimiento de cookies");
+    banner.setAttribute("aria-label", textos.aria);
     banner.setAttribute("aria-describedby", "consentimiento-texto");
 
     var texto = document.createElement("p");
     texto.id = "consentimiento-texto";
-    texto.appendChild(document.createTextNode(
-      "Usamos cookies de terceros de Adsterra para mostrar publicidad. " +
-      "Solo se cargan si aceptas; si rechazas, puedes seguir leyendo igual. " +
-      "Más información en la "
-    ));
+    nodoTexto = document.createTextNode(textos.antes);
+    texto.appendChild(nodoTexto);
     var enlace = document.createElement("a");
     enlace.href = "cookies.html";
-    enlace.textContent = "política de cookies";
+    enlace.textContent = textos.enlace;
+    enlaceCookies = enlace;
     texto.appendChild(enlace);
     texto.appendChild(document.createTextNode("."));
     banner.appendChild(texto);
@@ -121,7 +161,7 @@
     botonAceptar = document.createElement("button");
     botonAceptar.type = "button";
     botonAceptar.className = "consentimiento-aceptar";
-    botonAceptar.textContent = "Aceptar";
+    botonAceptar.textContent = textos.aceptar;
     botonAceptar.addEventListener("click", function () {
       guardarEleccion(ACEPTADO);
       ocultarBanner();
@@ -131,7 +171,8 @@
     var botonRechazar = document.createElement("button");
     botonRechazar.type = "button";
     botonRechazar.className = "consentimiento-rechazar";
-    botonRechazar.textContent = "Rechazar";
+    botonRechazar.textContent = textos.rechazar;
+    botonRechazarRef = botonRechazar;
     botonRechazar.addEventListener("click", function () {
       guardarEleccion(RECHAZADO);
       ocultarBanner();

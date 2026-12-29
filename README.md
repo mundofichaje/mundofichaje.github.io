@@ -1,12 +1,13 @@
 # Mundo Fichaje — web del mercado
 
-Web estática gratuita del canal **Mundo Fichaje**: rumores, oficiales, altas, bajas y cesiones del mercado de fichajes, cada movimiento con su estado y su fuente. Sin escudos ni logotipos con copyright.
+Web estática gratuita del canal **Mundo Fichaje**: rumores, oficiales, altas, bajas y cesiones del mercado de fichajes, cada movimiento con su estado y su fuente. Interfaz en 7 idiomas (español, inglés, francés, alemán, catalán, italiano y chino) y franja de escudos de ligas/equipos bajo la cabecera.
 
 ## Archivos
 
 - `index.html` — estructura de la página.
 - `styles.css` — diseño rojo/negro del canal, responsive para móvil.
-- `app.js` — carga los datos, pinta tarjetas, filtros, buscador, cinta de última hora y cuenta atrás.
+- `app.js` — carga los datos, pinta tarjetas, filtros, buscador, cinta de última hora, cuenta atrás, selector de idiomas (7) y franja de escudos.
+- `escudos.js` — escudos 2026-27 de las 5 ligas y sus 96 equipos (URLs de Wikipedia/Wikimedia, iniciales y colores de fallback, nombre de búsqueda en los datos).
 - `consentimiento.js` — banner de consentimiento de cookies y carga de la publicidad: ningún script de Adsterra se inyecta hasta que el visitante acepta (elección en `localStorage`, cambiable desde «Configurar cookies» en el pie).
 - `data/movimientos.json` — **los datos**. Es el único archivo que cambia en cada actualización.
 - `actualizar_datos.py` — validador del JSON antes de publicar.
@@ -19,6 +20,7 @@ Reglas de datos:
 
 - `estado` solo puede ser `Oficial` (anunciado por un club), `Muy cerca` (acuerdo cerrado a falta de reconocimiento/anuncio) o `Rumor` (publicado por un medio).
 - Cada movimiento lleva `jugador`, `desde`, `hacia`, `tipo` (Fichaje, Cesión, Salida, Renovación), `liga`, `fecha` (AAAA-MM-DD), `detalle`, `fuente` y `url` de la noticia.
+- **Multilingüe (obligatorio):** cada movimiento lleva además `detalle_i18n` con el `detalle` traducido a `en`, `fr`, `de`, `ca`, `it` y `zh` (nombres propios, clubes y cifras intactos). `app.js` usa `detalle_i18n[idioma]` y, si falta, el `detalle` en español. El validador rechaza movimientos sin las 6 traducciones: al añadir o editar un movimiento, traducir su detalle en el mismo cambio. La interfaz (filtros, estados, tipos, pie, banner de cookies…) se traduce desde el diccionario `I18N` de `app.js` y `TEXTOS` de `consentimiento.js`; el idioma elegido se guarda en `localStorage` (`mf-idioma`) y la primera visita se detecta del navegador.
 - Nada de inventar: si no hay fuente enlazable, no entra.
 
 ## Desplegar en GitHub Pages (gratis)
@@ -48,7 +50,11 @@ Cada noticia lleva la foto del jugador del que se habla. Regla para todas las ac
 - En el JSON, cada movimiento lleva `foto`, `foto_autor`, `foto_licencia` y `foto_fuente` (URL de la ficha en Commons). La tarjeta muestra el crédito pequeño enlazado a la ficha.
    - Si no hay foto libre del jugador o del enfrentamiento exacto, usar un díptico de dos fotografías reales de partido con licencia libre: club de origen a la izquierda y club de destino a la derecha, equipaciones reconocibles y acción cuando sea posible. Guardar el JPEG en `img/jugadores/<slug>-partido.jpg` y servirlo como `<slug>-partido.svg` con el JPEG incrustado (el conector de GitHub solo sube texto). Rellenar `foto_autor` y `foto_licencia` con ambos créditos separados por ` / `, `foto_fuente` con la ficha de Commons de origen y `foto_fuente2` con la de destino. Nunca imagen generada, ilustración, foto de prensa/agencia ni espejo para evadir derechos.
 - Preferir siempre foto **en partido/acción** frente a retrato de acto oficial o rueda de prensa, si existe en Commons con licencia libre e identidad clara. Al cambiar una foto, actualizar `foto_autor`, `foto_licencia` y `foto_fuente`, y regenerar `img-data.js` (base64 de las fotos con licencia; las composiciones SVG no van incrustadas).
-- Cada tarjeta muestra la banda de traspaso: círculo genérico con iniciales y color aproximado del club de origen → flecha → círculo y nombre del destino (verde oficial, ámbar muy cerca, azul/gris rumor). Sin escudos oficiales. Los clubes nuevos se añaden al mapa `CLUBES` de `app.js`; si no están, se genera un color automático.
+- Cada tarjeta muestra la banda de traspaso: círculo genérico con iniciales y color aproximado del club de origen → flecha → círculo y nombre del destino (verde oficial, ámbar muy cerca, azul/gris rumor). Los clubes nuevos se añaden al mapa `CLUBES` de `app.js`; si no están, se genera un color automático.
+
+## Escudos de ligas y equipos
+
+Bajo la cabecera hay una franja de escudos: con «Todas las ligas» muestra los logos de LaLiga, Premier League, Serie A, Bundesliga y Ligue 1 (clic = elegir esa liga); al seleccionar una liga aparecen los escudos de todos sus equipos 2026-27 (20/20/20/18/18) y el clic en un escudo filtra por ese club (rellena el buscador con el nombre usado en los datos). Las imágenes salen de la ficha (infobox) de cada club/liga en Wikipedia vía API y se sirven desde `thumb.wikimedia.org`; están en `escudos.js` con nombre, liga, URL, término de búsqueda, iniciales y colores. Uso solo identificativo/editorial: los escudos pertenecen a sus clubes/ligas, sin afiliación, y nunca como logo propio de la web. Si una imagen no carga, se muestra un círculo con iniciales y colores del club. Al cambiar de temporada, actualizar la lista de equipos de `escudos.js` (y verificar por HTTP que las URLs responden).
 
 ## Publicidad (Adsterra, activa)
 

@@ -99,7 +99,7 @@ UI = {
                       "Renovación": "Renovación", "Lesión": "Lesión"},
                altPartido="{j} en un partido", altDiptico="Díptico de fotografías reales de partido: {a} y {b}",
                altFotoClub="{a}, club de origen", altFotoClub2="{a}, club de destino",
-               deA="De {a} a {b}", relacionadas="Más noticias del mercado",
+               deA="De {a} a {b}", relacionadas="Más noticias del mercado", agenteLibre="Agente libre", destinoConcretar="Destino por concretar",
                clubLiga="Liga", clubFundacion="Fundación", clubEstadio="Estadio", clubAforo="Aforo",
                clubCiudad="Ciudad", clubPais="País", datosFuente="Datos: Wikipedia",
                noticiasClub="Noticias del equipo", altas="Altas", bajas="Bajas", lesionados="Lesionados",
@@ -144,7 +144,7 @@ UI = {
                       "Renovación": "Renewal", "Lesión": "Injury"},
                altPartido="{j} in a match", altDiptico="Diptych of real match photographs: {a} and {b}",
                altFotoClub="{a}, the club he is leaving", altFotoClub2="{a}, the destination club",
-               deA="From {a} to {b}", relacionadas="More transfer news",
+               deA="From {a} to {b}", relacionadas="More transfer news", agenteLibre="Free agent", destinoConcretar="Destination to be decided",
                clubLiga="League", clubFundacion="Founded", clubEstadio="Stadium", clubAforo="Capacity",
                clubCiudad="City", clubPais="Country", datosFuente="Data: Wikipedia",
                noticiasClub="Team news", altas="Arrivals", bajas="Departures", lesionados="Injured players",
@@ -189,7 +189,7 @@ UI = {
                       "Renovación": "Prolongation", "Lesión": "Blessure"},
                altPartido="{j} en match", altDiptico="Diptyque de photographies réelles de match : {a} et {b}",
                altFotoClub="{a}, club de départ", altFotoClub2="{a}, club de destination",
-               deA="De {a} à {b}", relacionadas="Plus d'actualités du mercato",
+               deA="De {a} à {b}", relacionadas="Plus d'actualités du mercato", agenteLibre="Agent libre", destinoConcretar="Destination à déterminer",
                clubLiga="Championnat", clubFundacion="Fondation", clubEstadio="Stade", clubAforo="Capacité",
                clubCiudad="Ville", clubPais="Pays", datosFuente="Données : Wikipédia",
                noticiasClub="Actualités de l'équipe", altas="Arrivées", bajas="Départs", lesionados="Blessés",
@@ -234,7 +234,7 @@ UI = {
                       "Renovación": "Verlängerung", "Lesión": "Verletzung"},
                altPartido="{j} in einem Spiel", altDiptico="Diptychon echter Spielfotos: {a} und {b}",
                altFotoClub="{a}, abgebender Verein", altFotoClub2="{a}, Zielverein",
-               deA="Von {a} zu {b}", relacionadas="Mehr vom Transfermarkt",
+               deA="Von {a} zu {b}", relacionadas="Mehr vom Transfermarkt", agenteLibre="Vereinslos", destinoConcretar="Ziel noch offen",
                clubLiga="Liga", clubFundacion="Gründung", clubEstadio="Stadion", clubAforo="Kapazität",
                clubCiudad="Stadt", clubPais="Land", datosFuente="Daten: Wikipedia",
                noticiasClub="Teamnachrichten", altas="Zugänge", bajas="Abgänge", lesionados="Verletzte",
@@ -279,7 +279,7 @@ UI = {
                       "Renovación": "Renovació", "Lesión": "Lesió"},
                altPartido="{j} en un partit", altDiptico="Díptic de fotografies reals de partit: {a} i {b}",
                altFotoClub="{a}, club d'origen", altFotoClub2="{a}, club de destinació",
-               deA="De {a} a {b}", relacionadas="Més notícies del mercat",
+               deA="De {a} a {b}", relacionadas="Més notícies del mercat", agenteLibre="Agent lliure", destinoConcretar="Destinació per concretar",
                clubLiga="Lliga", clubFundacion="Fundació", clubEstadio="Estadi", clubAforo="Aforament",
                clubCiudad="Ciutat", clubPais="País", datosFuente="Dades: Viquipèdia",
                noticiasClub="Notícies de l'equip", altas="Altes", bajas="Baixes", lesionados="Lesionats",
@@ -324,7 +324,7 @@ UI = {
                       "Renovación": "Rinnovo", "Lesión": "Infortunio"},
                altPartido="{j} in partita", altDiptico="Dittico di fotografie reali di partita: {a} e {b}",
                altFotoClub="{a}, club di partenza", altFotoClub2="{a}, club di destinazione",
-               deA="Da {a} a {b}", relacionadas="Altre notizie di mercato",
+               deA="Da {a} a {b}", relacionadas="Altre notizie di mercato", agenteLibre="Svincolato", destinoConcretar="Destinazione da definire",
                clubLiga="Campionato", clubFundacion="Fondazione", clubEstadio="Stadio", clubAforo="Capienza",
                clubCiudad="Città", clubPais="Paese", datosFuente="Dati: Wikipedia",
                noticiasClub="Notizie della squadra", altas="Acquisti", bajas="Cessioni", lesionados="Infortunati",
@@ -369,7 +369,7 @@ UI = {
                       "Renovación": "续约", "Lesión": "伤病"},
                altPartido="{j} 在比赛中", altDiptico="真实比赛照片双联图：{a} 与 {b}",
                altFotoClub="{a}，原俱乐部", altFotoClub2="{a}，目标俱乐部",
-               deA="从 {a} 到 {b}", relacionadas="更多转会新闻",
+               deA="从 {a} 到 {b}", relacionadas="更多转会新闻", agenteLibre="自由球员", destinoConcretar="去向待定",
                clubLiga="联赛", clubFundacion="成立", clubEstadio="球场", clubAforo="容量",
                clubCiudad="城市", clubPais="国家", datosFuente="数据来源：维基百科",
                noticiasClub="球队新闻", altas="引援", bajas="离队", lesionados="伤员",
@@ -835,11 +835,31 @@ def escudo_mini(nombre, clubes):
             f'referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>')
 
 
+def mismo_club(desde, hacia):
+    limpio = lambda x: normalizar(re.sub(r"\([^)]+\)", "", str(x)))
+    return limpio(desde) != "" and limpio(desde) == limpio(hacia)
+
+
+def nombre_ruta(nombre, idioma):
+    u = UI[idioma]
+    return {"Agente libre": u["agenteLibre"],
+            "Destino por concretar": u["destinoConcretar"]}.get(nombre, nombre)
+
+
+def ruta_texto(desde, hacia, idioma):
+    if mismo_club(desde, hacia):
+        return nombre_ruta(re.sub(r"\s*\([^)]+\)", "", str(desde)).strip(), idioma)
+    return UI[idioma]["deA"].format(a=nombre_ruta(desde, idioma),
+                                     b=nombre_ruta(hacia, idioma))
+
+
 def ruta_mini(desde, hacia, clubes):
     def lado(texto):
         limpio = re.sub(r"\(([^)]+)\)", "", str(texto)).strip()
         partes = [p.strip() for p in re.split(r"\s*,\s*|\s+o\s+", limpio) if p.strip()]
         return "".join(escudo_mini(p, clubes) for p in partes)
+    if mismo_club(desde, hacia):
+        return f'<span class="ruta-mini">{lado(desde)}</span>' if lado(desde) else ""
     if not (lado(desde) or lado(hacia)):
         return ""
     return (f'<span class="ruta-mini">{lado(desde)}'
@@ -860,7 +880,7 @@ def lado_ruta(texto, clase, idioma, clubes):
         if slug_club:
             nombres.append(f'<a class="enlace-club" href="/{prefijo(idioma)}club/{slug_club}.html">{esc(p)}</a>')
         else:
-            nombres.append(esc(p))
+            nombres.append(esc(nombre_ruta(p, idioma)))
     nota_html = f"<small>{esc(nota)}</small>" if nota else ""
     return (f'<div class="lado-ruta {clase}"><span class="circulos">{circulos}</span>'
             f'<span class="nombre-club">{" / ".join(nombres)}{nota_html}</span></div>')
@@ -868,8 +888,16 @@ def lado_ruta(texto, clase, idioma, clubes):
 
 def banda_ruta(m, idioma, clubes):
     u = UI[idioma]
-    return (f'<div class="banda-ruta banda-grande banda-estatica {clase_estado(m["estado"])}" '
-            f'aria-label="{esc(u["deA"].format(a=m["desde"], b=m["hacia"]))}">'
+    clases = f'banda-ruta banda-grande banda-estatica {clase_estado(m["estado"])}'
+    if mismo_club(m["desde"], m["hacia"]):
+        # Renovación / se queda: un solo escudo, sin flecha (Jose 2026-12-30).
+        etiqueta = u["tipos"].get(m["tipo"], m["tipo"])
+        return (f'<div class="{clases} banda-solo" '
+                f'aria-label="{esc(ruta_texto(m["desde"], m["hacia"], idioma))} · {esc(etiqueta)}">'
+                f'{lado_ruta(m["desde"], "lado-desde", idioma, clubes)}'
+                f'<span class="banda-etiqueta">{esc(etiqueta)}</span></div>')
+    return (f'<div class="{clases}" '
+            f'aria-label="{esc(ruta_texto(m["desde"], m["hacia"], idioma))}">'
             f'{lado_ruta(m["desde"], "lado-desde", idioma, clubes)}'
             f'<span class="flecha-ruta" aria-hidden="true"><i>›</i><i>›</i><i>›</i></span>'
             f'{lado_ruta(m["hacia"], "lado-hacia", idioma, clubes)}</div>')
@@ -898,7 +926,7 @@ def relacionadas(m, idioma, movimientos, clubes):
         f'{esc(articulo_de(x, idioma)["titular"])}</a>'
         f'<span class="club-lista-meta"><span class="etiqueta {clase_estado(x["estado"])}">'
         f'{esc(u["estados"].get(x["estado"], x["estado"]))}</span> '
-        f'{ruta_mini(x["desde"], x["hacia"], clubes)}{esc(u["deA"].format(a=x["desde"], b=x["hacia"]))} · '
+        f'{ruta_mini(x["desde"], x["hacia"], clubes)}{esc(ruta_texto(x["desde"], x["hacia"], idioma))} · '
         f'<time datetime="{esc(x["fecha"])}">{esc(fecha_larga(x["fecha"], idioma))}</time></span></li>'
         for x in candidatas[:4])
     return (f'<section class="relacionadas"><h2>{esc(u["relacionadas"])}</h2>'
@@ -976,7 +1004,7 @@ def lista_club(lista, idioma, clubes):
         f'{esc(articulo_de(m, idioma)["titular"])}</a>'
         f'<span class="club-lista-meta"><span class="etiqueta {clase_estado(m["estado"])}">'
         f'{esc(u["estados"].get(m["estado"], m["estado"]))}</span> '
-        f'{ruta_mini(m["desde"], m["hacia"], clubes)}{esc(u["deA"].format(a=m["desde"], b=m["hacia"]))} · '
+        f'{ruta_mini(m["desde"], m["hacia"], clubes)}{esc(ruta_texto(m["desde"], m["hacia"], idioma))} · '
         f'<time datetime="{esc(m["fecha"])}">{esc(fecha_larga(m["fecha"], idioma))}</time></span></li>'
         for m in lista)
     return f'<ul class="club-lista">{items}</ul>'
@@ -1304,7 +1332,7 @@ def seccion_historial(slug_club, idioma, movimientos, clubes):
             f'<li>{cabecera}<span class="club-lista-meta">'
             f'<span class="etiqueta {clase_estado(e["estado"])}">'
             f'{esc(u["estados"].get(e["estado"], e["estado"]))}</span> '
-            f'{ruta_mini(e["desde"], e["hacia"], clubes)}{esc(u["deA"].format(a=e["desde"], b=e["hacia"]))} · '
+            f'{ruta_mini(e["desde"], e["hacia"], clubes)}{esc(ruta_texto(e["desde"], e["hacia"], idioma))} · '
             f'<time datetime="{esc(e["fecha"])}">'
             f'{esc(fecha_larga(e["fecha"], idioma))}</time></span></li>')
     return (f'<section class="club-seccion"><h2>{esc(u["historial"])}</h2>'

@@ -36,7 +36,7 @@
   <div class="cabecera-inner">
     <a class="logo" href="#/"><span class="logo-mundo">MUNDO</span><span class="logo-fichaje">FICHAJE</span></a>
     <p class="lema" id="lema">Rumores, oficiales y última hora del mercado</p>
-    <div class="cuenta-atras" id="cuentaAtras" aria-live="polite">Cargando mercado…</div>
+    <div class="cuenta-atras" id="cuentaAtras" role="timer" aria-live="off">Cargando mercado…</div>
   </div>
   <div class="cinta" id="cinta" aria-label="Última hora">
     <span class="cinta-etiqueta" id="cintaEtiqueta">ÚLTIMA HORA</span>
@@ -49,11 +49,11 @@
 <section class="franja-escudos" id="franjaEscudos" aria-label="Escudos de ligas y equipos">
   <div class="escudos-inner">
     <div class="escudos-cabecera">
-      <h2 class="escudos-titulo" id="escudosTitulo">Elige una liga para ver sus equipos</h2>
+      <h2 class="escudos-titulo" id="escudosTitulo">Elige una liga para ver sus equipos y clasificación</h2>
+      <a class="clasificacion-liga-elegida" id="clasificacionLiga" href="clasificacion/laliga.html" hidden>Clasificación</a>
       <button type="button" class="volver-ligas" id="volverLigas" hidden>← Todas las ligas</button>
     </div>
     <div class="escudos-rejilla escudos-ligas" id="escudosRejilla"></div>
-    <nav class="enlaces-clasificacion" id="enlacesClasificacion" aria-label="Clasificación"></nav>
   </div>
 </section>
 
@@ -63,8 +63,6 @@
     <span class="slot-etiqueta">Publicidad</span>
     <div class="slot-banner" data-adsterra-banner></div>
   </aside>
-  <section class="resumen solo-portada" id="resumen"></section>
-
   <section class="filtros solo-portada" id="filtros" aria-label="Filtros">
     <input type="search" id="buscador" placeholder="Buscar jugador o club…" aria-label="Buscar jugador o club">
     <select id="filtroEstado" aria-label="Filtrar por estado"><option value="">Todos los estados</option></select>

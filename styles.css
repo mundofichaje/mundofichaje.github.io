@@ -15,10 +15,6 @@ html,body{overflow-x:hidden}body{background:var(--fondo);color:var(--texto);font
 .cinta-texto span{margin-right:48px}.cinta-texto b{color:var(--rojo2)}
 @keyframes desplaza{to{transform:translateX(-100%)}}
 .contenedor{max-width:1180px;margin:0 auto;padding:24px 20px 40px}
-.resumen{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:20px}
-.resumen div{background:var(--panel);border:1px solid var(--borde);border-radius:14px;padding:16px;text-align:center}
-.resumen .cifra{font-size:2rem;font-weight:900;line-height:1}
-.resumen .rotulo{color:var(--suave);text-transform:uppercase;letter-spacing:1.5px;font-size:.78rem;margin-top:6px}
 .filtros{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin-bottom:8px}
 .filtros input,.filtros select{background:var(--panel2);color:var(--texto);border:1px solid var(--borde);border-radius:10px;padding:12px 14px;font-size:1rem;width:100%}
 .filtros input:focus,.filtros select:focus{outline:2px solid var(--rojo);border-color:transparent}
@@ -245,7 +241,6 @@ body{background:#fbfbf9;color:var(--texto)}
 .cinta-etiqueta{background:var(--rojo);color:#fff}
 .cinta-texto{color:#2b2e36}.cinta-texto b{color:var(--rojo)}
 /* Resumen, filtros, tarjetas */
-.resumen div{background:#fff;border:1px solid var(--borde);box-shadow:0 2px 10px rgba(22,24,29,.04)}
 .filtros input,.filtros select{background:#fff;color:var(--texto);border:1px solid #cfd3db}
 .filtros input:focus,.filtros select:focus{outline:2px solid var(--rojo)}
 .tarjeta{background:#fff;border:1px solid var(--borde);box-shadow:0 3px 14px rgba(22,24,29,.06)}
@@ -361,10 +356,6 @@ a.escudo-btn{text-decoration:none}
 @media(max-width:560px){.idiomas-estaticos a{padding:4px 8px;font-size:.8rem}}
 
 /* --- Equipaciones, lesionados y clasificación (2026-12-30) --- */
-.enlaces-clasificacion{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
-.enlaces-clasificacion-titulo{font-size:.8rem;font-weight:900;text-transform:uppercase;letter-spacing:1.4px;color:var(--suave)}
-.enlaces-clasificacion a{color:var(--texto);background:#fff;border:1px solid var(--borde);border-radius:999px;padding:6px 13px;font-size:.88rem;font-weight:700;text-decoration:none}
-.enlaces-clasificacion a:hover{border-color:var(--rojo);color:var(--rojo2)}
 .equipaciones-rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
 .equipacion{background:#fff;border:1px solid var(--borde);border-radius:14px;padding:16px}
 .equipacion h4{font-size:.95rem;font-weight:900;text-transform:uppercase;letter-spacing:.8px;margin-bottom:12px}
@@ -476,3 +467,15 @@ a.escudo-btn{text-decoration:none}
 .escudo-directo-img{width:44px;height:44px;object-fit:contain;background:#fff;border:1px solid #e3e3ea;border-radius:50%;padding:4px}
 .escudo-mini-img{width:26px;height:26px;object-fit:contain;background:#fff;border:1px solid #e3e3ea;border-radius:50%;padding:2px;vertical-align:-7px;margin-right:8px}
 @media(max-width:400px){.escudo-club,.circulo-club{width:40px;height:40px}.escudo-club-mini,.circulo-mini{width:30px;height:30px}}
+
+/* Mejoras Jose 2026-12-30: reloj, clasificación unida a cada liga, banda renovación */
+.cuenta-atras{font-variant-numeric:tabular-nums;max-width:94vw}
+.liga-celda{display:flex;flex-direction:column;min-width:0}
+.liga-celda .escudo-liga{flex:1;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.clasificacion-liga{display:block;text-align:center;background:#fff;border:1px solid var(--borde);border-top:none;border-radius:0 0 16px 16px;padding:7px 4px;font-size:.82rem;font-weight:900;text-transform:uppercase;letter-spacing:.8px;color:var(--texto);text-decoration:none;overflow-wrap:anywhere}
+.clasificacion-liga:hover{color:var(--rojo2);border-color:var(--rojo)}
+.clasificacion-liga-elegida{background:#fff;color:var(--texto);border:1px solid #cfd3db;border-radius:999px;padding:7px 14px;font-weight:700;font-size:.85rem;text-decoration:none;white-space:nowrap}
+.clasificacion-liga-elegida:hover{border-color:var(--rojo);color:var(--rojo2)}
+.banda-solo{justify-content:center;gap:14px}
+.banda-etiqueta{font-weight:900;text-transform:uppercase;letter-spacing:1.2px;font-size:.8rem;border:1px solid currentColor;border-radius:999px;padding:5px 12px;white-space:nowrap}
+@media (max-width:640px){.clasificacion-liga{font-size:.62rem;padding:6px 2px;border-radius:0 0 12px 12px;letter-spacing:.2px}.escudos-cabecera{flex-wrap:wrap}}

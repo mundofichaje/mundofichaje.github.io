@@ -18,7 +18,6 @@ const I18N = {
     todosEstados: "Todos los estados", todasLigas: "Todas las ligas", todosTipos: "Todos los tipos",
     filtroEstado: "Filtrar por estado", filtroLiga: "Filtrar por liga", filtroTipo: "Filtrar por tipo",
     filtrosAria: "Filtros", publicidad: "Publicidad", publicidadAria: "Espacio publicitario",
-    resumen: ["Movimientos", "Oficiales", "Muy cerca", "Rumores"],
     estados: { "Oficial": "Oficial", "Muy cerca": "Muy cerca", "Rumor": "Rumor" },
     tipos: { "Fichaje": "Fichaje", "Cesión": "Cesión", "Salida": "Salida", "Renovación": "Renovación", "Lesión": "Lesión" },
     fuente: "Fuente", leerNoticia: "Leer la noticia", foto: "Foto", fotosReales: "Fotos reales",
@@ -26,8 +25,8 @@ const I18N = {
     altPartido: (j) => `${j} en un partido`,
     altDiptico: (a, b) => `Díptico de fotografías reales de partido: ${a} y ${b}`,
     deA: (a, b) => `De ${a} a ${b}`, cedidoEn: (c) => `cedido en el ${c}`,
-    cuentaAbre: (d, f) => `El mercado de LaLiga abre en <b>${d} días</b> · cierra el ${f}`,
-    cuentaAbierto: (d, f) => `Mercado abierto · quedan <b>${d} días</b> para el cierre (${f})`,
+    cuentaAbre: (r, f, a) => `LaLiga abre el ${a} · cierre en <b>${r}</b> (${f})`,
+    cuentaAbierto: (r, f) => `Mercado abierto · cierre en <b>${r}</b> (${f})`,
     mercadoCerrado: "Mercado de invierno cerrado. Nos vemos en verano.",
     mercadoNombre: "Mercado de invierno 2027",
     notaMercado: "LaLiga abre el 2 de enero y cierra el 2 de febrero a las 23:59. Premier League, Bundesliga y Ligue 1 abren el 1 de enero.",
@@ -41,7 +40,7 @@ const I18N = {
     privacidad: "Política de privacidad", cookies: "Política de cookies", configurarCookies: "Configurar cookies",
     pieNota2: "Fotos de jugadores: Wikimedia Commons con licencia libre, autor y licencia en cada tarjeta. Cuando no hay foto libre, se usa un díptico de fotografías reales de partido. Los clubes se representan con su escudo.",
     escudosAria: "Escudos de ligas y equipos",
-    eligeLiga: "Elige una liga para ver sus equipos",
+    eligeLiga: "Elige una liga para ver sus equipos y clasificación", agenteLibre: "Agente libre", destinoConcretar: "Destino por concretar",
     equiposDe: (l) => `Equipos de ${l} · Temporada 2026-27`,
     volverTodas: "← Todas las ligas",
     verLiga: (l) => `Ver equipos y movimientos de ${l}`,
@@ -78,7 +77,6 @@ const I18N = {
     todosEstados: "All statuses", todasLigas: "All leagues", todosTipos: "All types",
     filtroEstado: "Filter by status", filtroLiga: "Filter by league", filtroTipo: "Filter by type",
     filtrosAria: "Filters", publicidad: "Advertisement", publicidadAria: "Advertising space",
-    resumen: ["Moves", "Done deals", "Very close", "Rumours"],
     estados: { "Oficial": "Official", "Muy cerca": "Very close", "Rumor": "Rumour" },
     tipos: { "Fichaje": "Signing", "Cesión": "Loan", "Salida": "Departure", "Renovación": "Renewal", "Lesión": "Injury" },
     fuente: "Source", leerNoticia: "Read the story", foto: "Photo", fotosReales: "Real photos",
@@ -86,8 +84,8 @@ const I18N = {
     altPartido: (j) => `${j} in a match`,
     altDiptico: (a, b) => `Diptych of real match photographs: ${a} and ${b}`,
     deA: (a, b) => `From ${a} to ${b}`, cedidoEn: (c) => `on loan at ${c}`,
-    cuentaAbre: (d, f) => `The LaLiga market opens in <b>${d} days</b> · closes on ${f}`,
-    cuentaAbierto: (d, f) => `Market open · <b>${d} days</b> left until it closes (${f})`,
+    cuentaAbre: (r, f, a) => `LaLiga opens on ${a} · closes in <b>${r}</b> (${f})`,
+    cuentaAbierto: (r, f) => `Market open · closes in <b>${r}</b> (${f})`,
     mercadoCerrado: "Winter market closed. See you in the summer.",
     mercadoNombre: "Winter transfer market 2027",
     notaMercado: "LaLiga opens on 2 January and closes on 2 February at 23:59. The Premier League, Bundesliga and Ligue 1 open on 1 January.",
@@ -101,7 +99,7 @@ const I18N = {
     privacidad: "Privacy policy", cookies: "Cookie policy", configurarCookies: "Cookie settings",
     pieNota2: "Player photos: Wikimedia Commons under a free licence, author and licence on each card. When no free photo exists, a diptych of real match photographs is used. Clubs are shown with their crest.",
     escudosAria: "League and team crests",
-    eligeLiga: "Pick a league to see its teams",
+    eligeLiga: "Pick a league to see its teams and table", agenteLibre: "Free agent", destinoConcretar: "Destination to be decided",
     equiposDe: (l) => `${l} teams · 2026-27 season`,
     volverTodas: "← All leagues",
     verLiga: (l) => `See ${l} teams and moves`,
@@ -138,7 +136,6 @@ const I18N = {
     todosEstados: "Tous les statuts", todasLigas: "Tous les championnats", todosTipos: "Tous les types",
     filtroEstado: "Filtrer par statut", filtroLiga: "Filtrer par championnat", filtroTipo: "Filtrer par type",
     filtrosAria: "Filtres", publicidad: "Publicité", publicidadAria: "Espace publicitaire",
-    resumen: ["Mouvements", "Officiels", "Très proche", "Rumeurs"],
     estados: { "Oficial": "Officiel", "Muy cerca": "Très proche", "Rumor": "Rumeur" },
     tipos: { "Fichaje": "Recrutement", "Cesión": "Prêt", "Salida": "Départ", "Renovación": "Prolongation", "Lesión": "Blessure" },
     fuente: "Source", leerNoticia: "Lire l'article", foto: "Photo", fotosReales: "Photos réelles",
@@ -146,8 +143,8 @@ const I18N = {
     altPartido: (j) => `${j} en match`,
     altDiptico: (a, b) => `Diptyque de photographies réelles de match : ${a} et ${b}`,
     deA: (a, b) => `De ${a} à ${b}`, cedidoEn: (c) => `prêté à ${c}`,
-    cuentaAbre: (d, f) => `Le mercato de LaLiga ouvre dans <b>${d} jours</b> · il ferme le ${f}`,
-    cuentaAbierto: (d, f) => `Mercato ouvert · plus que <b>${d} jours</b> avant la fermeture (${f})`,
+    cuentaAbre: (r, f, a) => `LaLiga ouvre le ${a} · fermeture dans <b>${r}</b> (${f})`,
+    cuentaAbierto: (r, f) => `Mercato ouvert · fermeture dans <b>${r}</b> (${f})`,
     mercadoCerrado: "Mercato d'hiver fermé. À cet été.",
     mercadoNombre: "Mercato d'hiver 2027",
     notaMercado: "LaLiga ouvre le 2 janvier et ferme le 2 février à 23 h 59. La Premier League, la Bundesliga et la Ligue 1 ouvrent le 1er janvier.",
@@ -161,7 +158,7 @@ const I18N = {
     privacidad: "Politique de confidentialité", cookies: "Politique de cookies", configurarCookies: "Configurer les cookies",
     pieNota2: "Photos des joueurs : Wikimedia Commons sous licence libre, auteur et licence sur chaque carte. Quand il n'y a pas de photo libre, un diptyque de photographies réelles de match est utilisé. Les clubs sont représentés par leur écusson.",
     escudosAria: "Écussons des ligues et des équipes",
-    eligeLiga: "Choisissez un championnat pour voir ses équipes",
+    eligeLiga: "Choisissez un championnat pour voir ses équipes et le classement", agenteLibre: "Agent libre", destinoConcretar: "Destination à déterminer",
     equiposDe: (l) => `Équipes de ${l} · Saison 2026-27`,
     volverTodas: "← Tous les championnats",
     verLiga: (l) => `Voir les équipes et mouvements de ${l}`,
@@ -198,7 +195,6 @@ const I18N = {
     todosEstados: "Alle Status", todasLigas: "Alle Ligen", todosTipos: "Alle Arten",
     filtroEstado: "Nach Status filtern", filtroLiga: "Nach Liga filtern", filtroTipo: "Nach Art filtern",
     filtrosAria: "Filter", publicidad: "Werbung", publicidadAria: "Werbefläche",
-    resumen: ["Transfers", "Offiziell", "Sehr nah", "Gerüchte"],
     estados: { "Oficial": "Offiziell", "Muy cerca": "Sehr nah", "Rumor": "Gerücht" },
     tipos: { "Fichaje": "Verpflichtung", "Cesión": "Leihe", "Salida": "Abgang", "Renovación": "Verlängerung", "Lesión": "Verletzung" },
     fuente: "Quelle", leerNoticia: "Artikel lesen", foto: "Foto", fotosReales: "Echte Fotos",
@@ -206,8 +202,8 @@ const I18N = {
     altPartido: (j) => `${j} in einem Spiel`,
     altDiptico: (a, b) => `Diptychon echter Spielfotos: ${a} und ${b}`,
     deA: (a, b) => `Von ${a} zu ${b}`, cedidoEn: (c) => `ausgeliehen an ${c}`,
-    cuentaAbre: (d, f) => `Der LaLiga-Markt öffnet in <b>${d} Tagen</b> · er schließt am ${f}`,
-    cuentaAbierto: (d, f) => `Markt geöffnet · noch <b>${d} Tage</b> bis zum Schluss (${f})`,
+    cuentaAbre: (r, f, a) => `LaLiga öffnet am ${a} · Schluss in <b>${r}</b> (${f})`,
+    cuentaAbierto: (r, f) => `Markt geöffnet · Schluss in <b>${r}</b> (${f})`,
     mercadoCerrado: "Wintermarkt geschlossen. Bis zum Sommer.",
     mercadoNombre: "Wintertransfermarkt 2027",
     notaMercado: "LaLiga öffnet am 2. Januar und schließt am 2. Februar um 23:59 Uhr. Premier League, Bundesliga und Ligue 1 öffnen am 1. Januar.",
@@ -221,7 +217,7 @@ const I18N = {
     privacidad: "Datenschutzerklärung", cookies: "Cookie-Richtlinie", configurarCookies: "Cookies konfigurieren",
     pieNota2: "Spielerfotos: Wikimedia Commons unter freier Lizenz, Autor und Lizenz auf jeder Karte. Gibt es kein freies Foto, wird ein Diptychon echter Spielfotos verwendet. Die Vereine werden mit ihrem Wappen gezeigt.",
     escudosAria: "Wappen der Ligen und Teams",
-    eligeLiga: "Wähle eine Liga, um ihre Teams zu sehen",
+    eligeLiga: "Wähle eine Liga, um ihre Teams und die Tabelle zu sehen", agenteLibre: "Vereinslos", destinoConcretar: "Ziel noch offen",
     equiposDe: (l) => `Teams der ${l} · Saison 2026/27`,
     volverTodas: "← Alle Ligen",
     verLiga: (l) => `Teams und Transfers der ${l} ansehen`,
@@ -258,7 +254,6 @@ const I18N = {
     todosEstados: "Tots els estats", todasLigas: "Totes les lligues", todosTipos: "Tots els tipus",
     filtroEstado: "Filtra per estat", filtroLiga: "Filtra per lliga", filtroTipo: "Filtra per tipus",
     filtrosAria: "Filtres", publicidad: "Publicitat", publicidadAria: "Espai publicitari",
-    resumen: ["Moviments", "Oficials", "Molt a prop", "Rumors"],
     estados: { "Oficial": "Oficial", "Muy cerca": "Molt a prop", "Rumor": "Rumor" },
     tipos: { "Fichaje": "Fitxatge", "Cesión": "Cessió", "Salida": "Sortida", "Renovación": "Renovació", "Lesión": "Lesió" },
     fuente: "Font", leerNoticia: "Llegeix la notícia", foto: "Foto", fotosReales: "Fotos reals",
@@ -266,8 +261,8 @@ const I18N = {
     altPartido: (j) => `${j} en un partit`,
     altDiptico: (a, b) => `Díptic de fotografies reals de partit: ${a} i ${b}`,
     deA: (a, b) => `De ${a} a ${b}`, cedidoEn: (c) => `cedit al ${c}`,
-    cuentaAbre: (d, f) => `El mercat de LaLiga obre en <b>${d} dies</b> · tanca el ${f}`,
-    cuentaAbierto: (d, f) => `Mercat obert · queden <b>${d} dies</b> per al tancament (${f})`,
+    cuentaAbre: (r, f, a) => `LaLiga obre el ${a} · tancament en <b>${r}</b> (${f})`,
+    cuentaAbierto: (r, f) => `Mercat obert · tancament en <b>${r}</b> (${f})`,
     mercadoCerrado: "Mercat d'hivern tancat. Ens veiem a l'estiu.",
     mercadoNombre: "Mercat d'hivern 2027",
     notaMercado: "LaLiga obre el 2 de gener i tanca el 2 de febrer a les 23:59. La Premier League, la Bundesliga i la Ligue 1 obren l'1 de gener.",
@@ -281,7 +276,7 @@ const I18N = {
     privacidad: "Política de privadesa", cookies: "Política de galetes", configurarCookies: "Configura les galetes",
     pieNota2: "Fotos de jugadors: Wikimedia Commons amb llicència lliure, autor i llicència a cada targeta. Quan no hi ha foto lliure, s'usa un díptic de fotografies reals de partit. Els clubs es representen amb el seu escut.",
     escudosAria: "Escuts de lligues i equips",
-    eligeLiga: "Tria una lliga per veure els seus equips",
+    eligeLiga: "Tria una lliga per veure els seus equips i la classificació", agenteLibre: "Agent lliure", destinoConcretar: "Destinació per concretar",
     equiposDe: (l) => `Equips de ${l} · Temporada 2026-27`,
     volverTodas: "← Totes les lligues",
     verLiga: (l) => `Veure equips i moviments de ${l}`,
@@ -318,7 +313,6 @@ const I18N = {
     todosEstados: "Tutti gli stati", todasLigas: "Tutti i campionati", todosTipos: "Tutti i tipi",
     filtroEstado: "Filtra per stato", filtroLiga: "Filtra per campionato", filtroTipo: "Filtra per tipo",
     filtrosAria: "Filtri", publicidad: "Pubblicità", publicidadAria: "Spazio pubblicitario",
-    resumen: ["Movimenti", "Ufficiali", "Molto vicino", "Voci"],
     estados: { "Oficial": "Ufficiale", "Muy cerca": "Molto vicino", "Rumor": "Voce" },
     tipos: { "Fichaje": "Acquisto", "Cesión": "Prestito", "Salida": "Cessione", "Renovación": "Rinnovo", "Lesión": "Infortunio" },
     fuente: "Fonte", leerNoticia: "Leggi la notizia", foto: "Foto", fotosReales: "Foto reali",
@@ -326,8 +320,8 @@ const I18N = {
     altPartido: (j) => `${j} in partita`,
     altDiptico: (a, b) => `Dittico di fotografie reali di partita: ${a} e ${b}`,
     deA: (a, b) => `Da ${a} a ${b}`, cedidoEn: (c) => `in prestito al ${c}`,
-    cuentaAbre: (d, f) => `Il mercato de LaLiga apre tra <b>${d} giorni</b> · chiude il ${f}`,
-    cuentaAbierto: (d, f) => `Mercato aperto · mancano <b>${d} giorni</b> alla chiusura (${f})`,
+    cuentaAbre: (r, f, a) => `LaLiga apre il ${a} · chiusura tra <b>${r}</b> (${f})`,
+    cuentaAbierto: (r, f) => `Mercato aperto · chiusura tra <b>${r}</b> (${f})`,
     mercadoCerrado: "Mercato invernale chiuso. Ci vediamo in estate.",
     mercadoNombre: "Mercato invernale 2027",
     notaMercado: "LaLiga apre il 2 gennaio e chiude il 2 febbraio alle 23:59. Premier League, Bundesliga e Ligue 1 aprono il 1° gennaio.",
@@ -341,7 +335,7 @@ const I18N = {
     privacidad: "Informativa sulla privacy", cookies: "Informativa sui cookie", configurarCookies: "Configura i cookie",
     pieNota2: "Foto dei giocatori: Wikimedia Commons con licenza libera, autore e licenza su ogni scheda. Quando non c'è una foto libera, si usa un dittico di fotografie reali di partita. I club sono rappresentati dal loro stemma.",
     escudosAria: "Stemmi di leghe e squadre",
-    eligeLiga: "Scegli un campionato per vedere le sue squadre",
+    eligeLiga: "Scegli un campionato per vedere le sue squadre e la classifica", agenteLibre: "Svincolato", destinoConcretar: "Destinazione da definire",
     equiposDe: (l) => `Squadre de ${l} · Stagione 2026-27`,
     volverTodas: "← Tutti i campionati",
     verLiga: (l) => `Vedi squadre e movimenti de ${l}`,
@@ -378,7 +372,6 @@ const I18N = {
     todosEstados: "全部状态", todasLigas: "全部联赛", todosTipos: "全部类型",
     filtroEstado: "按状态筛选", filtroLiga: "按联赛筛选", filtroTipo: "按类型筛选",
     filtrosAria: "筛选", publicidad: "广告", publicidadAria: "广告位",
-    resumen: ["转会动态", "已官宣", "非常接近", "传闻"],
     estados: { "Oficial": "已官宣", "Muy cerca": "非常接近", "Rumor": "传闻" },
     tipos: { "Fichaje": "引援", "Cesión": "租借", "Salida": "离队", "Renovación": "续约", "Lesión": "伤病" },
     fuente: "来源", leerNoticia: "阅读新闻", foto: "照片", fotosReales: "真实照片",
@@ -386,8 +379,8 @@ const I18N = {
     altPartido: (j) => `${j} 在比赛中`,
     altDiptico: (a, b) => `真实比赛照片双联图：${a} 与 ${b}`,
     deA: (a, b) => `从 ${a} 到 ${b}`, cedidoEn: (c) => `租借效力于 ${c}`,
-    cuentaAbre: (d, f) => `西甲转会市场将在 <b>${d} 天</b>后开启 · ${f}关闭`,
-    cuentaAbierto: (d, f) => `市场已开启 · 距关闭还剩 <b>${d} 天</b>（${f}）`,
+    cuentaAbre: (r, f, a) => `西甲${a}开启 · 距关闭 <b>${r}</b>（${f}）`,
+    cuentaAbierto: (r, f) => `市场已开启 · 距关闭 <b>${r}</b>（${f}）`,
     mercadoCerrado: "冬季转会市场已关闭。夏天见。",
     mercadoNombre: "2027年冬季转会市场",
     notaMercado: "西甲1月2日开启，2月2日23:59关闭。英超、德甲和法甲1月1日开启。",
@@ -401,7 +394,7 @@ const I18N = {
     privacidad: "隐私政策", cookies: "Cookie 政策", configurarCookies: "Cookie 设置",
     pieNota2: "球员照片：来自 Wikimedia Commons 的自由许可图片，每张卡片均标注作者与许可。没有自由照片时，使用真实比赛照片双联图。俱乐部以其队徽表示。",
     escudosAria: "联赛与球队队徽",
-    eligeLiga: "选择一个联赛查看其球队",
+    eligeLiga: "选择一个联赛查看其球队和积分榜", agenteLibre: "自由球员", destinoConcretar: "去向待定",
     equiposDe: (l) => `${l} 球队 · 2026-27 赛季`,
     volverTodas: "← 全部联赛",
     verLiga: (l) => `查看 ${l} 的球队与转会动态`,
@@ -568,13 +561,13 @@ function normalizar(s) {
 function slugClub(nombre) {
   return normalizar(nombre).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 }
-const ULTIMA_HORA_MS = 6 * 60 * 60 * 1000;
+const ULTIMA_HORA_MS = 3 * 60 * 60 * 1000; // Jose 2026-12-30: solo la ronda actual
 function esUltimaHoraVigente(m, ahora) {
   if (!m || m.ultima_hora !== true || !m.ultima_hora_en) return false;
   const cuando = new Date(m.ultima_hora_en).getTime();
   if (isNaN(cuando)) return false;
   const edad = (ahora ?? Date.now()) - cuando;
-  // Vigente solo dentro de las 6 horas siguientes (con 5 min de margen por
+  // Vigente solo dentro de las 3 horas siguientes (una ronda) (con 5 min de margen por
   // si el reloj de quien publica va un pelín por delante). Caducado = no se
   // muestra aunque ultima_hora siga a true.
   return edad >= -5 * 60 * 1000 && edad <= ULTIMA_HORA_MS;
@@ -697,14 +690,31 @@ document.addEventListener("error", (ev) => {
 function altFoto(m) {
   return m.foto_fuente2 ? t().altDiptico(m.desde, m.hacia) : t().altPartido(m.jugador);
 }
+function relojHasta(hasta, ahora) {
+  let seg = Math.max(0, Math.floor((hasta - ahora) / 1000));
+  const dias = Math.floor(seg / 86400); seg -= dias * 86400;
+  const hh = String(Math.floor(seg / 3600)).padStart(2, "0");
+  const mm = String(Math.floor((seg % 3600) / 60)).padStart(2, "0");
+  const ss = String(seg % 60).padStart(2, "0");
+  return `${dias}${idioma === "zh" ? "天" : "d"} ${hh}:${mm}:${ss}`;
+}
 function cuentaAtras(mercado) {
   const ahora = new Date(), abre = new Date(mercado.apertura), cierra = new Date(mercado.cierre);
-  const dias = (h) => Math.ceil((h - ahora) / 86400000);
-  const fechaCierre = cierra.toLocaleDateString(LOCALES[idioma], { day: "numeric", month: "long" }) +
-    " " + cierra.toLocaleTimeString(LOCALES[idioma], { hour: "2-digit", minute: "2-digit" });
-  if (ahora < abre) return t().cuentaAbre(dias(abre), fechaCierre);
-  if (ahora <= cierra) return t().cuentaAbierto(dias(cierra), fechaCierre);
+  const fecha = (d) => d.toLocaleDateString(LOCALES[idioma], { day: "numeric", month: "long" });
+  const fechaCierre = fecha(cierra) + " " +
+    cierra.toLocaleTimeString(LOCALES[idioma], { hour: "2-digit", minute: "2-digit" });
+  // Reloj vivo hasta el CIERRE (Jose 2026-12-30), bajando cada segundo.
+  if (ahora < abre) return t().cuentaAbre(relojHasta(cierra, ahora), fechaCierre, fecha(abre));
+  if (ahora <= cierra) return t().cuentaAbierto(relojHasta(cierra, ahora), fechaCierre);
   return t().mercadoCerrado;
+}
+let temporizadorCuenta = null;
+function arrancarRelojCuenta() {
+  if (temporizadorCuenta || !datosMercado) return;
+  temporizadorCuenta = setInterval(() => {
+    const el = $("cuentaAtras");
+    if (el && datosMercado) el.innerHTML = cuentaAtras(datosMercado.mercado);
+  }, 1000);
 }
 
 // --- Escudo del club en la banda origen→destino (petición de Jose
@@ -783,8 +793,25 @@ function escudoMini(nombre) {
   if (!c.escudo) return "";
   return `<span class="escudo-mini" title="${esc(c.nombre)}"><img src="${esc(c.escudo.escudo)}" alt="${esc(c.nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`;
 }
+function mismoClub(desde, hacia) {
+  const limpio = (x) => normalizar(String(x).replace(/\([^)]+\)/g, ""));
+  return limpio(desde) !== "" && limpio(desde) === limpio(hacia);
+}
+function nombreRuta(nombre) {
+  if (nombre === "Agente libre") return t().agenteLibre;
+  if (nombre === "Destino por concretar") return t().destinoConcretar;
+  return nombre;
+}
+function rutaTexto(desde, hacia) {
+  return mismoClub(desde, hacia) ? nombreRuta(String(desde).replace(/\s*\([^)]+\)/, "").trim())
+    : t().deA(nombreRuta(desde), nombreRuta(hacia));
+}
 function rutaMini(desde, hacia) {
   const lado = (texto) => parseClubes(texto).partes.map((c) => escudoMini(c.nombre)).join("");
+  if (mismoClub(desde, hacia)) {
+    const html = lado(desde);
+    return html ? `<span class="ruta-mini">${html}</span>` : "";
+  }
   const html = lado(desde) + lado(hacia);
   return html ? `<span class="ruta-mini">${lado(desde)}<span aria-hidden="true">→</span>${lado(hacia)}</span>` : "";
 }
@@ -798,14 +825,23 @@ function parseClubes(texto) {
 }
 function ladoRuta(clubes, clase) {
   const mini = clubes.partes.length > 1;
-  const nombres = clubes.partes.map((c) => c.nombre).join(" / ");
+  const nombres = clubes.partes.map((c) => nombreRuta(c.nombre)).join(" / ");
   return `<div class="lado-ruta ${clase}">
     <span class="circulos">${clubes.partes.map((c) => escudoClub(c, mini)).join("")}</span>
     <span class="nombre-club">${esc(nombres)}${clubes.nota ? `<small>${esc(traducirNota(clubes.nota))}</small>` : ""}</span>
   </div>`;
 }
 function bandaRuta(m, grande, estatica) {
-  return `<div class="banda-ruta ${claseEstado(m.estado)}${grande ? " banda-grande" : ""}${estatica ? " banda-estatica" : ""}" aria-label="${esc(t().deA(m.desde, m.hacia))}">
+  const clases = `banda-ruta ${claseEstado(m.estado)}${grande ? " banda-grande" : ""}${estatica ? " banda-estatica" : ""}`;
+  if (mismoClub(m.desde, m.hacia)) {
+    // Renovación / se queda: un solo escudo y nombre, sin flecha (Jose 2026-12-30).
+    const etiqueta = t().tipos[m.tipo] || m.tipo;
+    return `<div class="${clases} banda-solo" aria-label="${esc(rutaTexto(m.desde, m.hacia))} · ${esc(etiqueta)}">
+    ${ladoRuta(parseClubes(m.desde), "lado-desde")}
+    <span class="banda-etiqueta">${esc(etiqueta)}</span>
+  </div>`;
+  }
+  return `<div class="${clases}" aria-label="${esc(rutaTexto(m.desde, m.hacia))}">
     ${ladoRuta(parseClubes(m.desde), "lado-desde")}
     <span class="flecha-ruta" aria-hidden="true"><i>›</i><i>›</i><i>›</i></span>
     ${ladoRuta(parseClubes(m.hacia), "lado-hacia")}
@@ -912,9 +948,12 @@ function botonEscudo(e, esLiga) {
       data-liga="${esc(e.liga)}" data-buscar="${esc(e.buscar)}" data-slug="${esc(slugClub(e.nombre))}"
       title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</a>`;
   }
-  return `<button type="button" class="escudo-btn escudo-liga"
+  // La clasificación va unida a la pestaña de su liga (Jose 2026-12-30).
+  return `<div class="liga-celda"><button type="button" class="escudo-btn escudo-liga"
       data-liga="${esc(e.liga)}" data-buscar="" data-slug=""
-      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</button>`;
+      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</button>
+    <a class="clasificacion-liga" href="${esc(enlaceClasificacion(e.liga))}"
+      aria-label="${esc(t().clasificacionDe(e.nombre))}">${esc(t().clasificacion)}</a></div>`;
 }
 function pintarEscudos() {
   const datos = window.ESCUDOS || { ligas: [], equipos: {} };
@@ -958,16 +997,15 @@ function pintarEscudos() {
       if (parseRuta(window.location.hash).tipo !== "portada") irA("#/");
     });
   });
+  const enlaceCla = $("clasificacionLiga");
+  if (enlaceCla) {
+    enlaceCla.hidden = !liga;
+    if (liga) {
+      enlaceCla.href = enlaceClasificacion(liga);
+      enlaceCla.textContent = t().clasificacionDe(liga);
+    }
+  }
   marcarEscudoActivo();
-  pintarEnlacesClasificacion();
-}
-function pintarEnlacesClasificacion() {
-  const nav = $("enlacesClasificacion");
-  if (!nav) return;
-  const ligas = Object.keys(SLUG_LIGA);
-  nav.setAttribute("aria-label", t().clasificacion);
-  nav.innerHTML = `<span class="enlaces-clasificacion-titulo">${esc(t().clasificacion)}</span>` +
-    ligas.map((liga) => `<a href="${esc(enlaceClasificacion(liga))}">${esc(liga)}</a>`).join("");
 }
 function marcarEscudoActivo() {
   const q = $("buscador").value.trim().toLowerCase();
@@ -1080,7 +1118,7 @@ function listaMovimientosClub(lista) {
   return `<ul class="club-lista">${lista.map((m) => `<li>
     <a href="${esc(enlaceNoticia(m))}">${esc(titularDe(m))}</a>
     <span class="club-lista-meta"><span class="etiqueta ${claseEstado(m.estado)}">${esc(t().estados[m.estado] || m.estado)}</span>
-    ${rutaMini(m.desde, m.hacia)}${esc(t().deA(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span>
+    ${rutaMini(m.desde, m.hacia)}${esc(rutaTexto(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span>
   </li>`).join("")}</ul>`;
 }
 /* --- Equipaciones, lesionados y clasificación (data/equipos.json y
@@ -1260,7 +1298,7 @@ function seccionHistorialClub(ficha) {
     const cabecera = idsVivos.has(e.id)
       ? `<a href="${esc((idioma === "es" ? "noticia/" : idioma + "/noticia/") + encodeURIComponent(e.id) + ".html")}">${esc(titular)}</a>`
       : `<span>${esc(titular)}</span>`;
-    return `<li>${cabecera}<span class="club-lista-meta"><span class="etiqueta ${claseEstado(e.estado)}">${esc(t().estados[e.estado] || e.estado)}</span> ${rutaMini(e.desde, e.hacia)}${esc(t().deA(e.desde, e.hacia))} · ${esc(fechaBonita(e.fecha))}</span></li>`;
+    return `<li>${cabecera}<span class="club-lista-meta"><span class="etiqueta ${claseEstado(e.estado)}">${esc(t().estados[e.estado] || e.estado)}</span> ${rutaMini(e.desde, e.hacia)}${esc(rutaTexto(e.desde, e.hacia))} · ${esc(fechaBonita(e.fecha))}</span></li>`;
   }).join("");
   return `<section class="club-seccion"><h3>${esc(t().historial)}</h3>
     <ul class="club-lista">${items}</ul></section>`;
@@ -1386,13 +1424,12 @@ function pintarVista(subir) {
 function pintarResumenYCinta() {
   if (!datosMercado) return;
   $("cuentaAtras").innerHTML = cuentaAtras(datosMercado.mercado);
-  const n = (e) => movimientos.filter((m) => m.estado === e).length;
-  $("resumen").innerHTML = [
-    [movimientos.length, t().resumen[0]], [n("Oficial"), t().resumen[1]],
-    [n("Muy cerca"), t().resumen[2]], [n("Rumor"), t().resumen[3]],
-  ].map(([c, r]) => `<div><div class="cifra">${c}</div><div class="rotulo">${esc(r)}</div></div>`).join("");
-  $("cintaTexto").innerHTML = movimientos.slice(0, 10)
-    .map((m) => `<span><a href="${esc(enlaceNoticia(m))}" data-mf-popunder><b>${esc((t().estados[m.estado] || m.estado).toUpperCase())}</b> ${esc(m.jugador)}: ${esc(m.desde)} ➜ ${esc(m.hacia)}</a></span>`).join("");
+  arrancarRelojCuenta();
+  // Cinta: titular completo (Jose 2026-12-30), lo más reciente primero.
+  const cinta = movimientos.slice().sort((a, b) =>
+    String(b.ultima_hora_en || b.fecha).localeCompare(String(a.ultima_hora_en || a.fecha))).slice(0, 10);
+  $("cintaTexto").innerHTML = cinta
+    .map((m) => `<span><a href="${esc(enlaceNoticia(m))}" data-mf-popunder><b>${esc(t().estados[m.estado] || m.estado)}</b> · ${esc(titularDe(m))}</a></span>`).join("");
   const act = new Date(datosMercado.actualizado);
   $("actualizado").textContent = t().actualizado +
     act.toLocaleString(LOCALES[idioma], { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) +

@@ -83,7 +83,7 @@ Cada movimiento lleva, además de los campos de la fase 1:
 - `id`: slug único y estable de la historia (p. ej. `ilias-akhomach-valencia`). Es la URL del artículo.
 - `articulo`: `{titular, entradilla, cuerpo: [párrafos]}` redactado por nosotros a partir de los hechos conocidos, sin copiar texto de fuentes; la fuente va enlazada al final del artículo (`fuente`/`url`).
 - `articulo_i18n`: el mismo artículo en `en`, `fr`, `de`, `ca`, `it` y `zh` (nombres propios y cifras intactos).
-- `ultima_hora` (true/false) y `ultima_hora_en` (marca ISO con zona cuando es true): la web muestra el cartel rojo parpadeante «ÚLTIMA HORA» (traducido) en tarjeta y artículo solo si la marca tiene **menos de 6 horas**; pasado ese plazo caduca solo. Marcar solo cambios genuinamente recientes.
+- `ultima_hora` (true/false) y `ultima_hora_en` (marca ISO con zona cuando es true): la web muestra el cartel rojo parpadeante «ÚLTIMA HORA» (traducido) en tarjeta y artículo solo si la marca tiene **menos de 3 horas**; pasado ese plazo caduca solo. Marcar solo cambios genuinamente recientes.
 - `tipo` admite también `Lesión` para lesionados/problemas de plantilla relevantes con fuente (sección de la ficha de club).
 
 ### Regla: sustituir, no acumular
@@ -137,7 +137,7 @@ Jose preguntó si la web aparece en Google al buscar una noticia. No aparecía: 
 - **Club por idioma:** `/club/<slug>.html` y equivalentes — 96 clubes × 7 = 672 páginas con ficha (fundación, estadio, aforo, ciudad, país), escudo, intro con esos datos y secciones vivas (noticias, altas, bajas, lesionados) enlazando a las noticias estáticas; JSON-LD `SportsTeam`.
 - **`sitemap.xml`** con las 934 URLs (portada, privacidad, cookies, noticias y clubes) y `lastmod` desde los datos; **`robots.txt`** permitiendo todo y apuntando al sitemap; `logo.svg` para el publisher de los datos estructurados.
 - **Enlaces internos reales:** imagen, titular, «Leer la noticia» y cinta de última hora de la portada enlazan a la página estática en el idioma elegido (el clic sigue abriendo el artículo y el Popunder sigue armado tras consentimiento, máximo una vez por sesión); el escudo de equipo enlaza a su ficha estática; las fichas (SPA y estáticas) enlazan a las noticias estáticas; la portada lleva además una lista `<noscript>` con todas las noticias y clubes para rastreadores sin JS. Las rutas hash `#/noticia/<id>` y `#/club/<slug>` siguen funcionando para enlaces antiguos ya compartidos.
-- Las páginas estáticas llevan cabecera con vuelta a portada, selector de idioma (enlaces a las 7 versiones; guardan `mf-idioma`), tema claro, cartel ÚLTIMA HORA parpadeante que caduca a las 6 horas también en estático (`estatico.js`) y los mismos huecos Adsterra con consentimiento previo (banner cabecera/pie + nativo dentro del artículo/ficha; ningún script se carga sin aceptar).
+- Las páginas estáticas llevan cabecera con vuelta a portada, selector de idioma (enlaces a las 7 versiones; guardan `mf-idioma`), tema claro, cartel ÚLTIMA HORA parpadeante que caduca a las 3 horas también en estático (`estatico.js`) y los mismos huecos Adsterra con consentimiento previo (banner cabecera/pie + nativo dentro del artículo/ficha; ningún script se carga sin aceptar).
 
 ### Flujo obligatorio tras cambiar datos
 
@@ -256,3 +256,12 @@ partes de ~3 MiB (las fichas de club de cada idioma rondan 2,7 MB: un
 idioma por snapshot; el núcleo puede ir primero cuando solo añade archivos
 que las páginas nuevas necesitan, como `directo.js`, porque la portada no
 enlaza ninguna URL estática nueva).
+
+## Mejoras de Jose tras revisar la web (2026-12-30 18:20)
+
+- **Cuenta atrás viva:** la cabecera muestra un reloj `días hh:mm:ss` hasta el **cierre** del mercado, bajando cada segundo (antes «abre en 3 días»); antes de la apertura indica también la fecha de apertura. En los 7 idiomas.
+- **Cinta de última hora con titular completo:** pasa «Estado · titular completo del artículo» (con su traducción), lo más reciente primero; nunca el resumen críptico jugador/origen/destino.
+- **Ligas y clasificación juntas:** el apartado dice «Elige una liga para ver sus equipos y clasificación» y cada botón de liga lleva unida debajo su pestaña «Clasificación» de esa liga; al elegir una liga, su clasificación sigue accesible junto al título. No hay fila separada de clasificaciones. Las páginas `/clasificacion/<liga>.html` siguen igual.
+- **Sin barra contador:** retirada la fila «N movimientos · oficiales · muy cerca · rumores» (menos es más). Los filtros por estado siguen.
+- **Renovaciones sin flecha:** si origen y destino son el mismo club, la banda muestra un solo escudo y nombre con la etiqueta del tipo (p. ej. «Renovación»), sin flecha ni repetición, en tarjetas, artículos SPA y estáticos y listas. «Agente libre» y «Destino por concretar» se traducen en los 7 idiomas.
+- **ÚLTIMA HORA caduca a las 3 horas:** solo parpadea lo colgado en la ronda actual (las rondas van cada 3 horas); lo de la ronda anterior ya no es última hora. Las rondas marcan `ultima_hora` solo en lo nuevo o cambiado en esa ronda, con `ultima_hora_en` de esa ronda.

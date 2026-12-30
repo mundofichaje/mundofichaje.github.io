@@ -145,7 +145,7 @@ def main() -> int:
                                    f"{palabras_articulo(ai18n[idioma])} palabras, minimo "
                                    f"{MIN_PALABRAS_I18N} (traduccion completa)")
         # Última hora: booleano + marca temporal ISO cuando es true.
-        # La web solo muestra el cartel si la marca tiene menos de 6 horas.
+        # La web solo muestra el cartel si la marca tiene menos de 3 horas.
         if not isinstance(m.get("ultima_hora"), bool):
             errores.append(f"Movimiento {i} ({quien}): ultima_hora debe ser true/false")
         elif m["ultima_hora"]:

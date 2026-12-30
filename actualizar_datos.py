@@ -51,6 +51,19 @@ MIN_PALABRAS_ES = 600
 MIN_PALABRAS_I18N = 480
 MIN_CARACTERES_ZH = 900
 MIN_PARRAFOS = 6
+# Equipos y clasificaciones (2026-12-30): data/equipos.json (equipaciones
+# 2026-27 + lesionados con fuente por equipo) y data/clasificaciones.json
+# (tabla de cada liga con fecha y fuente). Sin fuente no entra ningún dato.
+LIGAS = {"LaLiga": "laliga", "Premier League": "premier-league",
+         "Serie A": "serie-a", "Bundesliga": "bundesliga", "Ligue 1": "ligue-1"}
+EQUIPOS_POR_LIGA = {"LaLiga": 20, "Premier League": 20, "Serie A": 20,
+                    "Bundesliga": 18, "Ligue 1": 18}
+COLORES = {"blanco", "negro", "gris", "rojo", "granate", "rosa", "naranja",
+           "amarillo", "dorado", "verde", "azul", "azul_marino", "celeste",
+           "turquesa", "morado", "marron", "crema"}
+ZONAS = {"champions", "europa", "conference", "descenso", "playoff_descenso"}
+HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
+FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def articulo_valido(a) -> bool:
@@ -174,6 +187,89 @@ def main() -> int:
                                "(objetivo 1200px+) o marcar la limitacion")
         if m.get("foto") and not (RUTA.parent.parent / m["foto"]).exists():
             errores.append(f"Movimiento {i}: no existe el archivo {m['foto']}")
+    # Equipos: los 96 clubes con equipaciones y lesionados con fuente.
+    raiz_datos = RUTA.parent.parent
+    clubes_js = (raiz_datos / "clubes.js").read_text(encoding="utf-8")
+    slugs_club = re.findall(r'"slug": "([^"]+)"', clubes_js)
+    ruta_equipos = RUTA.parent / "equipos.json"
+    if not ruta_equipos.exists():
+        errores.append("Falta data/equipos.json (equipaciones y lesionados)")
+        equipos = {}
+    else:
+        datos_equipos = json.loads(ruta_equipos.read_text(encoding="utf-8"))
+        equipos = datos_equipos.get("equipos") or {}
+        if not FECHA.match(str(datos_equipos.get("actualizado", ""))):
+            errores.append("data/equipos.json: 'actualizado' debe ser AAAA-MM-DD")
+        for slug_club in slugs_club:
+            equipo = equipos.get(slug_club)
+            if equipo is None:
+                errores.append(f"data/equipos.json: falta el equipo {slug_club}")
+                continue
+            eqs = equipo.get("equipaciones") or {}
+            if not eqs.get("primera") or not eqs.get("segunda"):
+                errores.append(f"Equipo {slug_club}: faltan primera/segunda equipación")
+            for clave, eq in eqs.items():
+                if clave not in ("primera", "segunda", "tercera"):
+                    errores.append(f"Equipo {slug_club}: equipación desconocida '{clave}'")
+                colores = eq.get("colores") or []
+                if not colores:
+                    errores.append(f"Equipo {slug_club} {clave}: sin colores de camiseta")
+                for c in colores:
+                    if not HEX.match(str(c.get("hex", ""))) or c.get("color") not in COLORES:
+                        errores.append(f"Equipo {slug_club} {clave}: color no válido {c}")
+                for pieza in ("pantalon", "medias"):
+                    valor = eq.get(pieza)
+                    if valor is not None and (not HEX.match(str(valor.get("hex", "")))
+                                              or valor.get("color") not in COLORES):
+                        errores.append(f"Equipo {slug_club} {clave}: {pieza} no válido {valor}")
+            for les in equipo.get("lesionados") or []:
+                if not str(les.get("jugador", "")).strip():
+                    errores.append(f"Equipo {slug_club}: lesionado sin jugador")
+                if not str(les.get("url", "")).startswith("http") or not les.get("fuente"):
+                    errores.append(f"Equipo {slug_club}: lesionado {les.get('jugador')} "
+                                   "sin fuente enlazable (nada inventado)")
+                if les.get("desde") and not FECHA.match(str(les["desde"])):
+                    errores.append(f"Equipo {slug_club}: 'desde' no es fecha en {les.get('jugador')}")
+    # Clasificaciones: 5 ligas, filas completas y aritmética coherente.
+    ruta_clasif = RUTA.parent / "clasificaciones.json"
+    if not ruta_clasif.exists():
+        errores.append("Falta data/clasificaciones.json (clasificación de cada liga)")
+    else:
+        clasificaciones = json.loads(ruta_clasif.read_text(encoding="utf-8"))
+        ligas = clasificaciones.get("ligas") or {}
+        for liga, slug_liga in LIGAS.items():
+            datos_liga = ligas.get(liga)
+            if not datos_liga:
+                errores.append(f"data/clasificaciones.json: falta {liga}")
+                continue
+            if not datos_liga.get("fuente") or not str(datos_liga.get("url", "")).startswith("http"):
+                errores.append(f"Clasificación {liga}: falta fuente enlazable")
+            if not FECHA.match(str(datos_liga.get("actualizado", ""))):
+                errores.append(f"Clasificación {liga}: 'actualizado' debe ser AAAA-MM-DD")
+            filas = datos_liga.get("filas") or []
+            if len(filas) != EQUIPOS_POR_LIGA[liga]:
+                errores.append(f"Clasificación {liga}: {len(filas)} filas, "
+                               f"deben ser {EQUIPOS_POR_LIGA[liga]}")
+            posiciones = [f.get("posicion") for f in filas]
+            # Puede haber posición compartida (empate total, p. ej. Bundesliga).
+            if posiciones != sorted(posiciones) or any(
+                    not isinstance(pos, int) or pos < 1 or pos > i + 1
+                    for i, pos in enumerate(posiciones)):
+                errores.append(f"Clasificación {liga}: posiciones no válidas")
+            for f in filas:
+                if f.get("slug") not in slugs_club:
+                    errores.append(f"Clasificación {liga}: slug desconocido {f.get('slug')}")
+                if f.get("pj") != f.get("g", 0) + f.get("e", 0) + f.get("p", 0):
+                    errores.append(f"Clasificación {liga} {f.get('nombre')}: PJ != G+E+P")
+                if f.get("puntos", 0) > 3 * f.get("g", 0) + f.get("e", 0):
+                    errores.append(f"Clasificación {liga} {f.get('nombre')}: puntos > 3G+E")
+                if f.get("puntos", 0) < 3 * f.get("g", 0) + f.get("e", 0) and not f.get("nota"):
+                    errores.append(f"Clasificación {liga} {f.get('nombre')}: "
+                                   "puntos < 3G+E sin nota de sanción")
+                if f.get("dg") != f.get("gf", 0) - f.get("gc", 0):
+                    errores.append(f"Clasificación {liga} {f.get('nombre')}: DG != GF-GC")
+                if f.get("zona") is not None and f.get("zona") not in ZONAS:
+                    errores.append(f"Clasificación {liga} {f.get('nombre')}: zona no válida")
     # Páginas estáticas SEO: una por noticia y club en los 7 idiomas, todas
     # en el sitemap, y robots.txt apuntando al sitemap. Si falta alguna,
     # casi seguro que no se ejecutó generar_paginas.py tras tocar los datos.
@@ -202,8 +298,15 @@ def main() -> int:
                     faltan.append(str(ruta.relative_to(raiz)))
                 elif url not in texto_sitemap:
                     errores.append(f"sitemap.xml no lista {url}: regenerar páginas")
-        clubes_js = (raiz / "clubes.js").read_text(encoding="utf-8")
-        slugs_club = re.findall(r'"slug": "([^"]+)"', clubes_js)
+        for liga, slug_liga in LIGAS.items():
+            for idioma in idiomas:
+                prefijo = "" if idioma == "es" else idioma + "/"
+                ruta = raiz / prefijo / "clasificacion" / f"{slug_liga}.html"
+                url = f"https://mundofichaje.github.io/{prefijo}clasificacion/{slug_liga}.html"
+                if not ruta.exists() or ruta.stat().st_size == 0:
+                    faltan.append(str(ruta.relative_to(raiz)))
+                elif url not in texto_sitemap:
+                    errores.append(f"sitemap.xml no lista {url}: regenerar páginas")
         for slug_club in slugs_club:
             for idioma in idiomas:
                 prefijo = "" if idioma == "es" else idioma + "/"
@@ -223,7 +326,10 @@ def main() -> int:
     from collections import Counter
     print(f"JSON válido: {len(movimientos)} movimientos "
           f"{dict(Counter(m['estado'] for m in movimientos))}, "
-          f"actualizado {datos['actualizado']}")
+          f"actualizado {datos['actualizado']}; "
+          f"{len(equipos)} equipos con equipaciones, "
+          f"{sum(len(e.get('lesionados') or []) for e in equipos.values())} lesionados, "
+          f"clasificaciones de {len(LIGAS)} ligas")
     return 0
 
 

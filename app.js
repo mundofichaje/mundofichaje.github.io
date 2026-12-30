@@ -51,8 +51,23 @@ const I18N = {
     noEncontradaTexto: "Puede que la noticia o el club ya no estén en la web. Vuelve a la portada para ver los movimientos de hoy.",
     clubLiga: "Liga", clubFundacion: "Fundación", clubEstadio: "Estadio", clubAforo: "Aforo",
     clubCiudad: "Ciudad", clubPais: "País", datosFuente: "Datos: Wikipedia",
-    noticiasClub: "Noticias", altas: "Altas", bajas: "Bajas", lesionados: "Lesionados y problemas",
+    noticiasClub: "Noticias del equipo", altas: "Altas", bajas: "Bajas", lesionados: "Lesionados",
     sinMovimientosClub: "Sin movimientos registrados en la web todavía",
+    equipaciones: "Equipaciones 2026-27", primeraEquipacion: "Primera equipación",
+    segundaEquipacion: "Segunda equipación", terceraEquipacion: "Tercera equipación",
+    sinTercera: "Sin tercera equipación registrada esta temporada",
+    camiseta: "Camiseta", pantalon: "Pantalón", medias: "Medias",
+    sinBajas: "Sin bajas confirmadas", desdeFecha: "desde el", vueltaEstimada: "Vuelta estimada",
+    clasificacion: "Clasificación", clasificacionDe: (l) => `Clasificación — ${l}`,
+    verClasificacion: "Ver la clasificación completa",
+    tablaCabecera: ["Pos", "Equipo", "PJ", "G", "E", "P", "GF", "GC", "DG", "Pts"],
+    zonas: { champions: "Champions League", europa: "Europa League", conference: "Conference League",
+             descenso: "Descenso", playoff_descenso: "Playoff de descenso" },
+    posicionClub: (n) => `Posición en la clasificación: ${n}º`,
+    colores: { blanco: "blanco", negro: "negro", gris: "gris", rojo: "rojo", granate: "granate",
+               rosa: "rosa", naranja: "naranja", amarillo: "amarillo", dorado: "dorado", verde: "verde",
+               azul: "azul", azul_marino: "azul marino", celeste: "celeste", turquesa: "turquesa",
+               morado: "morado", marron: "marrón", crema: "crema" },
   },
   en: {
     titulo: "Mundo Fichaje — Transfer rumours, done deals and latest market news",
@@ -96,8 +111,23 @@ const I18N = {
     noEncontradaTexto: "The story or club may no longer be on the site. Head back to the front page for today's moves.",
     clubLiga: "League", clubFundacion: "Founded", clubEstadio: "Stadium", clubAforo: "Capacity",
     clubCiudad: "City", clubPais: "Country", datosFuente: "Data: Wikipedia",
-    noticiasClub: "News", altas: "Arrivals", bajas: "Departures", lesionados: "Injuries and problems",
+    noticiasClub: "Team news", altas: "Arrivals", bajas: "Departures", lesionados: "Injured players",
     sinMovimientosClub: "No moves registered on this site yet",
+    equipaciones: "Kits 2026-27", primeraEquipacion: "Home kit",
+    segundaEquipacion: "Away kit", terceraEquipacion: "Third kit",
+    sinTercera: "No third kit registered this season",
+    camiseta: "Shirt", pantalon: "Shorts", medias: "Socks",
+    sinBajas: "No confirmed absences", desdeFecha: "since", vueltaEstimada: "Expected return",
+    clasificacion: "League table", clasificacionDe: (l) => `${l} table`,
+    verClasificacion: "View the full table",
+    tablaCabecera: ["Pos", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts"],
+    zonas: { champions: "Champions League", europa: "Europa League", conference: "Conference League",
+             descenso: "Relegation", playoff_descenso: "Relegation play-off" },
+    posicionClub: (n) => `Table position: ${n}`,
+    colores: { blanco: "white", negro: "black", gris: "grey", rojo: "red", granate: "maroon",
+               rosa: "pink", naranja: "orange", amarillo: "yellow", dorado: "gold", verde: "green",
+               azul: "blue", azul_marino: "navy blue", celeste: "sky blue", turquesa: "turquoise",
+               morado: "purple", marron: "brown", crema: "cream" },
   },
   fr: {
     titulo: "Mundo Fichaje — Rumeurs, officialisations et dernières nouvelles du mercato",
@@ -141,8 +171,23 @@ const I18N = {
     noEncontradaTexto: "L'article ou le club n'est peut-être plus sur le site. Revenez à la page d'accueil pour les mouvements du jour.",
     clubLiga: "Championnat", clubFundacion: "Fondation", clubEstadio: "Stade", clubAforo: "Capacité",
     clubCiudad: "Ville", clubPais: "Pays", datosFuente: "Données : Wikipédia",
-    noticiasClub: "Actualités", altas: "Arrivées", bajas: "Départs", lesionados: "Blessés et problèmes",
+    noticiasClub: "Actualités de l'équipe", altas: "Arrivées", bajas: "Départs", lesionados: "Blessés",
     sinMovimientosClub: "Aucun mouvement enregistré sur le site pour le moment",
+    equipaciones: "Tenues 2026-27", primeraEquipacion: "Tenue domicile",
+    segundaEquipacion: "Tenue extérieur", terceraEquipacion: "Troisième tenue",
+    sinTercera: "Pas de troisième tenue enregistrée cette saison",
+    camiseta: "Maillot", pantalon: "Short", medias: "Chaussettes",
+    sinBajas: "Aucune absence confirmée", desdeFecha: "depuis le", vueltaEstimada: "Retour estimé",
+    clasificacion: "Classement", clasificacionDe: (l) => `Classement — ${l}`,
+    verClasificacion: "Voir le classement complet",
+    tablaCabecera: ["Pos", "Équipe", "J", "G", "N", "P", "BP", "BC", "Diff", "Pts"],
+    zonas: { champions: "Ligue des champions", europa: "Ligue Europa", conference: "Ligue Conférence",
+             descenso: "Relégation", playoff_descenso: "Barrage de relégation" },
+    posicionClub: (n) => `Position au classement : ${n}`,
+    colores: { blanco: "blanc", negro: "noir", gris: "gris", rojo: "rouge", granate: "bordeaux",
+               rosa: "rose", naranja: "orange", amarillo: "jaune", dorado: "doré", verde: "vert",
+               azul: "bleu", azul_marino: "bleu marine", celeste: "bleu ciel", turquesa: "turquoise",
+               morado: "violet", marron: "marron", crema: "crème" },
   },
   de: {
     titulo: "Mundo Fichaje — Gerüchte, offizielle Transfers und Aktuelles vom Markt",
@@ -186,8 +231,23 @@ const I18N = {
     noEncontradaTexto: "Der Artikel oder Verein ist vielleicht nicht mehr auf der Seite. Zurück zur Startseite für die Transfers von heute.",
     clubLiga: "Liga", clubFundacion: "Gründung", clubEstadio: "Stadion", clubAforo: "Kapazität",
     clubCiudad: "Stadt", clubPais: "Land", datosFuente: "Daten: Wikipedia",
-    noticiasClub: "Nachrichten", altas: "Zugänge", bajas: "Abgänge", lesionados: "Verletzte und Probleme",
+    noticiasClub: "Teamnachrichten", altas: "Zugänge", bajas: "Abgänge", lesionados: "Verletzte",
     sinMovimientosClub: "Noch keine Transfers auf dieser Seite registriert",
+    equipaciones: "Trikots 2026-27", primeraEquipacion: "Heimtrikot",
+    segundaEquipacion: "Auswärtstrikot", terceraEquipacion: "Ausweichtrikot",
+    sinTercera: "Kein drittes Trikot in dieser Saison registriert",
+    camiseta: "Trikot", pantalon: "Hose", medias: "Stutzen",
+    sinBajas: "Keine bestätigten Ausfälle", desdeFecha: "seit", vueltaEstimada: "Erwartete Rückkehr",
+    clasificacion: "Tabelle", clasificacionDe: (l) => `Tabelle — ${l}`,
+    verClasificacion: "Gesamte Tabelle ansehen",
+    tablaCabecera: ["Pos", "Team", "Sp", "S", "U", "N", "T", "GT", "Diff", "Pkt"],
+    zonas: { champions: "Champions League", europa: "Europa League", conference: "Conference League",
+             descenso: "Abstieg", playoff_descenso: "Relegationsplatz" },
+    posicionClub: (n) => `Tabellenplatz: ${n}`,
+    colores: { blanco: "Weiß", negro: "Schwarz", gris: "Grau", rojo: "Rot", granate: "Weinrot",
+               rosa: "Rosa", naranja: "Orange", amarillo: "Gelb", dorado: "Gold", verde: "Grün",
+               azul: "Blau", azul_marino: "Dunkelblau", celeste: "Hellblau", turquesa: "Türkis",
+               morado: "Lila", marron: "Braun", crema: "Creme" },
   },
   ca: {
     titulo: "Mundo Fichaje — Rumors, oficials i última hora del mercat",
@@ -231,8 +291,23 @@ const I18N = {
     noEncontradaTexto: "Pot ser que la notícia o el club ja no siguin a la web. Torna a la portada per veure els moviments d'avui.",
     clubLiga: "Lliga", clubFundacion: "Fundació", clubEstadio: "Estadi", clubAforo: "Aforament",
     clubCiudad: "Ciutat", clubPais: "País", datosFuente: "Dades: Viquipèdia",
-    noticiasClub: "Notícies", altas: "Altes", bajas: "Baixes", lesionados: "Lesionats i problemes",
+    noticiasClub: "Notícies de l'equip", altas: "Altes", bajas: "Baixes", lesionados: "Lesionats",
     sinMovimientosClub: "Encara no hi ha moviments registrats a la web",
+    equipaciones: "Equipacions 2026-27", primeraEquipacion: "Primera equipació",
+    segundaEquipacion: "Segona equipació", terceraEquipacion: "Tercera equipació",
+    sinTercera: "Sense tercera equipació registrada aquesta temporada",
+    camiseta: "Samarreta", pantalon: "Pantaló", medias: "Mitges",
+    sinBajas: "Sense baixes confirmades", desdeFecha: "des del", vueltaEstimada: "Tornada estimada",
+    clasificacion: "Classificació", clasificacionDe: (l) => `Classificació — ${l}`,
+    verClasificacion: "Veure la classificació completa",
+    tablaCabecera: ["Pos", "Equip", "PJ", "G", "E", "P", "GF", "GC", "DG", "Pts"],
+    zonas: { champions: "Champions League", europa: "Europa League", conference: "Conference League",
+             descenso: "Descens", playoff_descenso: "Playoff de descens" },
+    posicionClub: (n) => `Posició a la classificació: ${n}`,
+    colores: { blanco: "blanc", negro: "negre", gris: "gris", rojo: "vermell", granate: "granat",
+               rosa: "rosa", naranja: "taronja", amarillo: "groc", dorado: "daurat", verde: "verd",
+               azul: "blau", azul_marino: "blau marí", celeste: "celeste", turquesa: "turquesa",
+               morado: "morat", marron: "marró", crema: "crema" },
   },
   it: {
     titulo: "Mundo Fichaje — Voci, ufficialità e ultime notizie di mercato",
@@ -276,8 +351,23 @@ const I18N = {
     noEncontradaTexto: "La notizia o il club potrebbero non essere più sul sito. Torna alla home per i movimenti di oggi.",
     clubLiga: "Campionato", clubFundacion: "Fondazione", clubEstadio: "Stadio", clubAforo: "Capienza",
     clubCiudad: "Città", clubPais: "Paese", datosFuente: "Dati: Wikipedia",
-    noticiasClub: "Notizie", altas: "Acquisti", bajas: "Cessioni", lesionados: "Infortunati e problemi",
+    noticiasClub: "Notizie della squadra", altas: "Acquisti", bajas: "Cessioni", lesionados: "Infortunati",
     sinMovimientosClub: "Nessun movimento ancora registrato sul sito",
+    equipaciones: "Divise 2026-27", primeraEquipacion: "Prima divisa",
+    segundaEquipacion: "Seconda divisa", terceraEquipacion: "Terza divisa",
+    sinTercera: "Nessuna terza divisa registrata in questa stagione",
+    camiseta: "Maglia", pantalon: "Pantaloncini", medias: "Calzettoni",
+    sinBajas: "Nessuna assenza confermata", desdeFecha: "dal", vueltaEstimada: "Rientro stimato",
+    clasificacion: "Classifica", clasificacionDe: (l) => `Classifica — ${l}`,
+    verClasificacion: "Vedi la classifica completa",
+    tablaCabecera: ["Pos", "Squadra", "PG", "V", "N", "P", "GF", "GS", "DR", "Pt"],
+    zonas: { champions: "Champions League", europa: "Europa League", conference: "Conference League",
+             descenso: "Retrocessione", playoff_descenso: "Playoff retrocessione" },
+    posicionClub: (n) => `Posizione in classifica: ${n}`,
+    colores: { blanco: "bianco", negro: "nero", gris: "grigio", rojo: "rosso", granate: "granata",
+               rosa: "rosa", naranja: "arancione", amarillo: "giallo", dorado: "oro", verde: "verde",
+               azul: "blu", azul_marino: "blu navy", celeste: "celeste", turquesa: "turchese",
+               morado: "viola", marron: "marrone", crema: "crema" },
   },
   zh: {
     titulo: "Mundo Fichaje — 转会传闻、官宣与市场最新消息",
@@ -321,8 +411,23 @@ const I18N = {
     noEncontradaTexto: "该新闻或俱乐部可能已不在本站。返回首页查看今日动态。",
     clubLiga: "联赛", clubFundacion: "成立", clubEstadio: "球场", clubAforo: "容量",
     clubCiudad: "城市", clubPais: "国家", datosFuente: "数据来源：维基百科",
-    noticiasClub: "新闻", altas: "引援", bajas: "离队", lesionados: "伤病与问题",
+    noticiasClub: "球队新闻", altas: "引援", bajas: "离队", lesionados: "伤员",
     sinMovimientosClub: "本站暂无登记的转会动态",
+    equipaciones: "2026-27赛季球衣", primeraEquipacion: "主场球衣",
+    segundaEquipacion: "客场球衣", terceraEquipacion: "第三球衣",
+    sinTercera: "本赛季暂无第三球衣记录",
+    camiseta: "球衣", pantalon: "短裤", medias: "球袜",
+    sinBajas: "暂无确认缺阵", desdeFecha: "自", vueltaEstimada: "预计复出",
+    clasificacion: "积分榜", clasificacionDe: (l) => `${l}积分榜`,
+    verClasificacion: "查看完整积分榜",
+    tablaCabecera: ["排名", "球队", "场", "胜", "平", "负", "进球", "失球", "净胜球", "积分"],
+    zonas: { champions: "欧冠", europa: "欧联", conference: "欧协联",
+             descenso: "降级", playoff_descenso: "降级附加赛" },
+    posicionClub: (n) => `积分榜排名：第${n}名`,
+    colores: { blanco: "白色", negro: "黑色", gris: "灰色", rojo: "红色", granate: "酒红色",
+               rosa: "粉色", naranja: "橙色", amarillo: "黄色", dorado: "金色", verde: "绿色",
+               azul: "蓝色", azul_marino: "藏青色", celeste: "天蓝色", turquesa: "青绿色",
+               morado: "紫色", marron: "棕色", crema: "米白色" },
   },
 };
 function idiomaInicial() {
@@ -339,6 +444,8 @@ function idiomaInicial() {
 let idioma = idiomaInicial();
 let movimientos = [];
 let datosMercado = null;
+let datosEquipos = null;
+let datosClasificaciones = null;
 const t = () => I18N[idioma];
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -415,6 +522,12 @@ function enlaceNoticia(m) {
 function enlaceClub(slug) {
   return (idioma === "es" ? "club/" : idioma + "/club/") +
     encodeURIComponent(slug) + ".html";
+}
+const SLUG_LIGA = { "LaLiga": "laliga", "Premier League": "premier-league",
+  "Serie A": "serie-a", "Bundesliga": "bundesliga", "Ligue 1": "ligue-1" };
+function enlaceClasificacion(liga) {
+  return (idioma === "es" ? "clasificacion/" : idioma + "/clasificacion/") +
+    (SLUG_LIGA[liga] || slugClub(liga)) + ".html";
 }
 function articuloDe(m) {
   const traducido = idioma !== "es" && m.articulo_i18n ? m.articulo_i18n[idioma] : null;
@@ -720,6 +833,15 @@ function pintarEscudos() {
     });
   });
   marcarEscudoActivo();
+  pintarEnlacesClasificacion();
+}
+function pintarEnlacesClasificacion() {
+  const nav = $("enlacesClasificacion");
+  if (!nav) return;
+  const ligas = Object.keys(SLUG_LIGA);
+  nav.setAttribute("aria-label", t().clasificacion);
+  nav.innerHTML = `<span class="enlaces-clasificacion-titulo">${esc(t().clasificacion)}</span>` +
+    ligas.map((liga) => `<a href="${esc(enlaceClasificacion(liga))}">${esc(liga)}</a>`).join("");
 }
 function marcarEscudoActivo() {
   const q = $("buscador").value.trim().toLowerCase();
@@ -809,7 +931,7 @@ function fichaClub(slug) {
     (ficha ? escudoEquipoPorSlug(slugClub(ficha.nombre || "")) || escudoEquipoPorSlug(slugClub(ficha.buscar || "")) : null);
   if (!ficha && !escudo) return null;
   return {
-    slug,
+    slug: (ficha && ficha.slug) || slug,
     nombre: (ficha && ficha.nombre) || escudo.nombre,
     buscar: (ficha && ficha.buscar) || (escudo && escudo.buscar) || (ficha && ficha.nombre),
     liga: (ficha && ficha.liga) || (escudo && escudo.liga) || null,
@@ -835,12 +957,104 @@ function listaMovimientosClub(lista) {
     ${esc(t().deA(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span>
   </li>`).join("")}</ul>`;
 }
+/* --- Equipaciones, lesionados y clasificación (data/equipos.json y
+   data/clasificaciones.json; si no cargan, la ficha sigue como antes) --- */
+function nombreColor(codigo) {
+  return (t().colores && t().colores[codigo]) || codigo || "";
+}
+function muestraColor(hex, codigo) {
+  return `<span class="muestra-color" style="background:${esc(hex)}" title="${esc(nombreColor(codigo))}"></span>`;
+}
+function seccionEquipaciones(ficha) {
+  const equipo = datosEquipos && datosEquipos.equipos && datosEquipos.equipos[ficha.slug];
+  if (!equipo || !equipo.equipaciones) return "";
+  const nombres = { primera: t().primeraEquipacion, segunda: t().segundaEquipacion,
+                    tercera: t().terceraEquipacion };
+  const tarjetas = ["primera", "segunda", "tercera"].map((clave) => {
+    const eq = equipo.equipaciones[clave];
+    if (!eq) {
+      return clave === "tercera"
+        ? `<div class="equipacion equipacion-vacia"><h4>${esc(nombres[clave])}</h4><p>${esc(t().sinTercera)}</p></div>`
+        : "";
+    }
+    const colores = (eq.colores || []).map((c) => muestraColor(c.hex, c.color)).join("");
+    const nombresColores = (eq.colores || []).map((c) => nombreColor(c.color)).join(" / ");
+    const pieza = (etiqueta, p) => p
+      ? `<li>${muestraColor(p.hex, p.color)}<span>${esc(etiqueta)}: ${esc(nombreColor(p.color))}</span></li>` : "";
+    return `<div class="equipacion"><h4>${esc(nombres[clave])}</h4>
+      <div class="equipacion-muestras">${colores}</div>
+      <ul class="equipacion-detalle">
+        <li><span class="equipacion-camiseta">${esc(t().camiseta)}: ${esc(nombresColores)}</span></li>
+        ${pieza(t().pantalon, eq.pantalon)}${pieza(t().medias, eq.medias)}
+      </ul></div>`;
+  }).join("");
+  if (!tarjetas) return "";
+  return `<section class="club-seccion"><h3>${esc(t().equipaciones)}</h3>
+    <div class="equipaciones-rejilla">${tarjetas}</div></section>`;
+}
+function seccionLesionados(ficha) {
+  const equipo = datosEquipos && datosEquipos.equipos && datosEquipos.equipos[ficha.slug];
+  const lista = (equipo && equipo.lesionados) || [];
+  if (!lista.length) {
+    return `<section class="club-seccion"><h3>${esc(t().lesionados)}</h3>
+      <p class="club-vacio">${esc(t().sinBajas)}</p></section>`;
+  }
+  const items = lista.map((les) => {
+    const meta = [];
+    if (les.desde) meta.push(`${esc(t().desdeFecha)} ${esc(fechaLarga(les.desde))}`);
+    if (les.vuelta_estimada) meta.push(`${esc(t().vueltaEstimada)}: ${esc(les.vuelta_estimada)}`);
+    if (les.fuente) meta.push(les.url
+      ? `<a href="${esc(les.url)}" target="_blank" rel="noopener noreferrer">${esc(les.fuente)}</a>`
+      : esc(les.fuente));
+    return `<li><strong>${esc(les.jugador)}</strong>${les.lesion ? ` — ${esc(les.lesion)}` : ""}
+      ${meta.length ? `<span class="club-lista-meta">${meta.join(" · ")}</span>` : ""}</li>`;
+  }).join("");
+  return `<section class="club-seccion"><h3>${esc(t().lesionados)} (${lista.length})</h3>
+    <ul class="club-lista lesionados-lista">${items}</ul></section>`;
+}
+function tablaClasificacion(liga, slugDestacado) {
+  const datos = datosClasificaciones && datosClasificaciones.ligas &&
+    datosClasificaciones.ligas[liga];
+  if (!datos || !datos.filas || !datos.filas.length) return "";
+  const cab = t().tablaCabecera.map((c, i) =>
+    `<th scope="col"${i === 1 ? ' class="tabla-equipo"' : ""}>${esc(c)}</th>`).join("");
+  const filas = datos.filas.map((f) => {
+    const zona = f.zona ? ` zona-${f.zona}` : "";
+    const propio = f.slug === slugDestacado ? " fila-propia" : "";
+    const dg = f.dg > 0 ? `+${f.dg}` : String(f.dg);
+    return `<tr class="fila-clasificacion${zona}${propio}">
+      <td>${f.posicion}</td>
+      <th scope="row" class="tabla-equipo"><a href="${esc(enlaceClub(f.slug))}">${esc(f.nombre)}</a></th>
+      <td>${f.pj}</td><td>${f.g}</td><td>${f.e}</td><td>${f.p}</td>
+      <td>${f.gf}</td><td>${f.gc}</td><td>${dg}</td><td class="tabla-puntos">${f.puntos}${f.nota ? `<sup title="${esc(f.nota)}">*</sup>` : ""}</td></tr>`;
+  }).join("");
+  const leyenda = [...new Set(datos.filas.map((f) => f.zona).filter(Boolean))]
+    .map((z) => `<span class="leyenda-zona zona-${z}">${esc(t().zonas[z] || z)}</span>`).join("");
+  return `<div class="tabla-clasificacion-caja"><table class="tabla-clasificacion">
+    <thead><tr>${cab}</tr></thead><tbody>${filas}</tbody></table></div>
+    ${leyenda ? `<p class="leyenda-clasificacion">${leyenda}</p>` : ""}`;
+}
+function seccionClasificacionClub(ficha) {
+  if (!ficha.liga) return "";
+  const tabla = tablaClasificacion(ficha.liga, ficha.slug);
+  if (!tabla) return "";
+  const datos = datosClasificaciones.ligas[ficha.liga];
+  const fila = datos.filas.find((f) => f.slug === ficha.slug);
+  return `<section class="club-seccion"><h3>${esc(t().clasificacionDe(ficha.liga))}</h3>
+    ${fila ? `<p class="posicion-club">${esc(t().posicionClub(fila.posicion))} · ${fila.puntos} pts</p>` : ""}
+    ${tabla}
+    <p class="club-fuente"><a href="${esc(enlaceClasificacion(ficha.liga))}">${esc(t().verClasificacion)}</a>
+    ${datos.fuente ? ` · ${esc(t().fuente)}: ${datos.url ? `<a href="${esc(datos.url)}" target="_blank" rel="noopener noreferrer">${esc(datos.fuente)}</a>` : esc(datos.fuente)}` : ""}
+    ${datos.actualizado ? ` · ${esc(fechaLarga(datos.actualizado))}` : ""}</p></section>`;
+}
 function vistaClub(ficha) {
   const terminos = terminosClub(ficha);
   const desde = movimientos.filter((m) => mencionaClub(m.desde, terminos));
   const hacia = movimientos.filter((m) => mencionaClub(m.hacia, terminos));
-  const noticias = movimientos.filter((m) => mencionaClub(m.desde, terminos) || mencionaClub(m.hacia, terminos));
-  const lesionados = noticias.filter((m) => normalizar(m.tipo) === "lesion");
+  const noticias = movimientos.filter((m) =>
+    mencionaClub(m.desde, terminos) || mencionaClub(m.hacia, terminos) ||
+    mencionaClub((m.articulo && m.articulo.titular) || "", terminos.filter((x) => x !== "como")) ||
+    mencionaClub(m.detalle || "", terminos.filter((x) => x !== "como")));
   const dato = (etiqueta, valor) => (valor === null || valor === undefined || valor === "")
     ? "" : `<div><dt>${esc(etiqueta)}</dt><dd>${esc(valor)}</dd></div>`;
   const aforo = typeof ficha.aforo === "number" && isFinite(ficha.aforo)
@@ -872,10 +1086,12 @@ function vistaClub(ficha) {
     </header>
     ${datos ? `<dl class="club-datos">${datos}</dl>` : ""}
     ${ficha.fuente ? `<p class="club-fuente"><a href="${esc(ficha.fuente)}" target="_blank" rel="noopener noreferrer">${esc(t().datosFuente)}</a></p>` : ""}
+    ${seccionEquipaciones(ficha)}
+    ${seccionLesionados(ficha)}
+    ${seccionClasificacionClub(ficha)}
     ${seccion(t().noticiasClub, noticias)}
     ${seccion(t().altas, hacia)}
     ${seccion(t().bajas, desde)}
-    ${seccion(t().lesionados, lesionados)}
   </article>`;
 }
 function pintarVista(subir) {
@@ -1001,6 +1217,16 @@ async function cargar() {
     const r = await fetch("data/movimientos.json?v=" + Date.now());
     if (!r.ok) throw new Error("HTTP " + r.status);
     datosMercado = await r.json();
+    // Equipaciones/lesionados y clasificaciones: si fallan, la web sigue
+    // sin esas secciones en vez de quedarse en blanco.
+    const cargarExtra = async (ruta) => {
+      try {
+        const rx = await fetch(ruta + "?v=" + Date.now());
+        return rx.ok ? await rx.json() : null;
+      } catch (e) { return null; }
+    };
+    [datosEquipos, datosClasificaciones] = await Promise.all([
+      cargarExtra("data/equipos.json"), cargarExtra("data/clasificaciones.json")]);
     movimientos = (datosMercado.movimientos || []).slice().sort((a, b) => b.fecha.localeCompare(a.fecha));
     rellenarFiltro("filtroEstado", movimientos.map((m) => m.estado));
     rellenarFiltro("filtroLiga", movimientos.map((m) => m.liga));

@@ -359,3 +359,44 @@ a.escudo-btn{text-decoration:none}
 .cinta-texto a:hover{text-decoration:underline}
 .boton-mercado-enlace{display:inline-block;text-decoration:none}
 @media(max-width:560px){.idiomas-estaticos a{padding:4px 8px;font-size:.8rem}}
+
+/* --- Equipaciones, lesionados y clasificación (2026-12-30) --- */
+.enlaces-clasificacion{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.enlaces-clasificacion-titulo{font-size:.8rem;font-weight:900;text-transform:uppercase;letter-spacing:1.4px;color:var(--suave)}
+.enlaces-clasificacion a{color:var(--texto);background:#fff;border:1px solid var(--borde);border-radius:999px;padding:6px 13px;font-size:.88rem;font-weight:700;text-decoration:none}
+.enlaces-clasificacion a:hover{border-color:var(--rojo);color:var(--rojo2)}
+.equipaciones-rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.equipacion{background:#fff;border:1px solid var(--borde);border-radius:14px;padding:16px}
+.equipacion h4{font-size:.95rem;font-weight:900;text-transform:uppercase;letter-spacing:.8px;margin-bottom:12px}
+.equipacion-vacia p{color:var(--suave);font-size:.92rem}
+.equipacion-muestras{display:flex;gap:8px;margin-bottom:12px}
+.muestra-color{display:inline-block;width:34px;height:34px;border-radius:9px;border:1px solid rgba(22,24,29,.25);flex:none}
+.equipacion-detalle{list-style:none;display:grid;gap:7px;font-size:.93rem}
+.equipacion-detalle li{display:flex;align-items:center;gap:9px}
+.equipacion-detalle .muestra-color{width:18px;height:18px;border-radius:5px}
+.lesionados-lista strong{font-weight:800}
+.posicion-club{font-weight:800;margin-bottom:10px}
+.tabla-clasificacion-caja{overflow-x:auto;background:#fff;border:1px solid var(--borde);border-radius:14px}
+.tabla-clasificacion{border-collapse:collapse;width:100%;font-size:.93rem;min-width:560px}
+.tabla-clasificacion th,.tabla-clasificacion td{padding:8px 10px;text-align:center;border-bottom:1px solid #ececf1}
+.tabla-clasificacion thead th{background:#f7f7f5;font-size:.78rem;text-transform:uppercase;letter-spacing:.6px;color:var(--suave)}
+.tabla-clasificacion .tabla-equipo{text-align:left;white-space:nowrap}
+.tabla-clasificacion .tabla-equipo a{color:var(--texto);text-decoration:none;font-weight:700}
+.tabla-clasificacion .tabla-equipo a:hover{color:var(--rojo2);text-decoration:underline}
+.tabla-clasificacion .tabla-puntos{font-weight:900}
+.fila-clasificacion td:first-child{border-left:4px solid transparent;font-weight:800}
+.fila-clasificacion.zona-champions td:first-child{border-left-color:#1a9e4b}
+.fila-clasificacion.zona-europa td:first-child{border-left-color:#2470c9}
+.fila-clasificacion.zona-conference td:first-child{border-left-color:#7ab648}
+.fila-clasificacion.zona-descenso td:first-child{border-left-color:#d90400}
+.fila-clasificacion.zona-playoff_descenso td:first-child{border-left-color:#e08a00}
+.fila-clasificacion.fila-propia{background:#fff3f2}
+.fila-clasificacion.fila-propia .tabla-equipo a{color:var(--rojo2)}
+.leyenda-clasificacion{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px;font-size:.86rem;color:var(--suave)}
+.leyenda-zona{display:inline-flex;align-items:center;gap:6px}
+.leyenda-zona::before{content:"";width:12px;height:12px;border-radius:3px;background:#ccc}
+.leyenda-zona.zona-champions::before{background:#1a9e4b}
+.leyenda-zona.zona-europa::before{background:#2470c9}
+.leyenda-zona.zona-conference::before{background:#7ab648}
+.leyenda-zona.zona-descenso::before{background:#d90400}
+.leyenda-zona.zona-playoff_descenso::before{background:#e08a00}

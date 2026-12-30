@@ -102,8 +102,28 @@ UI = {
                deA="De {a} a {b}", relacionadas="Más noticias del mercado",
                clubLiga="Liga", clubFundacion="Fundación", clubEstadio="Estadio", clubAforo="Aforo",
                clubCiudad="Ciudad", clubPais="País", datosFuente="Datos: Wikipedia",
-               noticiasClub="Noticias", altas="Altas", bajas="Bajas", lesionados="Lesionados y problemas",
+               noticiasClub="Noticias del equipo", altas="Altas", bajas="Bajas", lesionados="Lesionados",
                sinMovimientosClub="Sin movimientos registrados en la web todavía",
+               equipaciones="Equipaciones 2026-27", primeraEquipacion="Primera equipación",
+               segundaEquipacion="Segunda equipación", terceraEquipacion="Tercera equipación",
+               sinTercera="Sin tercera equipación registrada esta temporada",
+               camiseta="Camiseta", pantalon="Pantalón", medias="Medias",
+               sinBajas="Sin bajas confirmadas", desdeFecha="desde el", vueltaEstimada="Vuelta estimada",
+               clasificacion="Clasificación", clasificacionDe="Clasificación — {l}",
+               verClasificacion="Ver la clasificación completa",
+               tablaCabecera=["Pos", "Equipo", "PJ", "G", "E", "P", "GF", "GC", "DG", "Pts"],
+               zonas={"champions": "Champions League", "europa": "Europa League",
+                      "conference": "Conference League", "descenso": "Descenso",
+                      "playoff_descenso": "Playoff de descenso"},
+               posicionClub="Posición en la clasificación: {n}º",
+               clasifTitulo="Clasificación {l} 2026-27: puntos y posiciones | Mundo Fichaje",
+               clasifDesc="Clasificación de {l} 2026-27 actualizada: posición, partidos, victorias, goles y puntos de cada equipo, con las zonas de Champions, Europa y descenso.",
+               clasifIntro="Así va {l} en la temporada 2026-27. Pincha un equipo para ver su ficha completa: equipaciones, lesionados, fichajes y todas sus noticias del mercado.",
+               colores={"blanco": "blanco", "negro": "negro", "gris": "gris", "rojo": "rojo",
+                        "granate": "granate", "rosa": "rosa", "naranja": "naranja", "amarillo": "amarillo",
+                        "dorado": "dorado", "verde": "verde", "azul": "azul", "azul_marino": "azul marino",
+                        "celeste": "celeste", "turquesa": "turquesa", "morado": "morado",
+                        "marron": "marrón", "crema": "crema"},
                verEnMercado="Ver en el mercado",
                clubTitulo="Fichajes {n}: altas, bajas y rumores | Mundo Fichaje",
                clubIntro="{n} juega en {liga}. Fundado en {fundacion}, su estadio es {estadio} "
@@ -127,8 +147,28 @@ UI = {
                deA="From {a} to {b}", relacionadas="More transfer news",
                clubLiga="League", clubFundacion="Founded", clubEstadio="Stadium", clubAforo="Capacity",
                clubCiudad="City", clubPais="Country", datosFuente="Data: Wikipedia",
-               noticiasClub="News", altas="Arrivals", bajas="Departures", lesionados="Injuries and problems",
+               noticiasClub="Team news", altas="Arrivals", bajas="Departures", lesionados="Injured players",
                sinMovimientosClub="No moves registered on this site yet",
+               equipaciones="Kits 2026-27", primeraEquipacion="Home kit",
+               segundaEquipacion="Away kit", terceraEquipacion="Third kit",
+               sinTercera="No third kit registered this season",
+               camiseta="Shirt", pantalon="Shorts", medias="Socks",
+               sinBajas="No confirmed absences", desdeFecha="since", vueltaEstimada="Expected return",
+               clasificacion="League table", clasificacionDe="{l} table",
+               verClasificacion="View the full table",
+               tablaCabecera=["Pos", "Team", "P", "W", "D", "L", "GF", "GA", "GD", "Pts"],
+               zonas={"champions": "Champions League", "europa": "Europa League",
+                      "conference": "Conference League", "descenso": "Relegation",
+                      "playoff_descenso": "Relegation play-off"},
+               posicionClub="Table position: {n}",
+               clasifTitulo="{l} table 2026-27: points and positions | Mundo Fichaje",
+               clasifDesc="Updated {l} 2026-27 league table: position, played, wins, goals and points for every team, with Champions League, Europa League and relegation zones.",
+               clasifIntro="This is how {l} stands in 2026-27. Click a team for its full file: kits, injured players, transfers and every market story about them.",
+               colores={"blanco": "white", "negro": "black", "gris": "grey", "rojo": "red",
+                        "granate": "maroon", "rosa": "pink", "naranja": "orange", "amarillo": "yellow",
+                        "dorado": "gold", "verde": "green", "azul": "blue", "azul_marino": "navy blue",
+                        "celeste": "sky blue", "turquesa": "turquoise", "morado": "purple",
+                        "marron": "brown", "crema": "cream"},
                verEnMercado="See in the market",
                clubTitulo="{n} transfers: signings, departures and rumours | Mundo Fichaje",
                clubIntro="{n} play in {liga}. Founded in {fundacion}, their stadium is {estadio} "
@@ -152,8 +192,28 @@ UI = {
                deA="De {a} à {b}", relacionadas="Plus d'actualités du mercato",
                clubLiga="Championnat", clubFundacion="Fondation", clubEstadio="Stade", clubAforo="Capacité",
                clubCiudad="Ville", clubPais="Pays", datosFuente="Données : Wikipédia",
-               noticiasClub="Actualités", altas="Arrivées", bajas="Départs", lesionados="Blessés et problèmes",
+               noticiasClub="Actualités de l'équipe", altas="Arrivées", bajas="Départs", lesionados="Blessés",
                sinMovimientosClub="Aucun mouvement enregistré sur le site pour le moment",
+               equipaciones="Tenues 2026-27", primeraEquipacion="Tenue domicile",
+               segundaEquipacion="Tenue extérieur", terceraEquipacion="Troisième tenue",
+               sinTercera="Pas de troisième tenue enregistrée cette saison",
+               camiseta="Maillot", pantalon="Short", medias="Chaussettes",
+               sinBajas="Aucune absence confirmée", desdeFecha="depuis le", vueltaEstimada="Retour estimé",
+               clasificacion="Classement", clasificacionDe="Classement — {l}",
+               verClasificacion="Voir le classement complet",
+               tablaCabecera=["Pos", "Équipe", "J", "G", "N", "P", "BP", "BC", "Diff", "Pts"],
+               zonas={"champions": "Ligue des champions", "europa": "Ligue Europa",
+                      "conference": "Ligue Conférence", "descenso": "Relégation",
+                      "playoff_descenso": "Barrage de relégation"},
+               posicionClub="Position au classement : {n}",
+               clasifTitulo="Classement {l} 2026-27 : points et positions | Mundo Fichaje",
+               clasifDesc="Classement de {l} 2026-27 à jour : position, matchs, victoires, buts et points de chaque équipe, avec les zones Ligue des champions, Ligue Europa et relégation.",
+               clasifIntro="Voici le classement de {l} en 2026-27. Cliquez sur une équipe pour sa fiche complète : tenues, blessés, transferts et toutes ses actualités du mercato.",
+               colores={"blanco": "blanc", "negro": "noir", "gris": "gris", "rojo": "rouge",
+                        "granate": "bordeaux", "rosa": "rose", "naranja": "orange", "amarillo": "jaune",
+                        "dorado": "doré", "verde": "vert", "azul": "bleu", "azul_marino": "bleu marine",
+                        "celeste": "bleu ciel", "turquesa": "turquoise", "morado": "violet",
+                        "marron": "marron", "crema": "crème"},
                verEnMercado="Voir sur le mercato",
                clubTitulo="Mercato {n} : arrivées, départs et rumeurs | Mundo Fichaje",
                clubIntro="{n} joue en {liga}. Fondé en {fundacion}, son stade est {estadio} "
@@ -177,8 +237,28 @@ UI = {
                deA="Von {a} zu {b}", relacionadas="Mehr vom Transfermarkt",
                clubLiga="Liga", clubFundacion="Gründung", clubEstadio="Stadion", clubAforo="Kapazität",
                clubCiudad="Stadt", clubPais="Land", datosFuente="Daten: Wikipedia",
-               noticiasClub="Nachrichten", altas="Zugänge", bajas="Abgänge", lesionados="Verletzte und Probleme",
+               noticiasClub="Teamnachrichten", altas="Zugänge", bajas="Abgänge", lesionados="Verletzte",
                sinMovimientosClub="Noch keine Transfers auf dieser Seite registriert",
+               equipaciones="Trikots 2026-27", primeraEquipacion="Heimtrikot",
+               segundaEquipacion="Auswärtstrikot", terceraEquipacion="Ausweichtrikot",
+               sinTercera="Kein drittes Trikot in dieser Saison registriert",
+               camiseta="Trikot", pantalon="Hose", medias="Stutzen",
+               sinBajas="Keine bestätigten Ausfälle", desdeFecha="seit", vueltaEstimada="Erwartete Rückkehr",
+               clasificacion="Tabelle", clasificacionDe="Tabelle — {l}",
+               verClasificacion="Gesamte Tabelle ansehen",
+               tablaCabecera=["Pos", "Team", "Sp", "S", "U", "N", "T", "GT", "Diff", "Pkt"],
+               zonas={"champions": "Champions League", "europa": "Europa League",
+                      "conference": "Conference League", "descenso": "Abstieg",
+                      "playoff_descenso": "Relegationsplatz"},
+               posicionClub="Tabellenplatz: {n}",
+               clasifTitulo="Tabelle {l} 2026-27: Punkte und Plätze | Mundo Fichaje",
+               clasifDesc="Aktuelle Tabelle der {l} 2026-27: Platz, Spiele, Siege, Tore und Punkte aller Teams, mit Champions-League-, Europa-League- und Abstiegszonen.",
+               clasifIntro="So steht die {l} in der Saison 2026-27. Ein Klick auf ein Team öffnet seine komplette Akte: Trikots, Verletzte, Transfers und alle Marktgeschichten.",
+               colores={"blanco": "Weiß", "negro": "Schwarz", "gris": "Grau", "rojo": "Rot",
+                        "granate": "Weinrot", "rosa": "Rosa", "naranja": "Orange", "amarillo": "Gelb",
+                        "dorado": "Gold", "verde": "Grün", "azul": "Blau", "azul_marino": "Dunkelblau",
+                        "celeste": "Hellblau", "turquesa": "Türkis", "morado": "Lila",
+                        "marron": "Braun", "crema": "Creme"},
                verEnMercado="Auf dem Markt ansehen",
                clubTitulo="{n} Transfers: Zugänge, Abgänge und Gerüchte | Mundo Fichaje",
                clubIntro="{n} spielt in der {liga}. Gegründet {fundacion}, Stadion {estadio} "
@@ -202,8 +282,28 @@ UI = {
                deA="De {a} a {b}", relacionadas="Més notícies del mercat",
                clubLiga="Lliga", clubFundacion="Fundació", clubEstadio="Estadi", clubAforo="Aforament",
                clubCiudad="Ciutat", clubPais="País", datosFuente="Dades: Viquipèdia",
-               noticiasClub="Notícies", altas="Altes", bajas="Baixes", lesionados="Lesionats i problemes",
+               noticiasClub="Notícies de l'equip", altas="Altes", bajas="Baixes", lesionados="Lesionats",
                sinMovimientosClub="Encara no hi ha moviments registrats a la web",
+               equipaciones="Equipacions 2026-27", primeraEquipacion="Primera equipació",
+               segundaEquipacion="Segona equipació", terceraEquipacion="Tercera equipació",
+               sinTercera="Sense tercera equipació registrada aquesta temporada",
+               camiseta="Samarreta", pantalon="Pantaló", medias="Mitges",
+               sinBajas="Sense baixes confirmades", desdeFecha="des del", vueltaEstimada="Tornada estimada",
+               clasificacion="Classificació", clasificacionDe="Classificació — {l}",
+               verClasificacion="Veure la classificació completa",
+               tablaCabecera=["Pos", "Equip", "PJ", "G", "E", "P", "GF", "GC", "DG", "Pts"],
+               zonas={"champions": "Champions League", "europa": "Europa League",
+                      "conference": "Conference League", "descenso": "Descens",
+                      "playoff_descenso": "Playoff de descens"},
+               posicionClub="Posició a la classificació: {n}",
+               clasifTitulo="Classificació {l} 2026-27: punts i posicions | Mundo Fichaje",
+               clasifDesc="Classificació de {l} 2026-27 actualitzada: posició, partits, victòries, gols i punts de cada equip, amb les zones de Champions, Europa i descens.",
+               clasifIntro="Així va {l} la temporada 2026-27. Clica un equip per veure la seva fitxa completa: equipacions, lesionats, fitxatges i totes les seves notícies del mercat.",
+               colores={"blanco": "blanc", "negro": "negre", "gris": "gris", "rojo": "vermell",
+                        "granate": "granat", "rosa": "rosa", "naranja": "taronja", "amarillo": "groc",
+                        "dorado": "daurat", "verde": "verd", "azul": "blau", "azul_marino": "blau marí",
+                        "celeste": "celeste", "turquesa": "turquesa", "morado": "morat",
+                        "marron": "marró", "crema": "crema"},
                verEnMercado="Veure al mercat",
                clubTitulo="Fitxatges {n}: altes, baixes i rumors | Mundo Fichaje",
                clubIntro="El {n} juga a {liga}. Fundat el {fundacion}, el seu estadi és {estadio} "
@@ -227,8 +327,28 @@ UI = {
                deA="Da {a} a {b}", relacionadas="Altre notizie di mercato",
                clubLiga="Campionato", clubFundacion="Fondazione", clubEstadio="Stadio", clubAforo="Capienza",
                clubCiudad="Città", clubPais="Paese", datosFuente="Dati: Wikipedia",
-               noticiasClub="Notizie", altas="Acquisti", bajas="Cessioni", lesionados="Infortunati e problemi",
+               noticiasClub="Notizie della squadra", altas="Acquisti", bajas="Cessioni", lesionados="Infortunati",
                sinMovimientosClub="Nessun movimento ancora registrato sul sito",
+               equipaciones="Divise 2026-27", primeraEquipacion="Prima divisa",
+               segundaEquipacion="Seconda divisa", terceraEquipacion="Terza divisa",
+               sinTercera="Nessuna terza divisa registrata in questa stagione",
+               camiseta="Maglia", pantalon="Pantaloncini", medias="Calzettoni",
+               sinBajas="Nessuna assenza confermata", desdeFecha="dal", vueltaEstimada="Rientro stimato",
+               clasificacion="Classifica", clasificacionDe="Classifica — {l}",
+               verClasificacion="Vedi la classifica completa",
+               tablaCabecera=["Pos", "Squadra", "PG", "V", "N", "P", "GF", "GS", "DR", "Pt"],
+               zonas={"champions": "Champions League", "europa": "Europa League",
+                      "conference": "Conference League", "descenso": "Retrocessione",
+                      "playoff_descenso": "Playoff retrocessione"},
+               posicionClub="Posizione in classifica: {n}",
+               clasifTitulo="Classifica {l} 2026-27: punti e posizioni | Mundo Fichaje",
+               clasifDesc="Classifica di {l} 2026-27 aggiornata: posizione, partite, vittorie, gol e punti di ogni squadra, con le zone Champions, Europa e retrocessione.",
+               clasifIntro="Ecco la classifica di {l} nel 2026-27. Clicca una squadra per la sua scheda completa: divise, infortunati, trasferimenti e tutte le notizie di mercato.",
+               colores={"blanco": "bianco", "negro": "nero", "gris": "grigio", "rojo": "rosso",
+                        "granate": "granata", "rosa": "rosa", "naranja": "arancione", "amarillo": "giallo",
+                        "dorado": "oro", "verde": "verde", "azul": "blu", "azul_marino": "blu navy",
+                        "celeste": "celeste", "turquesa": "turchese", "morado": "viola",
+                        "marron": "marrone", "crema": "crema"},
                verEnMercado="Vedi nel mercato",
                clubTitulo="Mercato {n}: acquisti, cessioni e voci | Mundo Fichaje",
                clubIntro="Il {n} gioca in {liga}. Fondato nel {fundacion}, il suo stadio è {estadio} "
@@ -252,8 +372,27 @@ UI = {
                deA="从 {a} 到 {b}", relacionadas="更多转会新闻",
                clubLiga="联赛", clubFundacion="成立", clubEstadio="球场", clubAforo="容量",
                clubCiudad="城市", clubPais="国家", datosFuente="数据来源：维基百科",
-               noticiasClub="新闻", altas="引援", bajas="离队", lesionados="伤病与问题",
+               noticiasClub="球队新闻", altas="引援", bajas="离队", lesionados="伤员",
                sinMovimientosClub="本站暂无登记的转会动态",
+               equipaciones="2026-27赛季球衣", primeraEquipacion="主场球衣",
+               segundaEquipacion="客场球衣", terceraEquipacion="第三球衣",
+               sinTercera="本赛季暂无第三球衣记录",
+               camiseta="球衣", pantalon="短裤", medias="球袜",
+               sinBajas="暂无确认缺阵", desdeFecha="自", vueltaEstimada="预计复出",
+               clasificacion="积分榜", clasificacionDe="{l}积分榜",
+               verClasificacion="查看完整积分榜",
+               tablaCabecera=["排名", "球队", "场", "胜", "平", "负", "进球", "失球", "净胜球", "积分"],
+               zonas={"champions": "欧冠", "europa": "欧联", "conference": "欧协联",
+                      "descenso": "降级", "playoff_descenso": "降级附加赛"},
+               posicionClub="积分榜排名：第{n}名",
+               clasifTitulo="{l} 2026-27积分榜：积分与排名 | Mundo Fichaje",
+               clasifDesc="{l} 2026-27赛季最新积分榜：每支球队的排名、场次、胜场、进球与积分，以及欧冠、欧联和降级区。",
+               clasifIntro="这是{l} 2026-27赛季的积分榜。点击球队查看完整档案：球衣、伤员、转会和所有相关市场新闻。",
+               colores={"blanco": "白色", "negro": "黑色", "gris": "灰色", "rojo": "红色",
+                        "granate": "酒红色", "rosa": "粉色", "naranja": "橙色", "amarillo": "黄色",
+                        "dorado": "金色", "verde": "绿色", "azul": "蓝色", "azul_marino": "藏青色",
+                        "celeste": "天蓝色", "turquesa": "青绿色", "morado": "紫色",
+                        "marron": "棕色", "crema": "米白色"},
                verEnMercado="在转会市场中查看",
                clubTitulo="{n} 转会：引援、离队与传闻 | Mundo Fichaje",
                clubIntro="{n} 征战{liga}，成立于{fundacion}年，主场为{estadio}（可容纳{aforo}人），"
@@ -304,6 +443,18 @@ def ruta_noticia(idioma, id_noticia):
 
 def ruta_club(idioma, slug_club):
     return RAIZ / prefijo(idioma) / "club" / f"{slug_club}.html"
+
+
+SLUG_LIGA = {"LaLiga": "laliga", "Premier League": "premier-league",
+             "Serie A": "serie-a", "Bundesliga": "bundesliga", "Ligue 1": "ligue-1"}
+
+
+def url_clasificacion(idioma, liga):
+    return f"{BASE}/{prefijo(idioma)}clasificacion/{SLUG_LIGA[liga]}.html"
+
+
+def ruta_clasificacion(idioma, liga):
+    return RAIZ / prefijo(idioma) / "clasificacion" / f"{SLUG_LIGA[liga]}.html"
 
 
 def fecha_larga(iso, idioma):
@@ -404,11 +555,17 @@ class Clubes:
         return mejor[2] if mejor else None
 
     def movimientos_de(self, slug_club, movimientos):
+        # Noticias del equipo: origen/destino y menciones en titular/detalle
+        # («como» se excluye del texto libre: es palabra común en español).
         terminos = self.terminos[slug_club]
         desde = [m for m in movimientos if menciona_club(m["desde"], terminos)]
         hacia = [m for m in movimientos if menciona_club(m["hacia"], terminos)]
         noticias = [m for m in movimientos
-                    if menciona_club(m["desde"], terminos) or menciona_club(m["hacia"], terminos)]
+                    if menciona_club(m["desde"], terminos) or menciona_club(m["hacia"], terminos)
+                    or menciona_club((m.get("articulo") or {}).get("titular", ""),
+                                     [t for t in terminos if t != "como"])
+                    or menciona_club(m.get("detalle", ""),
+                                     [t for t in terminos if t != "como"])]
         lesionados = [m for m in noticias if normalizar(m["tipo"]) == "lesion"]
         return noticias, hacia, desde, lesionados
 
@@ -709,6 +866,172 @@ def lista_club(lista, idioma):
     return f'<ul class="club-lista">{items}</ul>'
 
 
+# data/equipos.json y data/clasificaciones.json (los carga main()).
+EQUIPOS = {}
+CLASIFICACIONES = {}
+
+
+def cargar_json_datos(nombre):
+    ruta = RAIZ / "data" / nombre
+    if not ruta.exists():
+        return {}
+    return json.loads(ruta.read_text(encoding="utf-8"))
+
+
+def nombre_color(u, codigo):
+    return u["colores"].get(codigo, codigo or "")
+
+
+def muestra_color(u, hexv, codigo):
+    return (f'<span class="muestra-color" style="background:{esc(hexv)}" '
+            f'title="{esc(nombre_color(u, codigo))}"></span>')
+
+
+def seccion_equipaciones(slug_club, idioma):
+    u = UI[idioma]
+    equipo = (EQUIPOS.get("equipos") or {}).get(slug_club) or {}
+    eqs = equipo.get("equipaciones") or {}
+    if not eqs:
+        return ""
+    nombres = {"primera": u["primeraEquipacion"], "segunda": u["segundaEquipacion"],
+               "tercera": u["terceraEquipacion"]}
+    tarjetas = []
+    for clave in ("primera", "segunda", "tercera"):
+        eq = eqs.get(clave)
+        if not eq:
+            if clave == "tercera":
+                tarjetas.append(f'<div class="equipacion equipacion-vacia"><h3>{esc(nombres[clave])}</h3>'
+                                f'<p>{esc(u["sinTercera"])}</p></div>')
+            continue
+        colores = eq.get("colores") or []
+        muestras = "".join(muestra_color(u, c["hex"], c["color"]) for c in colores)
+        nombres_colores = " / ".join(nombre_color(u, c["color"]) for c in colores)
+        piezas = [f'<li><span class="equipacion-camiseta">{esc(u["camiseta"])}: '
+                  f'{esc(nombres_colores)}</span></li>']
+        for etiqueta, pieza in ((u["pantalon"], eq.get("pantalon")),
+                                (u["medias"], eq.get("medias"))):
+            if pieza:
+                piezas.append(f'<li>{muestra_color(u, pieza["hex"], pieza["color"])}'
+                              f'<span>{esc(etiqueta)}: {esc(nombre_color(u, pieza["color"]))}</span></li>')
+        tarjetas.append(f'<div class="equipacion"><h3>{esc(nombres[clave])}</h3>'
+                        f'<div class="equipacion-muestras">{muestras}</div>'
+                        f'<ul class="equipacion-detalle">{"".join(piezas)}</ul></div>')
+    if not tarjetas:
+        return ""
+    return (f'<section class="club-seccion"><h2>{esc(u["equipaciones"])}</h2>'
+            f'<div class="equipaciones-rejilla">{"".join(tarjetas)}</div></section>')
+
+
+def seccion_lesionados(slug_club, idioma):
+    u = UI[idioma]
+    equipo = (EQUIPOS.get("equipos") or {}).get(slug_club) or {}
+    lista = equipo.get("lesionados") or []
+    if not lista:
+        return (f'<section class="club-seccion"><h2>{esc(u["lesionados"])}</h2>'
+                f'<p class="club-vacio">{esc(u["sinBajas"])}</p></section>')
+    items = []
+    for les in lista:
+        meta = []
+        if les.get("desde"):
+            meta.append(f'{esc(u["desdeFecha"])} {esc(fecha_larga(les["desde"], idioma))}')
+        if les.get("vuelta_estimada"):
+            meta.append(f'{esc(u["vueltaEstimada"])}: {esc(les["vuelta_estimada"])}')
+        if les.get("fuente"):
+            meta.append(f'<a href="{esc(les["url"])}" target="_blank" rel="noopener noreferrer">'
+                        f'{esc(les["fuente"])}</a>' if les.get("url") else esc(les["fuente"]))
+        lesion = f' — {esc(les["lesion"])}' if les.get("lesion") else ""
+        meta_html = (f'<span class="club-lista-meta">{" · ".join(meta)}</span>' if meta else "")
+        items.append(f'<li><strong>{esc(les["jugador"])}</strong>{lesion}{meta_html}</li>')
+    return (f'<section class="club-seccion"><h2>{esc(u["lesionados"])} ({len(lista)})</h2>'
+            f'<ul class="club-lista lesionados-lista">{"".join(items)}</ul></section>')
+
+
+def tabla_clasificacion(liga, idioma, slug_destacado=None):
+    u = UI[idioma]
+    datos = (CLASIFICACIONES.get("ligas") or {}).get(liga) or {}
+    filas_datos = datos.get("filas") or []
+    if not filas_datos:
+        return ""
+    cab = "".join(f'<th scope="col"{" class=\"tabla-equipo\"" if i == 1 else ""}>{esc(c)}</th>'
+                  for i, c in enumerate(u["tablaCabecera"]))
+    filas = []
+    for f in filas_datos:
+        zona = f' zona-{f["zona"]}' if f.get("zona") else ""
+        propio = " fila-propia" if f["slug"] == slug_destacado else ""
+        dg = f'+{f["dg"]}' if f["dg"] > 0 else str(f["dg"])
+        filas.append(
+            f'<tr class="fila-clasificacion{zona}{propio}"><td>{f["posicion"]}</td>'
+            f'<th scope="row" class="tabla-equipo"><a href="/{prefijo(idioma)}club/{f["slug"]}.html">'
+            f'{esc(f["nombre"])}</a></th><td>{f["pj"]}</td><td>{f["g"]}</td><td>{f["e"]}</td>'
+            f'<td>{f["p"]}</td><td>{f["gf"]}</td><td>{f["gc"]}</td><td>{dg}</td>'
+            f'<td class="tabla-puntos">{f["puntos"]}'
+            f'{"<sup title=\"" + esc(f["nota"]) + "\">*</sup>" if f.get("nota") else ""}</td></tr>')
+    zonas = []
+    for f in filas_datos:
+        if f.get("zona") and f["zona"] not in zonas:
+            zonas.append(f["zona"])
+    leyenda = "".join(f'<span class="leyenda-zona zona-{z}">{esc(u["zonas"].get(z, z))}</span>'
+                      for z in zonas)
+    return (f'<div class="tabla-clasificacion-caja"><table class="tabla-clasificacion">'
+            f'<thead><tr>{cab}</tr></thead><tbody>{"".join(filas)}</tbody></table></div>'
+            + (f'<p class="leyenda-clasificacion">{leyenda}</p>' if leyenda else ""))
+
+
+def fuente_clasificacion(liga, idioma):
+    u = UI[idioma]
+    datos = (CLASIFICACIONES.get("ligas") or {}).get(liga) or {}
+    partes = []
+    if datos.get("fuente"):
+        partes.append(f'{esc(u["fuente"])}: <a href="{esc(datos["url"])}" target="_blank" '
+                      f'rel="noopener noreferrer">{esc(datos["fuente"])}</a>'
+                      if datos.get("url") else f'{esc(u["fuente"])}: {esc(datos["fuente"])}')
+    if datos.get("actualizado"):
+        partes.append(esc(fecha_larga(datos["actualizado"], idioma)))
+    return " · ".join(partes)
+
+
+def seccion_clasificacion_club(slug_club, ficha, idioma):
+    u = UI[idioma]
+    liga = ficha.get("liga")
+    if not liga:
+        return ""
+    tabla = tabla_clasificacion(liga, idioma, slug_club)
+    if not tabla:
+        return ""
+    datos = CLASIFICACIONES["ligas"][liga]
+    fila = next((f for f in datos["filas"] if f["slug"] == slug_club), None)
+    posicion = (f'<p class="posicion-club">{esc(u["posicionClub"].format(n=fila["posicion"]))}'
+                f' · {fila["puntos"]} pts</p>' if fila else "")
+    return (f'<section class="club-seccion"><h2>{esc(u["clasificacionDe"].format(l=liga))}</h2>'
+            f'{posicion}{tabla}'
+            f'<p class="club-fuente"><a href="/{prefijo(idioma)}clasificacion/{SLUG_LIGA[liga]}.html">'
+            f'{esc(u["verClasificacion"])}</a> · {fuente_clasificacion(liga, idioma)}</p></section>')
+
+
+def pagina_clasificacion(liga, idioma):
+    u = UI[idioma]
+    urls = {i: url_clasificacion(i, liga) for i in IDIOMAS}
+    titulo = u["clasifTitulo"].format(l=liga)
+    descripcion = recortar(u["clasifDesc"].format(l=liga), 90 if idioma == "zh" else 160)
+    jsonld = {"@context": "https://schema.org", "@type": "SportsOrganization",
+              "name": liga, "url": urls[idioma], "sport": "Football"}
+    extra = (f'<script type="application/ld+json">'
+             f'{json.dumps(jsonld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}'
+             f'</script>\n')
+    cuerpo = f"""{hueco_banner(idioma, "slot-cabecera")}
+<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <span>{esc(liga)}</span> › <span aria-current="page">{esc(u["clasificacion"])}</span></nav>
+<a class="boton-volver boton-volver-enlace" href="/">{esc(u["volver"])}</a>
+<article class="ficha-club">
+<h1>{esc(u["clasificacionDe"].format(l=liga))}</h1>
+<p class="club-intro">{esc(u["clasifIntro"].format(l=liga))}</p>
+<section class="club-seccion">{tabla_clasificacion(liga, idioma)}
+<p class="club-fuente">{fuente_clasificacion(liga, idioma)}</p></section>
+</article>
+{hueco_banner(idioma, "slot-pie")}"""
+    return documento(idioma, titulo, descripcion, urls[idioma], urls, cuerpo,
+                     og_tipo="website", extra_head=extra)
+
+
 def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
     u = UI[idioma]
     urls = {i: url_club(i, slug_club) for i in IDIOMAS}
@@ -734,7 +1057,7 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
              (u["clubCiudad"], ficha.get("ciudad")), (u["clubPais"], pais or None)]
     datos_html = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>"
                          for k, v in filas if v not in (None, ""))
-    noticias, altas, bajas, lesionados = clubes.movimientos_de(slug_club, movimientos)
+    noticias, altas, bajas, _lesionados_mov = clubes.movimientos_de(slug_club, movimientos)
     jsonld = {
         "@context": "https://schema.org",
         "@type": "SportsTeam",
@@ -770,11 +1093,13 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
 <p class="club-intro">{esc(intro)}</p>
 <dl class="club-datos">{datos_html}</dl>
 {f'<p class="club-fuente"><a href="{esc(ficha["fuente"])}" target="_blank" rel="noopener noreferrer">{esc(u["datosFuente"])}</a></p>' if ficha.get("fuente") else ""}
+{seccion_equipaciones(slug_club, idioma)}
+{seccion_lesionados(slug_club, idioma)}
+{seccion_clasificacion_club(slug_club, ficha, idioma)}
 {seccion(u["noticiasClub"], noticias)}
 {hueco_nativo(idioma)}
 {seccion(u["altas"], altas)}
 {seccion(u["bajas"], bajas)}
-{seccion(u["lesionados"], lesionados)}
 </article>
 {hueco_banner(idioma, "slot-pie")}"""
     return documento(idioma, titulo, descripcion, urls[idioma], urls, cuerpo,
@@ -802,6 +1127,9 @@ def main():
     datos = json.loads((RAIZ / "data" / "movimientos.json").read_text(encoding="utf-8"))
     movimientos = sorted(datos["movimientos"], key=lambda m: m["fecha"], reverse=True)
     clubes = Clubes(cargar_js_json("clubes.js"), cargar_js_json("escudos.js"))
+    global EQUIPOS, CLASIFICACIONES
+    EQUIPOS = cargar_json_datos("equipos.json")
+    CLASIFICACIONES = cargar_json_datos("clasificaciones.json")
     actualizado = str(datos.get("actualizado", ""))[:10] or FECHA_FICHAS
 
     generados = set()
@@ -820,6 +1148,13 @@ def main():
             noticias, *_ = clubes.movimientos_de(slug_club, movimientos)
             lastmod = max([m["fecha"] for m in noticias], default=FECHA_FICHAS)
             urls_sitemap.append((url_club(idioma, slug_club), lastmod))
+        for liga in SLUG_LIGA:
+            if liga not in (CLASIFICACIONES.get("ligas") or {}):
+                continue
+            escribir(ruta_clasificacion(idioma, liga),
+                     pagina_clasificacion(liga, idioma), generados)
+            urls_sitemap.append((url_clasificacion(idioma, liga),
+                                 CLASIFICACIONES["ligas"][liga].get("actualizado") or actualizado))
 
     escribir(RAIZ / "logo.svg", LOGO_SVG, generados)
     escribir(RAIZ / "robots.txt",
@@ -841,6 +1176,9 @@ def main():
     for m in movimientos:
         enlaces.append(f'<li><a href="noticia/{m["id"]}.html">'
                        f'{esc(m["articulo"]["titular"])}</a></li>')
+    enlaces.append("</ul><h2>Clasificaciones</h2><ul>")
+    for liga, slug_liga in SLUG_LIGA.items():
+        enlaces.append(f'<li><a href="clasificacion/{slug_liga}.html">Clasificación {esc(liga)}</a></li>')
     enlaces.append("</ul><h2>Clubes</h2><ul>")
     for slug_club, ficha in clubes.fichas.items():
         enlaces.append(f'<li><a href="club/{slug_club}.html">{esc(ficha["nombre"])}</a></li>')
@@ -858,7 +1196,7 @@ def main():
     # Limpieza: páginas generadas de historias/clubes que ya no existen.
     borradas = 0
     for idioma in IDIOMAS:
-        for carpeta in ("noticia", "club"):
+        for carpeta in ("noticia", "club", "clasificacion"):
             directorio = RAIZ / prefijo(idioma) / carpeta
             if directorio.is_dir():
                 for archivo in directorio.glob("*.html"):
@@ -869,7 +1207,8 @@ def main():
     total_bytes = sum(p.stat().st_size for p in generados)
     print(f"Páginas generadas: {len(movimientos)} noticias x {len(IDIOMAS)} idiomas "
           f"= {len(movimientos) * len(IDIOMAS)}, {len(clubes.fichas)} clubes x {len(IDIOMAS)} "
-          f"= {len(clubes.fichas) * len(IDIOMAS)}, sitemap con {len(urls_sitemap)} URLs, "
+          f"= {len(clubes.fichas) * len(IDIOMAS)}, {len(SLUG_LIGA)} clasificaciones x {len(IDIOMAS)}, "
+          f"sitemap con {len(urls_sitemap)} URLs, "
           f"robots.txt y logo.svg. Total {len(generados)} archivos, "
           f"{total_bytes / 1024:.0f} KiB. Borradas obsoletas: {borradas}.")
     return 0

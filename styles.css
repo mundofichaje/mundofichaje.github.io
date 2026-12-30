@@ -471,11 +471,11 @@ a.escudo-btn{text-decoration:none}
 /* Mejoras Jose 2026-12-30: reloj, clasificación unida a cada liga, banda renovación */
 .cuenta-atras{font-variant-numeric:tabular-nums;max-width:94vw}
 .liga-celda{display:flex;flex-direction:column;min-width:0}
-.liga-celda .escudo-liga{flex:1;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.liga-celda .escudo-liga{flex:none;height:132px;border-bottom-left-radius:0;border-bottom-right-radius:0}
 .clasificacion-liga{display:block;text-align:center;background:#fff;border:1px solid var(--borde);border-top:none;border-radius:0 0 16px 16px;padding:7px 4px;font-size:.82rem;font-weight:900;text-transform:uppercase;letter-spacing:.8px;color:var(--texto);text-decoration:none;overflow-wrap:anywhere}
 .clasificacion-liga:hover{color:var(--rojo2);border-color:var(--rojo)}
 .clasificacion-liga-elegida{background:#fff;color:var(--texto);border:1px solid #cfd3db;border-radius:999px;padding:7px 14px;font-weight:700;font-size:.85rem;text-decoration:none;white-space:nowrap}
 .clasificacion-liga-elegida:hover{border-color:var(--rojo);color:var(--rojo2)}
 .banda-solo{justify-content:center;gap:14px}
 .banda-etiqueta{font-weight:900;text-transform:uppercase;letter-spacing:1.2px;font-size:.8rem;border:1px solid currentColor;border-radius:999px;padding:5px 12px;white-space:nowrap}
-@media (max-width:640px){.clasificacion-liga{font-size:.62rem;padding:6px 2px;border-radius:0 0 12px 12px;letter-spacing:.2px}.escudos-cabecera{flex-wrap:wrap}}
+@media (max-width:640px){.liga-celda .escudo-liga{height:94px}.clasificacion-liga{font-size:.62rem;padding:6px 2px;border-radius:0 0 12px 12px;letter-spacing:.2px}.escudos-cabecera{flex-wrap:wrap}}

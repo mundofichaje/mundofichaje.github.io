@@ -207,9 +207,11 @@ y parada al pintar el final. Fuera de ventana, cero peticiones.
   goles (de cabeza, de falta, de volea, de penalti y en propia puerta),
   penalti parado/fallado, amarillas, rojas (incluida segunda amarilla),
   cambios (con marca de lesión cuando la fuente lo indica), paradas por
-  lesión, descanso, segunda parte y final. **No vienen** en los eventos
-  estructurados las faltas ordinarias (solo se sabe si una amarilla fue
-  por falta fea), el VAR ni el penalti señalado antes de lanzarse: no se
+  lesión, descanso, segunda parte y final. Desde el 2026-12-30 también
+  entran, desde `commentary.play` estructurado (nunca su texto), las
+  **faltas ordinarias, manos, tiros a puerta/fuera/bloqueados y
+  córners** con frases nuestras en los 7 idiomas, deduplicados. **No
+  vienen** el VAR ni el penalti señalado antes de lanzarse: no se
   inventan. Las alineaciones salen cuando la fuente las publica,
   normalmente ~1 hora antes; antes de eso la ficha lo dice.
 - **Anotaciones por jugador** en titulares y suplentes, desde los mismos
@@ -272,3 +274,24 @@ enlaza ninguna URL estática nueva).
 - **Novedades de plantilla:** recuperados, vuelta a entrenar con el grupo, sanciones y convocatorias relevantes verificadas entran en el historial del equipo como entrada `tipo: "Plantilla"` (id propio, titular en 7 idiomas, `desde`=`hacia`=club, `url` de la fuente obligatoria). Las rondas las buscan también, no solo mercado.
 - **Voz propia profesional (obligatorio):** somos periodistas deportivos. Cada noticia se contrasta en varios periódicos/fuentes cuando existan, se registran internamente en los datos (`fuente`/`url` y, si hay varias, en el detalle de trabajo de la ronda) y se redacta la nuestra: **nunca** «según AS/Marca/Cadena SER» ni «basado en el artículo de…» en titular, entradilla ni cuerpo, en ningún idioma. Estado claro sin afirmar lo no confirmado (oficial = hecho; muy cerca/rumor = cautela en voz propia). Solo se atribuye en el cuerpo una declaración directa entrecomillada de protagonista o club. Al final del artículo queda un enlace discreto «Fuentes» por prudencia legal y credibilidad.
 - **Lesionados auditados:** revisión completa con fuentes; quien falta entra con parte/fuente y quien ya volvió sale. Fecha de revisión en `data/equipos.json`.
+
+## Jornada actual junto a la clasificación (2026-12-30 noche)
+
+Jose pidió, en la pantalla de cada liga junto a la clasificación, la
+jornada actual («Jornada 18») con todos sus resultados. Está en las
+páginas estáticas `/clasificacion/<liga>.html` (7 idiomas) y en la
+portada SPA al elegir una liga, con escudos, fecha/hora peninsular,
+resultado final, marcador en directo y próximos partidos.
+
+- ESPN no marca el número de jornada: se deriva de
+  `data/calendarios.json` como el bloque completo de 10/9 partidos sin
+  repetir equipo alrededor del próximo partido (o del último si acabó
+  hace menos de 36 h), con el menor span de fechas; el número es
+  partidos anteriores al bloque / partidos por jornada. Con aplazados
+  puede desviarse en casos raros; es la mejor derivación sin fuente.
+- Los marcadores se refrescan en el navegador cada 60 segundos desde
+  el scoreboard de ESPN solo si algún partido de la jornada está en
+  ventana (-90 min a +5 h), igual que el directo de ficha: sin
+  snapshots ni tarjetas. Al acabar, queda el resultado final.
+- Cada ronda ya refresca calendarios y regenera páginas, así que la
+  jornada estática se actualiza sola en cada ronda.

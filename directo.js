@@ -59,7 +59,8 @@
         reanuda: "Se reanuda el juego. A seguir.",
         descanso: "Descanso. {marcador} al llegar al vestuario.",
         segundaParte: "Arranca la segunda parte. {marcador}.",
-        final: "¡Final del partido! {marcador}."
+        final: "¡Final del partido! {marcador}.",
+        falta: "Falta de {jugador} ({equipo}).", mano: "Mano de {jugador} ({equipo}).", tiroPuerta: "¡Ocasión! {jugador} ({equipo}) prueba a puerta y obliga a intervenir al portero.", tiroFuera: "{jugador} ({equipo}) lo intenta y se le va fuera.", tiroBloqueado: "{jugador} ({equipo}) dispara y la defensa lo bloquea.", corner: "Córner para el {equipo}."
       } },
     en: { enDirecto: "LIVE", final: "FULL TIME", descanso: "HALF TIME",
       proximo: "Next match", alineaciones: "Line-ups",
@@ -92,7 +93,8 @@
         reanuda: "Play resumes.",
         descanso: "Half time. {marcador}.",
         segundaParte: "The second half is under way. {marcador}.",
-        final: "Full time! {marcador}."
+        final: "Full time! {marcador}.",
+        falta: "Foul by {jugador} ({equipo}).", mano: "Handball by {jugador} ({equipo}).", tiroPuerta: "Chance! {jugador} ({equipo}) tests the keeper.", tiroFuera: "{jugador} ({equipo}) tries his luck and puts it wide.", tiroBloqueado: "{jugador} ({equipo}) shoots and the defence blocks it.", corner: "Corner for {equipo}."
       } },
     fr: { enDirecto: "EN DIRECT", final: "TERMINÉ", descanso: "MI-TEMPS",
       proximo: "Prochain match", alineaciones: "Compositions",
@@ -125,7 +127,8 @@
         reanuda: "Le jeu reprend.",
         descanso: "Mi-temps. {marcador}.",
         segundaParte: "La seconde période commence. {marcador}.",
-        final: "Fin du match ! {marcador}."
+        final: "Fin du match ! {marcador}.",
+        falta: "Faute de {jugador} ({equipo}).", mano: "Main de {jugador} ({equipo}).", tiroPuerta: "Occasion ! {jugador} ({equipo}) oblige le gardien à s'employer.", tiroFuera: "{jugador} ({equipo}) tente sa chance, à côté.", tiroBloqueado: "{jugador} ({equipo}) frappe, la défense contre.", corner: "Corner pour {equipo}."
       } },
     de: { enDirecto: "LIVE", final: "ABPFIFF", descanso: "HALBZEIT",
       proximo: "Nächstes Spiel", alineaciones: "Aufstellungen",
@@ -158,7 +161,8 @@
         reanuda: "Es geht weiter.",
         descanso: "Halbzeit. {marcador}.",
         segundaParte: "Die zweite Halbzeit läuft. {marcador}.",
-        final: "Abpfiff! {marcador}."
+        final: "Abpfiff! {marcador}.",
+        falta: "Foul von {jugador} ({equipo}).", mano: "Handspiel von {jugador} ({equipo}).", tiroPuerta: "Chance! {jugador} ({equipo}) prüft den Torwart.", tiroFuera: "{jugador} ({equipo}) versucht es, vorbei.", tiroBloqueado: "{jugador} ({equipo}) schießt, die Abwehr blockt.", corner: "Ecke für {equipo}."
       } },
     ca: { enDirecto: "EN DIRECTE", final: "FINAL", descanso: "DESCANS",
       proximo: "Proper partit", alineaciones: "Alineacions",
@@ -191,7 +195,8 @@
         reanuda: "Es reprèn el joc.",
         descanso: "Descans. {marcador} en arribar al vestidor.",
         segundaParte: "Arrenca la segona part. {marcador}.",
-        final: "Final del partit! {marcador}."
+        final: "Final del partit! {marcador}.",
+        falta: "Falta de {jugador} ({equipo}).", mano: "Mà de {jugador} ({equipo}).", tiroPuerta: "Ocasió! {jugador} ({equipo}) prova a porta i obliga el porter.", tiroFuera: "{jugador} ({equipo}) ho intenta i se li va fora.", tiroBloqueado: "{jugador} ({equipo}) dispara i la defensa ho bloqueja.", corner: "Córner per al {equipo}."
       } },
     it: { enDirecto: "IN DIRETTA", final: "FINALE", descanso: "INTERVALLO",
       proximo: "Prossima partita", alineaciones: "Formazioni",
@@ -224,7 +229,8 @@
         reanuda: "Si riprende a giocare.",
         descanso: "Intervallo. {marcador}.",
         segundaParte: "Inizia il secondo tempo. {marcador}.",
-        final: "Fischio finale! {marcador}."
+        final: "Fischio finale! {marcador}.",
+        falta: "Fallo di {jugador} ({equipo}).", mano: "Mano di {jugador} ({equipo}).", tiroPuerta: "Occasione! {jugador} ({equipo}) impegna il portiere.", tiroFuera: "{jugador} ({equipo}) ci prova e manda fuori.", tiroBloqueado: "{jugador} ({equipo}) tira, la difesa mura.", corner: "Calcio d'angolo per il {equipo}."
       } },
     zh: { enDirecto: "直播中", final: "全场结束", descanso: "中场休息",
       proximo: "下一场比赛", alineaciones: "首发阵容",
@@ -257,7 +263,8 @@
         reanuda: "比赛恢复进行。",
         descanso: "中场休息，比分{marcador}。",
         segundaParte: "下半场开始，比分{marcador}。",
-        final: "全场结束！比分{marcador}。"
+        final: "全场结束！比分{marcador}。",
+        falta: "{jugador}（{equipo}）犯规。", mano: "{jugador}（{equipo}）手球。", tiroPuerta: "机会！{jugador}（{equipo}）射门考验门将。", tiroFuera: "{jugador}（{equipo}）尝试射门，偏出。", tiroBloqueado: "{jugador}（{equipo}）射门被防守封堵。", corner: "{equipo}获得角球。"
       } }
   };
 
@@ -422,6 +429,34 @@
                  golesLocal: 0, golesVisitante: 0 };
     var lineas = [];
     var anterior = "";
+    /* Jugadas estructuradas extra (commentary.play, nunca su texto):
+       faltas, manos, tiros y córners con frases nuestras (Jose
+       2026-12-30: faltas y mejores jugadas). El equipo viene por nombre
+       ESPN y se mapea al nuestro por los competidores de la cabecera. */
+    var nombrePorEspn = {};
+    (((resumen.header || {}).competitions || [])[0] || {}).competitors
+      .forEach(function (c) {
+        nombrePorEspn[c.team.displayName] =
+          c.homeAway === "home" ? ctx.local : ctx.visitante;
+      });
+    var extras = [];
+    (resumen.commentary || []).forEach(function (c) {
+      var jugada = c.play || {};
+      var tipoJ = (jugada.type && jugada.type.text) || "";
+      var claveJ = { "Foul": "falta", "Handball": "mano",
+        "Shot On Target": "tiroPuerta", "Shot Off Target": "tiroFuera",
+        "Shot Blocked": "tiroBloqueado", "Corner Awarded": "corner" }[tipoJ];
+      if (!claveJ) return;
+      var participante = ((jugada.participants || [])[0] || {}).athlete || {};
+      var equipoJ = nombrePorEspn[(jugada.team || {}).displayName] || "";
+      if (!equipoJ) return;
+      if (claveJ !== "corner" && !participante.displayName) return;
+      extras.push({ reloj: (jugada.clock && jugada.clock.value) || 0,
+        minuto: (jugada.clock && jugada.clock.displayValue) || "0'",
+        frase: rellenar(t.f[claveJ],
+          { jugador: participante.displayName || "", equipo: equipoJ }) });
+    });
+    var entradas = [];
     (resumen.keyEvents || []).forEach(function (e) {
       var frase = fraseEvento(e, ctx2, idioma);
       if (!frase) return;
@@ -430,8 +465,23 @@
       anterior = minuto + frase;
       var clase = e.scoringPlay ? " evento-gol"
         : /Card/.test((e.type && e.type.text) || "") ? " evento-tarjeta" : "";
-      lineas.push('<li class="evento' + clase + '"><span class="evento-minuto">' +
-        esc(minuto) + '</span><span class="evento-texto">' + esc(frase) +
+      entradas.push({ reloj: (e.type && e.type.text) === "End Regular Time"
+                        ? 1e9 : (e.clock && e.clock.value) || 0, minuto: minuto,
+                      frase: frase, clase: clase });
+    });
+    extras.forEach(function (x) {
+      entradas.push({ reloj: x.reloj, minuto: x.minuto, frase: x.frase, clase: "" });
+    });
+    entradas.sort(function (a, b) { return a.reloj - b.reloj; });
+    var vistas = {};
+    entradas = entradas.filter(function (x) {
+      var clave = x.minuto + "|" + x.frase;
+      if (vistas[clave]) return false;
+      vistas[clave] = 1; return true;
+    });
+    entradas.forEach(function (x) {
+      lineas.push('<li class="evento' + x.clase + '"><span class="evento-minuto">' +
+        esc(x.minuto) + '</span><span class="evento-texto">' + esc(x.frase) +
         "</span></li>");
     });
     if (!lineas.length) return '<p class="club-vacio">' + esc(t.sinEventos) + "</p>";
@@ -564,8 +614,81 @@
     });
   }
 
+  /* Marcadores de la jornada en la pantalla de liga (Jose 2026-12-30):
+     mismo principio, el navegador consulta ESPN cada 60 s solo si algún
+     partido de la jornada está en ventana (-90 min a +5 h). */
+  function iniciarJornada(seccion) {
+    if (seccion.dataset.mfJornadaActiva) return;
+    var filas = Array.prototype.slice.call(
+      seccion.querySelectorAll("[data-jornada-evento]"));
+    if (!filas.length) return;
+    var ahora = Date.now();
+    var enVentana = filas.some(function (f) {
+      var saque = new Date(f.dataset.jornadaFecha).getTime();
+      return ahora >= saque - VENTANA_ANTES && ahora <= saque + VENTANA_DESPUES;
+    });
+    if (!enVentana) return;
+    seccion.dataset.mfJornadaActiva = "1";
+    var idioma = seccion.dataset.idioma || document.documentElement.lang || "es";
+    var t = T[idioma] || T.es;
+    var codigo = seccion.dataset.codigo;
+    var terminado = false;
+    function refrescarJornada() {
+      if (terminado || document.hidden) return;
+      var fechas = {};
+      filas.forEach(function (f) { fechas[fechaET(f.dataset.jornadaFecha)] = 1; });
+      Promise.all(Object.keys(fechas).map(function (fecha) {
+        return pedirJson(BASE + "/" + codigo + "/scoreboard?dates=" + fecha)
+          .catch(function () { return { events: [] }; });
+      })).then(function (respuestas) {
+        var porId = {};
+        respuestas.forEach(function (sb) {
+          (sb.events || []).forEach(function (e) { porId[String(e.id)] = e; });
+        });
+        var quedan = false;
+        filas.forEach(function (f) {
+          var evento = porId[f.dataset.jornadaEvento];
+          if (!evento) return;
+          var comp = evento.competitions[0];
+          var estado = comp.status;
+          var fase = estado.type.state;
+          var goles = {};
+          comp.competitors.forEach(function (c) {
+            goles[c.homeAway] = c.score != null ? c.score : "0";
+          });
+          var marcadorEl = f.querySelector("[data-jornada-marcador]");
+          var estadoEl = f.querySelector("[data-jornada-estado]");
+          if (fase === "in") {
+            quedan = true;
+            if (marcadorEl) marcadorEl.textContent = goles.home + "-" + goles.away;
+            if (estadoEl) estadoEl.textContent = t.enDirecto + " " +
+              (estado.type.name === "STATUS_HALFTIME" ? t.descanso
+                : (estado.displayClock || ""));
+            f.classList.add("jornada-en-directo");
+          } else if (fase === "post") {
+            if (marcadorEl) marcadorEl.textContent = goles.home + "-" + goles.away;
+            if (estadoEl) estadoEl.textContent = t.final;
+            f.classList.remove("jornada-en-directo");
+          } else if (new Date(f.dataset.jornadaFecha).getTime() > Date.now()) {
+            quedan = true;
+          }
+        });
+        if (!quedan) terminado = true;
+      }).catch(function () { /* se conserva lo pintado */ });
+    }
+    refrescarJornada();
+    var temporizador = setInterval(function () {
+      if (terminado) { clearInterval(temporizador); return; }
+      refrescarJornada();
+    }, 60 * 1000);
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) refrescarJornada();
+    });
+  }
+
   function iniciar(raiz) {
     (raiz || document).querySelectorAll("[data-mf-directo]").forEach(iniciarSeccion);
+    (raiz || document).querySelectorAll("[data-mf-jornada]").forEach(iniciarJornada);
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function () { iniciar(document); });

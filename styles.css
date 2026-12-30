@@ -479,3 +479,6 @@ a.escudo-btn{text-decoration:none}
 .banda-solo{justify-content:center;gap:14px}
 .banda-etiqueta{font-weight:900;text-transform:uppercase;letter-spacing:1.2px;font-size:.8rem;border:1px solid currentColor;border-radius:999px;padding:5px 12px;white-space:nowrap}
 @media (max-width:640px){.liga-celda .escudo-liga{height:94px}.clasificacion-liga{font-size:.62rem;padding:6px 2px;border-radius:0 0 12px 12px;letter-spacing:.2px}.escudos-cabecera{flex-wrap:wrap}}
+.jornada-liga{max-width:1100px;margin:0 auto 18px;padding:0 16px}
+.seccion-jornada .jornada-estado{font-size:.8rem;font-weight:800;color:#d90400}
+.jornada-en-directo{border-left-color:#d90400;background:#fff5f5}

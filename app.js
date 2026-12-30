@@ -435,6 +435,7 @@ const I18N = {
 const I18N_EXTRA = {
   "es": {
     "directoTitulo": "Partido en directo",
+    "jornada": (n) => `Jornada ${n}`, "jornadaNota": "Todos los resultados de la jornada. Horas peninsulares. Marcadores en directo: ESPN, cada minuto.",
     "proximoPartido": "Próximo partido",
     "ultimoPartido": "Último partido",
     "directoNota": "Aquí aparecerán el marcador en directo (desde 0-0), la retransmisión minuto a minuto y las alineaciones con suplentes cuando se publiquen, normalmente una hora antes.",
@@ -447,6 +448,7 @@ const I18N_EXTRA = {
   },
   "en": {
     "directoTitulo": "Live match",
+    "jornada": (n) => `Matchday ${n}`, "jornadaNota": "All the matchday results. Spanish mainland times. Live scores: ESPN, every minute.",
     "proximoPartido": "Next match",
     "ultimoPartido": "Last match",
     "directoNota": "The live score (from 0-0), minute-by-minute commentary and line-ups with substitutes will appear here when published, usually an hour before kick-off.",
@@ -459,6 +461,7 @@ const I18N_EXTRA = {
   },
   "fr": {
     "directoTitulo": "Match en direct",
+    "jornada": (n) => `Journée ${n}`, "jornadaNota": "Tous les résultats de la journée. Heures de l'Espagne péninsulaire. Scores en direct : ESPN, chaque minute.",
     "proximoPartido": "Prochain match",
     "ultimoPartido": "Dernier match",
     "directoNota": "Le score en direct (dès 0-0), le commentaire minute par minute et les compositions avec remplaçants apparaîtront ici dès leur publication, en général une heure avant le match.",
@@ -471,6 +474,7 @@ const I18N_EXTRA = {
   },
   "de": {
     "directoTitulo": "Live-Spiel",
+    "jornada": (n) => `Spieltag ${n}`, "jornadaNota": "Alle Ergebnisse des Spieltags. Spanische Festlandzeit. Live-Ergebnisse: ESPN, jede Minute.",
     "proximoPartido": "Nächstes Spiel",
     "ultimoPartido": "Letztes Spiel",
     "directoNota": "Hier erscheinen der Live-Spielstand (ab 0-0), der Ticker Minute für Minute und die Aufstellungen mit Ersatzspielern, sobald sie veröffentlicht sind, meist eine Stunde vor Anpfiff.",
@@ -483,6 +487,7 @@ const I18N_EXTRA = {
   },
   "ca": {
     "directoTitulo": "Partit en directe",
+    "jornada": (n) => `Jornada ${n}`, "jornadaNota": "Tots els resultats de la jornada. Hores peninsulars. Marcadors en directe: ESPN, cada minut.",
     "proximoPartido": "Proper partit",
     "ultimoPartido": "Últim partit",
     "directoNota": "Aquí apareixeran el marcador en directe (des de 0-0), la retransmissió minut a minut i les alineacions amb suplents quan es publiquin, normalment una hora abans.",
@@ -495,6 +500,7 @@ const I18N_EXTRA = {
   },
   "it": {
     "directoTitulo": "Partita in diretta",
+    "jornada": (n) => `Giornata ${n}`, "jornadaNota": "Tutti i risultati della giornata. Orari della Spagna peninsulare. Punteggi in diretta: ESPN, ogni minuto.",
     "proximoPartido": "Prossima partita",
     "ultimoPartido": "Ultima partita",
     "directoNota": "Qui appariranno il punteggio in diretta (da 0-0), la diretta minuto per minuto e le formazioni con la panchina appena pubblicate, di solito un'ora prima.",
@@ -507,6 +513,7 @@ const I18N_EXTRA = {
   },
   "zh": {
     "directoTitulo": "比赛直播",
+    "jornada": (n) => `第${n}轮`, "jornadaNota": "本轮全部赛果，时间为西班牙本土时间。实时比分：ESPN，每分钟更新。",
     "proximoPartido": "下一场比赛",
     "ultimoPartido": "上一场比赛",
     "directoNota": "实时比分（从0-0开始）、逐分钟文字直播以及含替补的阵容公布后会出现在这里，通常在开球前一小时。",
@@ -962,6 +969,70 @@ function botonEscudo(e, esLiga) {
     <a class="clasificacion-liga" href="${esc(enlaceClasificacion(e.liga))}"
       aria-label="${esc(t().clasificacionDe(e.nombre))}">${esc(t().clasificacion)}</a></div>`;
 }
+/* Jornada actual de la liga elegida con todos sus resultados (Jose
+   2026-12-30): mismo bloque sin repetir equipo que generar_paginas.py;
+   directo.js refresca marcadores cada minuto en ventana de partido. */
+const CODIGO_LIGA_ESPN = { "LaLiga": "esp.1", "Premier League": "eng.1",
+  "Serie A": "ita.1", "Bundesliga": "ger.1", "Ligue 1": "fra.1" };
+function jornadaActual(liga) {
+  const partidos = ((datosCalendarios && datosCalendarios.partidos) || [])
+    .filter((p) => p.liga === liga).slice()
+    .sort((a, b) => a.fecha.localeCompare(b.fecha));
+  if (!partidos.length) return null;
+  const ahora = Date.now(), DIA = 24 * 3600 * 1000;
+  const equiposLiga = new Set();
+  partidos.forEach((p) => { equiposLiga.add(p.local); equiposLiga.add(p.visitante); });
+  const porJornada = Math.max(1, Math.floor(equiposLiga.size / 2));
+  const bloque = (ancla) => {
+    let mejor = null;
+    for (let ini = Math.max(0, ancla - porJornada + 1);
+         ini <= Math.min(ancla, partidos.length - porJornada); ini++) {
+      const segmento = partidos.slice(ini, ini + porJornada);
+      const equipos = segmento.flatMap((p) => [p.local, p.visitante]);
+      if (new Set(equipos).size !== equipos.length) continue;
+      const span = new Date(segmento[segmento.length - 1].fecha) - new Date(segmento[0].fecha);
+      if (!mejor || span < mejor[0]) mejor = [span, ini, ini + porJornada - 1];
+    }
+    return mejor ? [mejor[1], mejor[2]] : [ancla, ancla];
+  };
+  let ancla = partidos.findIndex((p) => new Date(p.fecha).getTime() > ahora - 5 * 3600 * 1000);
+  if (ancla < 0) ancla = partidos.length - 1;
+  let [ini, fin] = bloque(ancla);
+  if (new Date(partidos[ini].fecha) - ahora > 36 * 3600 * 1000 && ini > 0) {
+    const [ini2, fin2] = bloque(ini - 1);
+    if (ahora - new Date(partidos[fin2].fecha) < 36 * 3600 * 1000) { ini = ini2; fin = fin2; }
+  }
+  return { numero: Math.floor(ini / porJornada) + 1, partidos: partidos.slice(ini, fin + 1) };
+}
+function pintarJornada() {
+  const caja = $("jornadaLiga");
+  if (!caja) return;
+  const liga = $("filtroLiga").value;
+  const jornada = liga ? jornadaActual(liga) : null;
+  if (!jornada) { caja.hidden = true; caja.innerHTML = ""; return; }
+  const filas = jornada.partidos.map((partido) => {
+    const local = nombreCortoClub(partido.local), visitante = nombreCortoClub(partido.visitante);
+    const centro = partido.estado === "jugado"
+      ? `<b class="cal-marcador" data-jornada-marcador>${partido.goles_local}-${partido.goles_visitante}</b>`
+      : partido.estado === "aplazado" || partido.estado === "suspendido"
+        ? `<span class="cal-estado">${esc(t()[partido.estado])}</span>`
+        : `<b class="cal-marcador" data-jornada-marcador>-</b>`;
+    return `<li class="cal-partido jornada-partido" data-jornada-evento="${esc(partido.id)}" data-jornada-fecha="${esc(partido.fecha)}">
+      <time datetime="${esc(partido.fecha)}">${esc(fechaHoraPartido(partido.fecha))}</time>
+      <span class="cal-equipos"><a href="${esc(enlaceClub(partido.local))}">${escudoMini(local)}${esc(local)}</a>
+      ${centro}
+      <a href="${esc(enlaceClub(partido.visitante))}">${escudoMini(visitante)}${esc(visitante)}</a>
+      <span class="jornada-estado" data-jornada-estado></span></span></li>`;
+  }).join("");
+  caja.innerHTML = `<section class="club-seccion seccion-jornada" data-mf-jornada
+      data-codigo="${esc(CODIGO_LIGA_ESPN[liga] || "")}" data-idioma="${idioma}">
+    <h2>${esc(t().jornada(jornada.numero))} · ${esc(liga)}</h2>
+    <ol class="calendario-lista jornada-lista">${filas}</ol>
+    <p class="club-fuente">${esc(t().jornadaNota)} <a href="${esc(enlaceClasificacion(liga))}">${esc(t().clasificacionDe(liga))}</a></p>
+  </section>`;
+  caja.hidden = false;
+  if (window.MFDirecto) window.MFDirecto.iniciar(caja);
+}
 function pintarEscudos() {
   const datos = window.ESCUDOS || { ligas: [], equipos: {} };
   const liga = $("filtroLiga").value;
@@ -1013,6 +1084,7 @@ function pintarEscudos() {
     }
   }
   marcarEscudoActivo();
+  pintarJornada();
 }
 function marcarEscudoActivo() {
   const q = $("buscador").value.trim().toLowerCase();

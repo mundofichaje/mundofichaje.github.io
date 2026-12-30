@@ -1,11 +1,16 @@
 /* Escudos de ligas y equipos 2026-27 (LaLiga, Premier League, Serie A,
-   Bundesliga y Ligue 1), obtenidos de la ficha (infobox) de cada club/liga
-   en Wikipedia vía API; las imágenes se sirven desde upload.wikimedia.org /
-   thumb.wikimedia.org. Uso exclusivamente identificativo y editorial: los
-   escudos pertenecen a sus clubes y ligas, sin afiliación con Mundo Fichaje.
-   Si una imagen no carga, app.js muestra un círculo con iniciales y colores
-   del club (campos iniciales/color1/color2). "buscar" es el nombre del club
-   tal como aparece en data/movimientos.json, para filtrar al hacer clic.
+   Bundesliga y Ligue 1) y de clubes externos que aparecen en las noticias
+   (clave "externos": Corinthians, Trabzonspor, Benfica…), obtenidos de la
+   ficha (infobox) de cada club/liga en Wikipedia; las imágenes se sirven
+   desde thumb.wikimedia.org. Uso exclusivamente identificativo y
+   editorial: los escudos pertenecen a sus clubes y ligas, sin afiliación
+   con Mundo Fichaje (aviso en el pie). El equipo se representa con su
+   escudo en tarjetas, artículos, clasificación, calendario, directo,
+   historial y relacionadas; si una imagen no carga o el club no está
+   aquí, se muestra un círculo con iniciales y colores del club (campos
+   iniciales/color1/color2). "buscar" es el nombre del club tal como
+   aparece en data/movimientos.json y "alias" recoge variantes (p. ej.
+   Estrasburgo = RC Strasbourg) para encontrar su escudo.
    Temporada 2026-27: actualizar la lista de equipos al cambiar la temporada. */
 window.ESCUDOS = {
  "ligas": [
@@ -246,7 +251,10 @@ window.ESCUDOS = {
     "iniciales": "BOU",
     "color1": "#da291c",
     "color2": "#111111",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Bournemouth"
+    ]
    },
    {
     "nombre": "Arsenal",
@@ -282,7 +290,10 @@ window.ESCUDOS = {
     "iniciales": "BHA",
     "color1": "#0057b8",
     "color2": "#ffffff",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Brighton"
+    ]
    },
    {
     "nombre": "Chelsea",
@@ -300,7 +311,10 @@ window.ESCUDOS = {
     "iniciales": "COV",
     "color1": "#6cabdd",
     "color2": "#ffffff",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Coventry"
+    ]
    },
    {
     "nombre": "Crystal Palace",
@@ -336,7 +350,10 @@ window.ESCUDOS = {
     "iniciales": "HUL",
     "color1": "#f5a12d",
     "color2": "#111111",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Hull"
+    ]
    },
    {
     "nombre": "Ipswich Town",
@@ -345,7 +362,10 @@ window.ESCUDOS = {
     "iniciales": "IPS",
     "color1": "#0057a8",
     "color2": "#ffffff",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Ipswich"
+    ]
    },
    {
     "nombre": "Leeds United",
@@ -354,7 +374,10 @@ window.ESCUDOS = {
     "iniciales": "LEE",
     "color1": "#ffffff",
     "color2": "#ffcd00",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Leeds"
+    ]
    },
    {
     "nombre": "Liverpool",
@@ -390,7 +413,10 @@ window.ESCUDOS = {
     "iniciales": "NEW",
     "color1": "#111111",
     "color2": "#ffffff",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Newcastle"
+    ]
    },
    {
     "nombre": "Nottingham Forest",
@@ -417,7 +443,10 @@ window.ESCUDOS = {
     "iniciales": "TOT",
     "color1": "#ffffff",
     "color2": "#132257",
-    "liga": "Premier League"
+    "liga": "Premier League",
+    "alias": [
+     "Tottenham"
+    ]
    }
   ],
   "Serie A": [
@@ -437,7 +466,10 @@ window.ESCUDOS = {
     "iniciales": "BOL",
     "color1": "#a21c26",
     "color2": "#1b2a6b",
-    "liga": "Serie A"
+    "liga": "Serie A",
+    "alias": [
+     "Bolonia"
+    ]
    },
    {
     "nombre": "Cagliari",
@@ -491,7 +523,11 @@ window.ESCUDOS = {
     "iniciales": "INT",
     "color1": "#0068a8",
     "color2": "#111111",
-    "liga": "Serie A"
+    "liga": "Serie A",
+    "alias": [
+     "Inter de Milán",
+     "Internazionale"
+    ]
    },
    {
     "nombre": "Juventus",
@@ -527,7 +563,10 @@ window.ESCUDOS = {
     "iniciales": "MIL",
     "color1": "#fb090b",
     "color2": "#111111",
-    "liga": "Serie A"
+    "liga": "Serie A",
+    "alias": [
+     "Milan"
+    ]
    },
    {
     "nombre": "Monza",
@@ -563,7 +602,10 @@ window.ESCUDOS = {
     "iniciales": "ROM",
     "color1": "#8e1f2f",
     "color2": "#f0bc42",
-    "liga": "Serie A"
+    "liga": "Serie A",
+    "alias": [
+     "AS Roma"
+    ]
    },
    {
     "nombre": "Sassuolo",
@@ -610,7 +652,10 @@ window.ESCUDOS = {
     "iniciales": "FCA",
     "color1": "#ba3733",
     "color2": "#46714d",
-    "liga": "Bundesliga"
+    "liga": "Bundesliga",
+    "alias": [
+     "Augsburgo"
+    ]
    },
    {
     "nombre": "Bayer Leverkusen",
@@ -628,7 +673,10 @@ window.ESCUDOS = {
     "iniciales": "BAY",
     "color1": "#dc052d",
     "color2": "#ffffff",
-    "liga": "Bundesliga"
+    "liga": "Bundesliga",
+    "alias": [
+     "Bayern Múnich"
+    ]
    },
    {
     "nombre": "Borussia Dortmund",
@@ -655,7 +703,10 @@ window.ESCUDOS = {
     "iniciales": "SCF",
     "color1": "#e2001a",
     "color2": "#ffffff",
-    "liga": "Bundesliga"
+    "liga": "Bundesliga",
+    "alias": [
+     "Friburgo"
+    ]
    },
    {
     "nombre": "Hamburger SV",
@@ -664,7 +715,10 @@ window.ESCUDOS = {
     "iniciales": "HSV",
     "color1": "#0057a8",
     "color2": "#ffffff",
-    "liga": "Bundesliga"
+    "liga": "Bundesliga",
+    "alias": [
+     "Hamburgo"
+    ]
    },
    {
     "nombre": "TSG Hoffenheim",
@@ -682,7 +736,10 @@ window.ESCUDOS = {
     "iniciales": "KOE",
     "color1": "#ed1c24",
     "color2": "#ffffff",
-    "liga": "Bundesliga"
+    "liga": "Bundesliga",
+    "alias": [
+     "Colonia"
+    ]
    },
    {
     "nombre": "RB Leipzig",
@@ -709,7 +766,10 @@ window.ESCUDOS = {
     "iniciales": "BMG",
     "color1": "#111111",
     "color2": "#009444",
-    "liga": "Bundesliga"
+    "liga": "Bundesliga",
+    "alias": [
+     "Gladbach"
+    ]
    },
    {
     "nombre": "SC Paderborn",
@@ -745,7 +805,10 @@ window.ESCUDOS = {
     "iniciales": "VFB",
     "color1": "#ffffff",
     "color2": "#e2001a",
-    "liga": "Bundesliga"
+    "liga": "Bundesliga",
+    "alias": [
+     "Stuttgart"
+    ]
    },
    {
     "nombre": "1. FC Union Berlin",
@@ -792,7 +855,10 @@ window.ESCUDOS = {
     "iniciales": "BRE",
     "color1": "#e2001a",
     "color2": "#ffffff",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Brest"
+    ]
    },
    {
     "nombre": "Le Havre AC",
@@ -810,7 +876,10 @@ window.ESCUDOS = {
     "iniciales": "LEM",
     "color1": "#e2001a",
     "color2": "#ffe600",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Le Mans"
+    ]
    },
    {
     "nombre": "RC Lens",
@@ -819,7 +888,10 @@ window.ESCUDOS = {
     "iniciales": "RCL",
     "color1": "#ffe600",
     "color2": "#e2001a",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Lens"
+    ]
    },
    {
     "nombre": "LOSC Lille",
@@ -828,7 +900,10 @@ window.ESCUDOS = {
     "iniciales": "LOSC",
     "color1": "#e01e13",
     "color2": "#002b5c",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Lille"
+    ]
    },
    {
     "nombre": "FC Lorient",
@@ -846,7 +921,11 @@ window.ESCUDOS = {
     "iniciales": "OL",
     "color1": "#ffffff",
     "color2": "#da0012",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Lyon",
+     "Olympique de Lyon"
+    ]
    },
    {
     "nombre": "Olympique de Marseille",
@@ -855,7 +934,11 @@ window.ESCUDOS = {
     "iniciales": "OM",
     "color1": "#ffffff",
     "color2": "#2faee0",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Marsella",
+     "Marseille"
+    ]
    },
    {
     "nombre": "AS Monaco",
@@ -864,7 +947,10 @@ window.ESCUDOS = {
     "iniciales": "ASM",
     "color1": "#e63312",
     "color2": "#ffffff",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Mónaco"
+    ]
    },
    {
     "nombre": "OGC Nice",
@@ -873,7 +959,10 @@ window.ESCUDOS = {
     "iniciales": "OGCN",
     "color1": "#e2001a",
     "color2": "#111111",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Niza"
+    ]
    },
    {
     "nombre": "Paris FC",
@@ -900,7 +989,10 @@ window.ESCUDOS = {
     "iniciales": "REN",
     "color1": "#e2001a",
     "color2": "#111111",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Rennes"
+    ]
    },
    {
     "nombre": "RC Strasbourg",
@@ -909,7 +1001,10 @@ window.ESCUDOS = {
     "iniciales": "RCS",
     "color1": "#009fe3",
     "color2": "#ffffff",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Estrasburgo"
+    ]
    },
    {
     "nombre": "Toulouse FC",
@@ -918,7 +1013,10 @@ window.ESCUDOS = {
     "iniciales": "TFC",
     "color1": "#6f2c91",
     "color2": "#ffffff",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Toulouse"
+    ]
    },
    {
     "nombre": "ESTAC Troyes",
@@ -927,8 +1025,240 @@ window.ESCUDOS = {
     "iniciales": "ESTAC",
     "color1": "#0057a8",
     "color2": "#ffffff",
-    "liga": "Ligue 1"
+    "liga": "Ligue 1",
+    "alias": [
+     "Troyes"
+    ]
    }
   ]
- }
+ },
+ "externos": [
+  {
+   "nombre": "Corinthians",
+   "buscar": "Corinthians",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5a/Sport_Club_Corinthians_Paulista_crest.svg/250px-Sport_Club_Corinthians_Paulista_crest.svg.png",
+   "iniciales": "COR",
+   "color1": "#111111",
+   "color2": "#ffffff",
+   "liga": ""
+  },
+  {
+   "nombre": "Trabzonspor",
+   "buscar": "Trabzonspor",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/de/Trabzonspor_Amblem.svg/250px-Trabzonspor_Amblem.svg.png",
+   "iniciales": "TRA",
+   "color1": "#6f1423",
+   "color2": "#4db8e8",
+   "liga": ""
+  },
+  {
+   "nombre": "Benfica",
+   "buscar": "Benfica",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a2/SL_Benfica_logo.svg/250px-SL_Benfica_logo.svg.png",
+   "iniciales": "BEN",
+   "color1": "#e30613",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "SL Benfica"
+   ]
+  },
+  {
+   "nombre": "Fenerbahçe",
+   "buscar": "Fenerbahçe",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/39/Fenerbah%C3%A7e.svg/250px-Fenerbah%C3%A7e.svg.png",
+   "iniciales": "FEN",
+   "color1": "#ffed00",
+   "color2": "#002d72",
+   "liga": ""
+  },
+  {
+   "nombre": "Oporto",
+   "buscar": "Oporto",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f1/FC_Porto.svg/250px-FC_Porto.svg.png",
+   "iniciales": "POR",
+   "color1": "#00428c",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "FC Porto",
+    "Porto"
+   ]
+  },
+  {
+   "nombre": "Sporting CP",
+   "buscar": "Sporting CP",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/97/Sporting_Clube_de_Portugal_logo_%282026%29.svg/250px-Sporting_Clube_de_Portugal_logo_%282026%29.svg.png",
+   "iniciales": "SCP",
+   "color1": "#008057",
+   "color2": "#ffffff",
+   "liga": ""
+  },
+  {
+   "nombre": "PSV Eindhoven",
+   "buscar": "PSV Eindhoven",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/05/PSV_Eindhoven.svg/250px-PSV_Eindhoven.svg.png",
+   "iniciales": "PSV",
+   "color1": "#ed1c24",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "PSV"
+   ]
+  },
+  {
+   "nombre": "Al Hilal",
+   "buscar": "Al Hilal",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Al_Hilal_SFC_Logo.svg/250px-Al_Hilal_SFC_Logo.svg.png",
+   "iniciales": "HIL",
+   "color1": "#1c4fd6",
+   "color2": "#ffffff",
+   "liga": ""
+  },
+  {
+   "nombre": "River Plate",
+   "buscar": "River Plate",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg/250px-Club_Atl%C3%A9tico_River_Plate_logo.svg.png",
+   "iniciales": "RIV",
+   "color1": "#ffffff",
+   "color2": "#e30613",
+   "liga": ""
+  },
+  {
+   "nombre": "Real Oviedo",
+   "buscar": "Real Oviedo",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Real_Oviedo_logo.svg/250px-Real_Oviedo_logo.svg.png",
+   "iniciales": "OVI",
+   "color1": "#0057a8",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "Oviedo"
+   ]
+  },
+  {
+   "nombre": "Eldense",
+   "buscar": "Eldense",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/37/CD_Eldense_logo.svg/250px-CD_Eldense_logo.svg.png",
+   "iniciales": "ELD",
+   "color1": "#0057a8",
+   "color2": "#a50044",
+   "liga": "",
+   "alias": [
+    "CD Eldense"
+   ]
+  },
+  {
+   "nombre": "Hertha BSC",
+   "buscar": "Hertha BSC",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hertha_BSC_Logo_2012.svg/250px-Hertha_BSC_Logo_2012.svg.png",
+   "iniciales": "HER",
+   "color1": "#0057a8",
+   "color2": "#ffffff",
+   "liga": ""
+  },
+  {
+   "nombre": "Saint-Étienne",
+   "buscar": "Saint-Étienne",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/AS_Saint-%C3%89tienne_logo.svg/250px-AS_Saint-%C3%89tienne_logo.svg.png",
+   "iniciales": "ASSE",
+   "color1": "#009444",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "AS Saint-Étienne"
+   ]
+  },
+  {
+   "nombre": "Stade de Reims",
+   "buscar": "Stade de Reims",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Stade_de_Reims_logo.svg/250px-Stade_de_Reims_logo.svg.png",
+   "iniciales": "REI",
+   "color1": "#e2001a",
+   "color2": "#ffffff",
+   "liga": ""
+  },
+  {
+   "nombre": "Eibar",
+   "buscar": "Eibar",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/SD_Eibar_logo_2016.svg/250px-SD_Eibar_logo_2016.svg.png",
+   "iniciales": "EIB",
+   "color1": "#0057a8",
+   "color2": "#a50044",
+   "liga": "",
+   "alias": [
+    "SD Eibar"
+   ]
+  },
+  {
+   "nombre": "Córdoba",
+   "buscar": "Córdoba",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/96/C%C3%B3rdoba_CF_logo.svg/250px-C%C3%B3rdoba_CF_logo.svg.png",
+   "iniciales": "COR",
+   "color1": "#007a3d",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "Córdoba CF"
+   ]
+  },
+  {
+   "nombre": "Cambuur",
+   "buscar": "Cambuur",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/SC_Cambuur_logo.svg/250px-SC_Cambuur_logo.svg.png",
+   "iniciales": "CAM",
+   "color1": "#ffd200",
+   "color2": "#0057a8",
+   "liga": "",
+   "alias": [
+    "SC Cambuur"
+   ]
+  },
+  {
+   "nombre": "Dinamo de Moscú",
+   "buscar": "Dinamo de Moscú",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Dynamo_Moscow_logo.svg/250px-Dynamo_Moscow_logo.svg.png",
+   "iniciales": "DIN",
+   "color1": "#0057a8",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "Dynamo Moscow",
+    "Dinamo Moscú"
+   ]
+  },
+  {
+   "nombre": "Krasnodar",
+   "buscar": "Krasnodar",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/FC_Krasnodar_logo.svg/250px-FC_Krasnodar_logo.svg.png",
+   "iniciales": "KRA",
+   "color1": "#111111",
+   "color2": "#007a3d",
+   "liga": "",
+   "alias": [
+    "FC Krasnodar"
+   ]
+  },
+  {
+   "nombre": "Burnley",
+   "buscar": "Burnley",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/Burnley_FC_Logo.svg/250px-Burnley_FC_Logo.svg.png",
+   "iniciales": "BUR",
+   "color1": "#6c1d45",
+   "color2": "#99d6ea",
+   "liga": ""
+  },
+  {
+   "nombre": "West Ham",
+   "buscar": "West Ham",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c2/West_Ham_United_FC_logo.svg/250px-West_Ham_United_FC_logo.svg.png",
+   "iniciales": "WHU",
+   "color1": "#7a263a",
+   "color2": "#1bb1e7",
+   "liga": "",
+   "alias": [
+    "West Ham United"
+   ]
+  }
+ ]
 };

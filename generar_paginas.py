@@ -591,16 +591,26 @@ class Clubes:
     def __init__(self, fichas, escudos):
         self.fichas = fichas
         self.escudo_por_slug = {}
-        for lista in (escudos.get("equipos") or {}).values():
+        self.escudo_por_nombre = {}
+        listas = list((escudos.get("equipos") or {}).values()) + [escudos.get("externos") or [], escudos.get("ligas") or []]
+        for lista in listas:
             for e in lista:
-                self.escudo_por_slug[slug(e["nombre"])] = e
+                self.escudo_por_slug.setdefault(slug(e["nombre"]), e)
                 self.escudo_por_slug.setdefault(slug(e["buscar"]), e)
+                for clave in [e["nombre"], e["buscar"], *(e.get("alias") or [])]:
+                    if clave:
+                        self.escudo_por_nombre[normalizar(clave)] = e
         self.terminos = {}
         for s, f in fichas.items():
             e = self.escudo_de(s, f)
             nombres = [f.get("buscar"), f.get("nombre"),
                        e and e.get("buscar"), e and e.get("nombre")]
             self.terminos[s] = sorted({normalizar(n) for n in nombres if n and len(normalizar(n)) >= 3})
+
+    def escudo_por_texto(self, nombre):
+        """Escudo por nombre tal como aparece en los datos (incl. alias y
+        clubes externos como Corinthians o Trabzonspor)."""
+        return self.escudo_por_nombre.get(normalizar(nombre))
 
     def escudo_de(self, slug_club, ficha=None):
         if slug_club in self.escudo_por_slug:
@@ -789,15 +799,51 @@ PALETA = [("#334155", "#94a3b8"), ("#7c2d12", "#fb923c"), ("#14532d", "#4ade80")
           ("#991b1b", "#f87171"), ("#0f766e", "#2dd4bf")]
 
 
-def circulo(nombre):
+def circulo(nombre, clubes=None, mini=False):
+    """Escudo real del equipo (Jose, 2026-12-30); el círculo con iniciales
+    y colores queda detrás como fallback si la imagen no carga o el club
+    no tiene escudo en escudos.js (p. ej. «Destino por concretar»)."""
+    escudo = clubes.escudo_por_texto(nombre) if clubes else None
     limpio = re.sub(r"^(Real|Club|Deportivo|Atlético|Athletic)\s+", "", nombre, flags=re.I)
-    ini = "".join(p[0] for p in limpio.split()[:3]).upper() or "?"
-    h = 0
-    for ch in nombre:
-        h = (h * 31 + ord(ch)) % 997
-    c1, c2 = PALETA[h % len(PALETA)]
-    return (f'<span class="circulo-club" style="background:linear-gradient(135deg,{c1} 58%,{c2} 58%);'
-            f'color:#ffffff" title="{esc(nombre)}" aria-hidden="true"><span>{esc(ini)}</span></span>')
+    ini = (escudo or {}).get("iniciales") or "".join(p[0] for p in limpio.split()[:3]).upper() or "?"
+    if escudo:
+        c1, c2 = escudo.get("color1") or "#334155", escudo.get("color2") or "#94a3b8"
+    else:
+        h = 0
+        for ch in nombre:
+            h = (h * 31 + ord(ch)) % 997
+        c1, c2 = PALETA[h % len(PALETA)]
+    inicial = (f'<span class="escudo-club-iniciales" '
+               f'style="background:linear-gradient(135deg,{c1} 58%,{c2} 58%);color:#ffffff" '
+               f'aria-hidden="true"><span>{esc(ini)}</span></span>')
+    if not escudo:
+        return (f'<span class="circulo-club{" circulo-mini" if mini else ""}" '
+                f'title="{esc(nombre)}">{inicial}</span>')
+    return (f'<span class="escudo-club{" escudo-club-mini" if mini else ""}" title="{esc(nombre)}">'
+            f'{inicial}<img class="escudo-club-img" src="{esc(escudo["escudo"])}" '
+            f'alt="{esc(nombre)}" loading="lazy" referrerpolicy="no-referrer" '
+            f'onerror="this.remove()"></span>')
+
+
+def escudo_mini(nombre, clubes):
+    """Escudo pequeño junto al nombre (clasificación, calendario, listas)."""
+    escudo = clubes.escudo_por_texto(nombre) if clubes else None
+    if not escudo:
+        return ""
+    return (f'<span class="escudo-mini" title="{esc(nombre)}">'
+            f'<img src="{esc(escudo["escudo"])}" alt="{esc(nombre)}" loading="lazy" '
+            f'referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>')
+
+
+def ruta_mini(desde, hacia, clubes):
+    def lado(texto):
+        limpio = re.sub(r"\(([^)]+)\)", "", str(texto)).strip()
+        partes = [p.strip() for p in re.split(r"\s*,\s*|\s+o\s+", limpio) if p.strip()]
+        return "".join(escudo_mini(p, clubes) for p in partes)
+    if not (lado(desde) or lado(hacia)):
+        return ""
+    return (f'<span class="ruta-mini">{lado(desde)}'
+            f'<span aria-hidden="true">→</span>{lado(hacia)}</span>')
 
 
 def lado_ruta(texto, clase, idioma, clubes):
@@ -807,7 +853,7 @@ def lado_ruta(texto, clase, idioma, clubes):
     if m_nota:
         nota = m_nota.group(1)
     partes = [p.strip() for p in re.split(r"\s*,\s*|\s+o\s+", limpio) if p.strip()] or [limpio]
-    circulos = "".join(circulo(p) for p in partes)
+    circulos = "".join(circulo(p, clubes, mini=len(partes) > 1) for p in partes)
     nombres = []
     for p in partes:
         slug_club = clubes.buscar_en_texto(p)
@@ -838,7 +884,7 @@ def fila_etiquetas(m, idioma):
             f'<time class="fecha-articulo" datetime="{esc(m["fecha"])}">{esc(fecha_larga(m["fecha"], idioma))}</time></div>')
 
 
-def relacionadas(m, idioma, movimientos):
+def relacionadas(m, idioma, movimientos, clubes):
     u = UI[idioma]
     clubes_m = {normalizar(m["desde"]), normalizar(m["hacia"])}
     candidatas = [x for x in movimientos if x["id"] != m["id"] and (
@@ -852,7 +898,7 @@ def relacionadas(m, idioma, movimientos):
         f'{esc(articulo_de(x, idioma)["titular"])}</a>'
         f'<span class="club-lista-meta"><span class="etiqueta {clase_estado(x["estado"])}">'
         f'{esc(u["estados"].get(x["estado"], x["estado"]))}</span> '
-        f'{esc(u["deA"].format(a=x["desde"], b=x["hacia"]))} · '
+        f'{ruta_mini(x["desde"], x["hacia"], clubes)}{esc(u["deA"].format(a=x["desde"], b=x["hacia"]))} · '
         f'<time datetime="{esc(x["fecha"])}">{esc(fecha_larga(x["fecha"], idioma))}</time></span></li>'
         for x in candidatas[:4])
     return (f'<section class="relacionadas"><h2>{esc(u["relacionadas"])}</h2>'
@@ -914,14 +960,14 @@ def pagina_noticia(m, idioma, movimientos, clubes):
 <div class="cuerpo-articulo">{cuerpo_html}</div>
 <p class="fuente fuente-articulo">{esc(u["fuente"])}: {esc(m["fuente"])} · <a href="{esc(m["url"])}" target="_blank" rel="noopener noreferrer">{esc(u["leerNoticia"])} ↗</a></p>
 </article>
-{relacionadas(m, idioma, movimientos)}
+{relacionadas(m, idioma, movimientos, clubes)}
 {hueco_banner(idioma, "slot-pie")}"""
     return documento(idioma, f"{titular} | Mundo Fichaje", descripcion, urls[idioma],
                      urls, cuerpo, og_tipo="article", imagen=imagenes[0],
                      imagen_alt=alt, extra_head=extra)
 
 
-def lista_club(lista, idioma):
+def lista_club(lista, idioma, clubes):
     u = UI[idioma]
     if not lista:
         return f'<p class="club-vacio">{esc(u["sinMovimientosClub"])}</p>'
@@ -930,7 +976,7 @@ def lista_club(lista, idioma):
         f'{esc(articulo_de(m, idioma)["titular"])}</a>'
         f'<span class="club-lista-meta"><span class="etiqueta {clase_estado(m["estado"])}">'
         f'{esc(u["estados"].get(m["estado"], m["estado"]))}</span> '
-        f'{esc(u["deA"].format(a=m["desde"], b=m["hacia"]))} · '
+        f'{ruta_mini(m["desde"], m["hacia"], clubes)}{esc(u["deA"].format(a=m["desde"], b=m["hacia"]))} · '
         f'<time datetime="{esc(m["fecha"])}">{esc(fecha_larga(m["fecha"], idioma))}</time></span></li>'
         for m in lista)
     return f'<ul class="club-lista">{items}</ul>'
@@ -1019,7 +1065,7 @@ def seccion_lesionados(slug_club, idioma):
             f'<ul class="club-lista lesionados-lista">{"".join(items)}</ul></section>')
 
 
-def tabla_clasificacion(liga, idioma, slug_destacado=None):
+def tabla_clasificacion(liga, idioma, slug_destacado=None, clubes=None):
     u = UI[idioma]
     datos = (CLASIFICACIONES.get("ligas") or {}).get(liga) or {}
     filas_datos = datos.get("filas") or []
@@ -1035,7 +1081,7 @@ def tabla_clasificacion(liga, idioma, slug_destacado=None):
         filas.append(
             f'<tr class="fila-clasificacion{zona}{propio}"><td>{f["posicion"]}</td>'
             f'<th scope="row" class="tabla-equipo"><a href="/{prefijo(idioma)}club/{f["slug"]}.html">'
-            f'{esc(f["nombre"])}</a></th><td>{f["pj"]}</td><td>{f["g"]}</td><td>{f["e"]}</td>'
+            f'{escudo_mini(nombre_corto(f["slug"], clubes), clubes) if clubes else ""}{esc(f["nombre"])}</a></th><td>{f["pj"]}</td><td>{f["g"]}</td><td>{f["e"]}</td>'
             f'<td>{f["p"]}</td><td>{f["gf"]}</td><td>{f["gc"]}</td><td>{dg}</td>'
             f'<td class="tabla-puntos">{f["puntos"]}'
             f'{"<sup title=\"" + esc(f["nota"]) + "\">*</sup>" if f.get("nota") else ""}</td></tr>')
@@ -1063,12 +1109,12 @@ def fuente_clasificacion(liga, idioma):
     return " · ".join(partes)
 
 
-def seccion_clasificacion_club(slug_club, ficha, idioma):
+def seccion_clasificacion_club(slug_club, ficha, idioma, clubes):
     u = UI[idioma]
     liga = ficha.get("liga")
     if not liga:
         return ""
-    tabla = tabla_clasificacion(liga, idioma, slug_club)
+    tabla = tabla_clasificacion(liga, idioma, slug_club, clubes)
     if not tabla:
         return ""
     datos = CLASIFICACIONES["ligas"][liga]
@@ -1081,7 +1127,7 @@ def seccion_clasificacion_club(slug_club, ficha, idioma):
             f'{esc(u["verClasificacion"])}</a> · {fuente_clasificacion(liga, idioma)}</p></section>')
 
 
-def pagina_clasificacion(liga, idioma):
+def pagina_clasificacion(liga, idioma, clubes):
     u = UI[idioma]
     urls = {i: url_clasificacion(i, liga) for i in IDIOMAS}
     titulo = u["clasifTitulo"].format(l=liga)
@@ -1097,7 +1143,7 @@ def pagina_clasificacion(liga, idioma):
 <article class="ficha-club">
 <h1>{esc(u["clasificacionDe"].format(l=liga))}</h1>
 <p class="club-intro">{esc(u["clasifIntro"].format(l=liga))}</p>
-<section class="club-seccion">{tabla_clasificacion(liga, idioma)}
+<section class="club-seccion">{tabla_clasificacion(liga, idioma, clubes=clubes)}
 <p class="club-fuente">{fuente_clasificacion(liga, idioma)}</p></section>
 </article>
 {hueco_banner(idioma, "slot-pie")}"""
@@ -1159,24 +1205,34 @@ def seccion_directo(slug_club, idioma, clubes):
     if destacado["estado"] == "jugado":
         marcador = f' <strong>{destacado["goles_local"]}-{destacado["goles_visitante"]}</strong>'
     estadio = f' · {esc(destacado["estadio"])}' if destacado.get("estadio") else ""
+    def url_escudo(slug_equipo):
+        e = clubes.escudo_por_texto(nombre_corto(slug_equipo, clubes))
+        return e["escudo"] if e else ""
     attrs = (f'data-mf-directo data-codigo="{esc(equipo["codigo"])}" '
              f'data-espn-id="{esc(equipo["espn_id"])}" data-idioma="{idioma}" '
-             f'data-local="{esc(local)}" data-visitante="{esc(visitante)}"')
+             f'data-local="{esc(local)}" data-visitante="{esc(visitante)}" '
+             f'data-escudo-local="{esc(url_escudo(destacado["local"]))}" '
+             f'data-escudo-visitante="{esc(url_escudo(destacado["visitante"]))}"')
     # Cada candidato lleva sus propios nombres: directo.js elige el que
     # esté en ventana (próximo desde -90 min; último hasta +5 h del saque).
     if proximo:
         attrs += (f' data-evento="{esc(proximo["id"])}" '
-                  f'data-fecha-evento="{esc(proximo["fecha"])}"')
+                  f'data-fecha-evento="{esc(proximo["fecha"])}" '
+                  f'data-escudo-local-proximo="{esc(url_escudo(proximo["local"]))}" '
+                  f'data-escudo-visitante-proximo="{esc(url_escudo(proximo["visitante"]))}"')
     if ultimo:
         attrs += (f' data-evento-anterior="{esc(ultimo["id"])}" '
                   f'data-fecha-anterior="{esc(ultimo["fecha"])}" '
                   f'data-local-anterior="{esc(nombre_corto(ultimo["local"], clubes))}" '
-                  f'data-visitante-anterior="{esc(nombre_corto(ultimo["visitante"], clubes))}"')
+                  f'data-visitante-anterior="{esc(nombre_corto(ultimo["visitante"], clubes))}" '
+                  f'data-escudo-local-anterior="{esc(url_escudo(ultimo["local"]))}" '
+                  f'data-escudo-visitante-anterior="{esc(url_escudo(ultimo["visitante"]))}"')
     return (f'<section class="club-seccion seccion-directo" {attrs}>'
             f'<h2>{esc(u["directoTitulo"])}</h2>'
             f'<div data-directo-cuerpo>'
             f'<p class="directo-proximo"><strong>{esc(etiqueta)}:</strong> '
-            f'{esc(local)} - {esc(visitante)}{marcador} · '
+            f'{escudo_mini(local, clubes)}{esc(local)} - '
+            f'{escudo_mini(visitante, clubes)}{esc(visitante)}{marcador} · '
             f'{esc(fecha_hora_partido(destacado["fecha"], idioma))}{estadio}</p>'
             f'<p class="club-vacio">{esc(u["directoNota"])}</p>'
             f'</div></section>')
@@ -1197,9 +1253,11 @@ def seccion_calendario(slug_club, idioma, clubes):
         rival = partido["visitante"] if partido["local"] == slug_club else partido["local"]
         nombre_rival = visitante if partido["local"] == slug_club else local
         enlace_rival = (f'<a href="/{prefijo(idioma)}club/{rival}.html">'
-                        f'{esc(nombre_rival)}</a>')
-        texto_local = enlace_rival if partido["local"] == rival else esc(local)
-        texto_visitante = enlace_rival if partido["visitante"] == rival else esc(visitante)
+                        f'{escudo_mini(nombre_rival, clubes)}{esc(nombre_rival)}</a>')
+        texto_local = (enlace_rival if partido["local"] == rival
+                       else escudo_mini(local, clubes) + esc(local))
+        texto_visitante = (enlace_rival if partido["visitante"] == rival
+                           else escudo_mini(visitante, clubes) + esc(visitante))
         if partido["estado"] == "jugado":
             gl, gv = partido["goles_local"], partido["goles_visitante"]
             propios = gl if partido["local"] == slug_club else gv
@@ -1225,7 +1283,7 @@ def seccion_calendario(slug_club, idioma, clubes):
             f'<p class="club-fuente">{esc(u["calendarioNota"])}</p></section>')
 
 
-def seccion_historial(slug_club, idioma, movimientos):
+def seccion_historial(slug_club, idioma, movimientos, clubes):
     u = UI[idioma]
     entradas = [e for e in HISTORIAL.get("entradas") or []
                 if slug_club in (e.get("equipos") or [])]
@@ -1246,7 +1304,7 @@ def seccion_historial(slug_club, idioma, movimientos):
             f'<li>{cabecera}<span class="club-lista-meta">'
             f'<span class="etiqueta {clase_estado(e["estado"])}">'
             f'{esc(u["estados"].get(e["estado"], e["estado"]))}</span> '
-            f'{esc(u["deA"].format(a=e["desde"], b=e["hacia"]))} · '
+            f'{ruta_mini(e["desde"], e["hacia"], clubes)}{esc(u["deA"].format(a=e["desde"], b=e["hacia"]))} · '
             f'<time datetime="{esc(e["fecha"])}">'
             f'{esc(fecha_larga(e["fecha"], idioma))}</time></span></li>')
     return (f'<section class="club-seccion"><h2>{esc(u["historial"])}</h2>'
@@ -1271,7 +1329,7 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
                  f'referrerpolicy="no-referrer"></span>')
         imagen = escudo["escudo"]
     else:
-        disco = (f'<span class="escudo-disco escudo-grande">{circulo(ficha["nombre"])}</span>')
+        disco = (f'<span class="escudo-disco escudo-grande">{circulo(ficha["nombre"], clubes)}</span>')
         imagen = None
     filas = [(u["clubLiga"], ficha.get("liga")), (u["clubFundacion"], ficha.get("fundacion")),
              (u["clubEstadio"], ficha.get("estadio")), (u["clubAforo"], aforo or None),
@@ -1298,7 +1356,7 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
              f'{json.dumps(jsonld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}'
              f'</script>\n')
     seccion = lambda titulo_s, lista: (f'<section class="club-seccion"><h2>{esc(titulo_s)}</h2>'
-                                       f'{lista_club(lista, idioma)}</section>')
+                                       f'{lista_club(lista, idioma, clubes)}</section>')
     cuerpo = f"""{hueco_banner(idioma, "slot-cabecera")}
 <nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <span>{esc(ficha.get("liga") or "")}</span> › <span aria-current="page">{esc(ficha["nombre"])}</span></nav>
 <a class="boton-volver boton-volver-enlace" href="/">{esc(u["volver"])}</a>
@@ -1317,11 +1375,11 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
 {seccion_directo(slug_club, idioma, clubes)}
 {seccion_equipaciones(slug_club, idioma)}
 {seccion_lesionados(slug_club, idioma)}
-{seccion_clasificacion_club(slug_club, ficha, idioma)}
+{seccion_clasificacion_club(slug_club, ficha, idioma, clubes)}
 {seccion_calendario(slug_club, idioma, clubes)}
 {seccion(u["noticiasClub"], noticias)}
 {hueco_nativo(idioma)}
-{seccion_historial(slug_club, idioma, movimientos)}
+{seccion_historial(slug_club, idioma, movimientos, clubes)}
 {seccion(u["altas"], altas)}
 {seccion(u["bajas"], bajas)}
 </article>
@@ -1379,7 +1437,7 @@ def main():
             if liga not in (CLASIFICACIONES.get("ligas") or {}):
                 continue
             escribir(ruta_clasificacion(idioma, liga),
-                     pagina_clasificacion(liga, idioma), generados)
+                     pagina_clasificacion(liga, idioma, clubes), generados)
             urls_sitemap.append((url_clasificacion(idioma, liga),
                                  CLASIFICACIONES["ligas"][liga].get("actualizado") or actualizado))
 

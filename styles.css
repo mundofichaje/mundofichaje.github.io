@@ -452,3 +452,27 @@ a.escudo-btn{text-decoration:none}
 .cal-proximo{background:#fff3f2;font-weight:800}
 .cal-aplazado{opacity:.65}
 @media (max-width:640px){.cal-partido{flex-direction:column;gap:2px}.cal-partido time{min-width:0}.directo-goles{font-size:1.7rem}}
+
+/* --- Escudos reales de equipo (Jose, 2026-12-30): el equipo se representa
+   con su escudo; iniciales solo como fallback si la imagen no carga --- */
+.circulos{align-items:center}
+.escudo-club,.circulo-club{position:relative;width:46px;height:46px;border-radius:50%;flex:none;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;border:2px solid rgba(255,255,255,.9);box-shadow:0 3px 12px rgba(0,0,0,.45),inset 0 0 0 1px rgba(0,0,0,.08)}
+.escudo-club-img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;padding:4px;background:#fff;display:block}
+.escudo-club-iniciales{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.escudo-club-iniciales span{font-size:.68rem;font-weight:900;letter-spacing:.4px;background:rgba(0,0,0,.28);padding:1px 5px;border-radius:999px;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.escudo-club-mini,.circulo-mini{width:34px;height:34px;margin-left:-9px}
+.escudo-club-mini:first-child,.circulo-mini:first-child{margin-left:0}
+.escudo-club-mini .escudo-club-img{padding:3px}
+.escudo-club-mini .escudo-club-iniciales span,.circulo-mini .escudo-club-iniciales span{font-size:.52rem;padding:0 3px}
+.banda-grande .escudo-club,.banda-grande .circulo-club{width:52px;height:52px}
+.banda-grande .escudo-club-mini,.banda-grande .circulo-mini{width:38px;height:38px}
+.escudo-mini{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#fff;border:1px solid #e3e3ea;overflow:hidden;flex:none;vertical-align:-6px;margin-right:6px}
+.escudo-mini img{width:100%;height:100%;object-fit:contain;padding:2px;display:block}
+.ruta-mini{display:inline-flex;align-items:center;gap:2px}
+.ruta-mini .escudo-mini{margin-right:0}
+.tabla-equipo .escudo-mini{vertical-align:-7px}
+.cal-equipos .escudo-mini{vertical-align:-6px}
+.directo-equipo{display:inline-flex;align-items:center;gap:10px}
+.escudo-directo-img{width:44px;height:44px;object-fit:contain;background:#fff;border:1px solid #e3e3ea;border-radius:50%;padding:4px}
+.escudo-mini-img{width:26px;height:26px;object-fit:contain;background:#fff;border:1px solid #e3e3ea;border-radius:50%;padding:2px;vertical-align:-7px;margin-right:8px}
+@media(max-width:400px){.escudo-club,.circulo-club{width:40px;height:40px}.escudo-club-mini,.circulo-mini{width:30px;height:30px}}

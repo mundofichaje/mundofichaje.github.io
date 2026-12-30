@@ -266,6 +266,14 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  /* Escudo real del equipo (URL en data-* desde escudos.js); si no carga,
+     se retira y queda el nombre. */
+  function imgEscudo(url, nombre, clase) {
+    if (!url) return "";
+    return '<img class="' + (clase || "escudo-mini-img") + '" src="' + esc(url) +
+      '" alt="' + esc(nombre) + '" loading="lazy" referrerpolicy="no-referrer" ' +
+      'onerror="this.remove()">';
+  }
   function rellenar(plantilla, valores) {
     return plantilla.replace(/\{(\w+)\}/g, function (_m, clave) {
       return valores[clave] != null ? valores[clave] : "";
@@ -276,6 +284,8 @@
   function contexto(resumen, nombres) {
     var comp = (((resumen.header || {}).competitions) || [])[0] || {};
     var ctx = { local: nombres.local, visitante: nombres.visitante,
+                escudoLocal: nombres.escudoLocal || "",
+                escudoVisitante: nombres.escudoVisitante || "",
                 idLocal: null, idVisitante: null, golesLocal: 0, golesVisitante: 0 };
     (comp.competitors || []).forEach(function (c) {
       if (c.homeAway === "home") ctx.idLocal = String(c.team.id);
@@ -390,7 +400,9 @@
         (r.team && r.team.displayName) || "";
       var titulares = jugadores.filter(function (j) { return j.starter; });
       var suplentes = jugadores.filter(function (j) { return !j.starter; });
-      return '<div class="alineacion-equipo"><h4>' + esc(nombre) +
+      var urlEscudo = String(r.team && r.team.id) === ctx.idLocal ? ctx.escudoLocal
+        : String(r.team && r.team.id) === ctx.idVisitante ? ctx.escudoVisitante : "";
+      return '<div class="alineacion-equipo"><h4>' + imgEscudo(urlEscudo, nombre) + esc(nombre) +
         (r.formation ? ' <span class="formacion">' + esc(t.formacion) + " " +
           esc(r.formation) + "</span>" : "") + "</h4>" +
         "<h5>" + esc(t.once) + "</h5>" + listaJugadores(titulares, chips) +
@@ -405,6 +417,7 @@
   function htmlRetransmision(resumen, ctx, idioma) {
     var t = T[idioma] || T.es;
     var ctx2 = { local: ctx.local, visitante: ctx.visitante,
+                 escudoLocal: ctx.escudoLocal, escudoVisitante: ctx.escudoVisitante,
                  idLocal: ctx.idLocal, idVisitante: ctx.idVisitante,
                  golesLocal: 0, golesVisitante: 0 };
     var lineas = [];
@@ -444,10 +457,14 @@
     var ahora = Date.now();
     var candidatos = [
       { id: seccion.dataset.evento, fecha: seccion.dataset.fechaEvento,
-        local: seccion.dataset.local, visitante: seccion.dataset.visitante },
+        local: seccion.dataset.local, visitante: seccion.dataset.visitante,
+        escudoLocal: seccion.dataset.escudoLocalProximo || seccion.dataset.escudoLocal,
+        escudoVisitante: seccion.dataset.escudoVisitanteProximo || seccion.dataset.escudoVisitante },
       { id: seccion.dataset.eventoAnterior, fecha: seccion.dataset.fechaAnterior,
         local: seccion.dataset.localAnterior || seccion.dataset.local,
-        visitante: seccion.dataset.visitanteAnterior || seccion.dataset.visitante }
+        visitante: seccion.dataset.visitanteAnterior || seccion.dataset.visitante,
+        escudoLocal: seccion.dataset.escudoLocalAnterior || seccion.dataset.escudoLocal,
+        escudoVisitante: seccion.dataset.escudoVisitanteAnterior || seccion.dataset.escudoVisitante }
     ].filter(function (c) { return c.id && c.fecha; });
     var partido = null;
     for (var i = 0; i < candidatos.length; i++) {
@@ -461,7 +478,8 @@
     var idioma = seccion.dataset.idioma || document.documentElement.lang || "es";
     var t = T[idioma] || T.es;
     var codigo = seccion.dataset.codigo;
-    var nombres = { local: partido.local, visitante: partido.visitante };
+    var nombres = { local: partido.local, visitante: partido.visitante,
+                    escudoLocal: partido.escudoLocal, escudoVisitante: partido.escudoVisitante };
     var cuerpo = seccion.querySelector("[data-directo-cuerpo]") || seccion;
     var terminado = false;
     var ultimoResumen = 0;
@@ -525,10 +543,12 @@
             }
             var marcadorHtml = '<div class="directo-marcador">' + insignia + reloj +
               '<div class="directo-equipos"><span class="directo-equipo">' +
+              imgEscudo(nombres.escudoLocal, nombres.local, "escudo-directo-img") +
               esc(nombres.local) + '</span><span class="directo-goles">' +
               esc(goles.home) + " - " + esc(goles.away) +
-              '</span><span class="directo-equipo">' + esc(nombres.visitante) +
-              "</span></div></div>";
+              '</span><span class="directo-equipo">' +
+              imgEscudo(nombres.escudoVisitante, nombres.visitante, "escudo-directo-img") +
+              esc(nombres.visitante) + "</span></div></div>";
             pintar(marcadorHtml, resumen, ctx);
             if (esFinal) terminado = true;  // final pintado: se deja de consultar
           });

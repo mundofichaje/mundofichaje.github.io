@@ -39,7 +39,7 @@ const I18N = {
     pie1: "<strong>Mundo Fichaje</strong> · Mercado de invierno 2027 · Datos actualizados automáticamente con fuentes verificadas.",
     pieNota1: "Web de aficionados sin afiliación con clubes ni ligas. Los escudos y nombres de clubes y ligas pertenecen a sus propietarios y se muestran solo para identificarlos.",
     privacidad: "Política de privacidad", cookies: "Política de cookies", configurarCookies: "Configurar cookies",
-    pieNota2: "Fotos de jugadores: Wikimedia Commons con licencia libre, autor y licencia en cada tarjeta. Cuando no hay foto libre, se usa un díptico de fotografías reales de partido. En las tarjetas, los clubes se representan con círculos genéricos con iniciales.",
+    pieNota2: "Fotos de jugadores: Wikimedia Commons con licencia libre, autor y licencia en cada tarjeta. Cuando no hay foto libre, se usa un díptico de fotografías reales de partido. Los clubes se representan con su escudo.",
     escudosAria: "Escudos de ligas y equipos",
     eligeLiga: "Elige una liga para ver sus equipos",
     equiposDe: (l) => `Equipos de ${l} · Temporada 2026-27`,
@@ -99,7 +99,7 @@ const I18N = {
     pie1: "<strong>Mundo Fichaje</strong> · Winter market 2027 · Data updated automatically from verified sources.",
     pieNota1: "Fan site with no affiliation to clubs or leagues. Club and league crests and names belong to their owners and are shown only to identify them.",
     privacidad: "Privacy policy", cookies: "Cookie policy", configurarCookies: "Cookie settings",
-    pieNota2: "Player photos: Wikimedia Commons under a free licence, author and licence on each card. When no free photo exists, a diptych of real match photographs is used. On the cards, clubs are shown as generic circles with initials.",
+    pieNota2: "Player photos: Wikimedia Commons under a free licence, author and licence on each card. When no free photo exists, a diptych of real match photographs is used. Clubs are shown with their crest.",
     escudosAria: "League and team crests",
     eligeLiga: "Pick a league to see its teams",
     equiposDe: (l) => `${l} teams · 2026-27 season`,
@@ -159,7 +159,7 @@ const I18N = {
     pie1: "<strong>Mundo Fichaje</strong> · Mercato d'hiver 2027 · Données mises à jour automatiquement à partir de sources vérifiées.",
     pieNota1: "Site de supporters sans affiliation avec les clubs ni les ligues. Les écussons et noms des clubs et ligues appartiennent à leurs propriétaires et ne sont montrés que pour les identifier.",
     privacidad: "Politique de confidentialité", cookies: "Politique de cookies", configurarCookies: "Configurer les cookies",
-    pieNota2: "Photos des joueurs : Wikimedia Commons sous licence libre, auteur et licence sur chaque carte. Quand il n'y a pas de photo libre, un diptyque de photographies réelles de match est utilisé. Sur les cartes, les clubs sont représentés par des cercles génériques avec initiales.",
+    pieNota2: "Photos des joueurs : Wikimedia Commons sous licence libre, auteur et licence sur chaque carte. Quand il n'y a pas de photo libre, un diptyque de photographies réelles de match est utilisé. Les clubs sont représentés par leur écusson.",
     escudosAria: "Écussons des ligues et des équipes",
     eligeLiga: "Choisissez un championnat pour voir ses équipes",
     equiposDe: (l) => `Équipes de ${l} · Saison 2026-27`,
@@ -219,7 +219,7 @@ const I18N = {
     pie1: "<strong>Mundo Fichaje</strong> · Wintermarkt 2027 · Daten automatisch aus geprüften Quellen aktualisiert.",
     pieNota1: "Fanseite ohne Verbindung zu Vereinen oder Ligen. Wappen und Namen der Vereine und Ligen gehören ihren Eigentümern und werden nur zur Identifizierung gezeigt.",
     privacidad: "Datenschutzerklärung", cookies: "Cookie-Richtlinie", configurarCookies: "Cookies konfigurieren",
-    pieNota2: "Spielerfotos: Wikimedia Commons unter freier Lizenz, Autor und Lizenz auf jeder Karte. Gibt es kein freies Foto, wird ein Diptychon echter Spielfotos verwendet. Auf den Karten stehen Vereine als generische Kreise mit Initialen.",
+    pieNota2: "Spielerfotos: Wikimedia Commons unter freier Lizenz, Autor und Lizenz auf jeder Karte. Gibt es kein freies Foto, wird ein Diptychon echter Spielfotos verwendet. Die Vereine werden mit ihrem Wappen gezeigt.",
     escudosAria: "Wappen der Ligen und Teams",
     eligeLiga: "Wähle eine Liga, um ihre Teams zu sehen",
     equiposDe: (l) => `Teams der ${l} · Saison 2026/27`,
@@ -279,7 +279,7 @@ const I18N = {
     pie1: "<strong>Mundo Fichaje</strong> · Mercat d'hivern 2027 · Dades actualitzades automàticament amb fonts verificades.",
     pieNota1: "Web d'aficionats sense afiliació amb clubs ni lligues. Els escuts i noms de clubs i lligues pertanyen als seus propietaris i es mostren només per identificar-los.",
     privacidad: "Política de privadesa", cookies: "Política de galetes", configurarCookies: "Configura les galetes",
-    pieNota2: "Fotos de jugadors: Wikimedia Commons amb llicència lliure, autor i llicència a cada targeta. Quan no hi ha foto lliure, s'usa un díptic de fotografies reals de partit. A les targetes, els clubs es representen amb cercles genèrics amb inicials.",
+    pieNota2: "Fotos de jugadors: Wikimedia Commons amb llicència lliure, autor i llicència a cada targeta. Quan no hi ha foto lliure, s'usa un díptic de fotografies reals de partit. Els clubs es representen amb el seu escut.",
     escudosAria: "Escuts de lligues i equips",
     eligeLiga: "Tria una lliga per veure els seus equips",
     equiposDe: (l) => `Equips de ${l} · Temporada 2026-27`,
@@ -339,7 +339,7 @@ const I18N = {
     pie1: "<strong>Mundo Fichaje</strong> · Mercato invernale 2027 · Dati aggiornati automaticamente da fonti verificate.",
     pieNota1: "Sito di tifosi senza affiliazione con club o leghe. Stemmi e nomi di club e leghe appartengono ai rispettivi proprietari e sono mostrati solo per identificarli.",
     privacidad: "Informativa sulla privacy", cookies: "Informativa sui cookie", configurarCookies: "Configura i cookie",
-    pieNota2: "Foto dei giocatori: Wikimedia Commons con licenza libera, autore e licenza su ogni scheda. Quando non c'è una foto libera, si usa un dittico di fotografie reali di partita. Nelle schede i club sono rappresentati da cerchi generici con iniziali.",
+    pieNota2: "Foto dei giocatori: Wikimedia Commons con licenza libera, autore e licenza su ogni scheda. Quando non c'è una foto libera, si usa un dittico di fotografie reali di partita. I club sono rappresentati dal loro stemma.",
     escudosAria: "Stemmi di leghe e squadre",
     eligeLiga: "Scegli un campionato per vedere le sue squadre",
     equiposDe: (l) => `Squadre de ${l} · Stagione 2026-27`,
@@ -399,7 +399,7 @@ const I18N = {
     pie1: "<strong>Mundo Fichaje</strong> · 2027年冬季市场 · 数据根据已核实来源自动更新。",
     pieNota1: "球迷网站，与任何俱乐部或联赛均无隶属关系。俱乐部与联赛的队徽和名称归其所有者所有，仅用于识别。",
     privacidad: "隐私政策", cookies: "Cookie 政策", configurarCookies: "Cookie 设置",
-    pieNota2: "球员照片：来自 Wikimedia Commons 的自由许可图片，每张卡片均标注作者与许可。没有自由照片时，使用真实比赛照片双联图。卡片中俱乐部以带首字母的通用圆圈表示。",
+    pieNota2: "球员照片：来自 Wikimedia Commons 的自由许可图片，每张卡片均标注作者与许可。没有自由照片时，使用真实比赛照片双联图。俱乐部以其队徽表示。",
     escudosAria: "联赛与球队队徽",
     eligeLiga: "选择一个联赛查看其球队",
     equiposDe: (l) => `${l} 球队 · 2026-27 赛季`,
@@ -707,8 +707,10 @@ function cuentaAtras(mercado) {
   return t().mercadoCerrado;
 }
 
-// --- Gráfico de traspaso: círculo genérico con iniciales y color aproximado
-// del club (círculos genéricos; los escudos reales van en la franja superior (escudos.js)). [iniciales, color1, color2, texto, rayas]
+// --- Escudo del club en la banda origen→destino (petición de Jose
+// 2026-12-30): escudo real de escudos.js (5 ligas + externos); el círculo
+// con iniciales y color de este mapa queda solo como fallback si la imagen
+// no carga o el club no tiene escudo registrado. [iniciales, color1, color2, texto, rayas]
 const CLUBES = {
   "Villarreal": ["VIL", "#ffe667", "#005187", "#00335c"], "Valencia": ["VAL", "#ffffff", "#f5a300", "#111111"],
   "Real Madrid": ["RM", "#ffffff", "#febe10", "#1a2a6b"], "Racing de Santander": ["RAC", "#009444", "#ffffff", "#ffffff", 1],
@@ -741,12 +743,50 @@ const CLUBES = {
   "Benfica": ["BEN", "#e30613", "#ffffff", "#ffffff"], "Sporting CP": ["SCP", "#008057", "#ffffff", "#ffffff", 1],
 };
 const PALETA = [["#334155", "#94a3b8"], ["#7c2d12", "#fb923c"], ["#14532d", "#4ade80"], ["#1e3a8a", "#60a5fa"], ["#581c87", "#c084fc"], ["#831843", "#f472b6"]];
+let indiceEscudos = null;
+function escudoPorNombre(nombre) {
+  if (!indiceEscudos) {
+    indiceEscudos = {};
+    const datos = window.ESCUDOS || {};
+    const listas = [...Object.values(datos.equipos || {}), datos.externos || [], datos.ligas || []];
+    for (const lista of listas) for (const e of lista) {
+      for (const clave of [e.nombre, e.buscar, ...(e.alias || [])]) {
+        if (clave) indiceEscudos[normalizar(clave)] = e;
+      }
+    }
+  }
+  return indiceEscudos[normalizar(nombre)] || null;
+}
 function datosClub(nombre) {
-  if (CLUBES[nombre]) { const [ini, c1, c2, fg, rayas] = CLUBES[nombre]; return { nombre, ini, c1, c2, fg, rayas: !!rayas }; }
+  const escudo = escudoPorNombre(nombre);
+  if (CLUBES[nombre]) { const [ini, c1, c2, fg, rayas] = CLUBES[nombre]; return { nombre, ini, c1, c2, fg, rayas: !!rayas, escudo }; }
+  if (escudo) return { nombre, ini: escudo.iniciales || "?", c1: escudo.color1, c2: escudo.color2,
+    fg: textoSobre(escudo.color1 || "#333333"), rayas: false, escudo };
   const ini = nombre.replace(/^(Real|Club|Deportivo|Atlético|Athletic)\s+/i, "").split(/\s+/).slice(0, 3).map((p) => p[0]).join("").toUpperCase();
   let h = 0; for (const ch of nombre) h = (h * 31 + ch.charCodeAt(0)) % 997;
   const [c1, c2] = PALETA[h % PALETA.length];
-  return { nombre, ini: ini || "?", c1, c2, fg: "#ffffff", rayas: false };
+  return { nombre, ini: ini || "?", c1, c2, fg: "#ffffff", rayas: false, escudo: null };
+}
+/* Escudo real con fallback de iniciales detrás: si la imagen carga lo tapa;
+   si falla, onerror la retira y se ve el círculo con iniciales y colores. */
+function escudoClub(c, mini) {
+  const fondo = c.rayas
+    ? `repeating-linear-gradient(90deg,${c.c1} 0 7px,${c.c2} 7px 14px)`
+    : `linear-gradient(135deg,${c.c1} 58%,${c.c2} 58%)`;
+  const inicial = `<span class="escudo-club-iniciales" style="background:${fondo};color:${c.fg}" aria-hidden="true"><span>${esc(c.ini)}</span></span>`;
+  if (!c.escudo) return `<span class="circulo-club${mini ? " circulo-mini" : ""}" title="${esc(c.nombre)}">${inicial}</span>`;
+  return `<span class="escudo-club${mini ? " escudo-club-mini" : ""}" title="${esc(c.nombre)}">${inicial}<img class="escudo-club-img" src="${esc(c.escudo.escudo)}" alt="${esc(c.nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span>`;
+}
+/* Escudo pequeño junto al nombre en clasificación/calendario/directo/listas. */
+function escudoMini(nombre) {
+  const c = datosClub(nombre);
+  if (!c.escudo) return "";
+  return `<span class="escudo-mini" title="${esc(c.nombre)}"><img src="${esc(c.escudo.escudo)}" alt="${esc(c.nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`;
+}
+function rutaMini(desde, hacia) {
+  const lado = (texto) => parseClubes(texto).partes.map((c) => escudoMini(c.nombre)).join("");
+  const html = lado(desde) + lado(hacia);
+  return html ? `<span class="ruta-mini">${lado(desde)}<span aria-hidden="true">→</span>${lado(hacia)}</span>` : "";
 }
 // "Roma (cedido en el Bolonia)" -> {partes:[Roma], nota:"cedido en el Bolonia"}
 // "Chelsea, Liverpool o Roma"  -> {partes:[Chelsea, Liverpool, Roma]}
@@ -756,17 +796,11 @@ function parseClubes(texto) {
   const partes = limpio.split(/\s*,\s*|\s+o\s+/).map((s) => s.trim()).filter(Boolean).map(datosClub);
   return { partes: partes.length ? partes : [datosClub(limpio || "?")], nota };
 }
-function circuloClub(c, mini) {
-  const fondo = c.rayas
-    ? `repeating-linear-gradient(90deg,${c.c1} 0 7px,${c.c2} 7px 14px)`
-    : `linear-gradient(135deg,${c.c1} 58%,${c.c2} 58%)`;
-  return `<span class="circulo-club${mini ? " circulo-mini" : ""}" style="background:${fondo};color:${c.fg}" title="${esc(c.nombre)}" aria-hidden="true"><span>${esc(c.ini)}</span></span>`;
-}
 function ladoRuta(clubes, clase) {
   const mini = clubes.partes.length > 1;
   const nombres = clubes.partes.map((c) => c.nombre).join(" / ");
   return `<div class="lado-ruta ${clase}">
-    <span class="circulos">${clubes.partes.map((c) => circuloClub(c, mini)).join("")}</span>
+    <span class="circulos">${clubes.partes.map((c) => escudoClub(c, mini)).join("")}</span>
     <span class="nombre-club">${esc(nombres)}${clubes.nota ? `<small>${esc(traducirNota(clubes.nota))}</small>` : ""}</span>
   </div>`;
 }
@@ -868,7 +902,7 @@ function textoSobre(hex) {
 function botonEscudo(e, esLiga) {
   const etiqueta = esLiga ? t().verLiga(e.nombre) : t().verFicha(e.nombre);
   const dentro = `<span class="escudo-disco">
-      <img src="${esc(e.escudo)}" alt="" loading="lazy" referrerpolicy="no-referrer"
+      <img src="${esc(e.escudo)}" alt="${esc(e.nombre)}" loading="lazy" referrerpolicy="no-referrer"
         data-iniciales="${esc(e.iniciales)}" data-color1="${esc(e.color1)}" data-color2="${esc(e.color2)}">
     </span>
     <span class="escudo-nombre">${esc(e.nombre)}</span>`;
@@ -1046,7 +1080,7 @@ function listaMovimientosClub(lista) {
   return `<ul class="club-lista">${lista.map((m) => `<li>
     <a href="${esc(enlaceNoticia(m))}">${esc(titularDe(m))}</a>
     <span class="club-lista-meta"><span class="etiqueta ${claseEstado(m.estado)}">${esc(t().estados[m.estado] || m.estado)}</span>
-    ${esc(t().deA(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span>
+    ${rutaMini(m.desde, m.hacia)}${esc(t().deA(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span>
   </li>`).join("")}</ul>`;
 }
 /* --- Equipaciones, lesionados y clasificación (data/equipos.json y
@@ -1116,7 +1150,7 @@ function tablaClasificacion(liga, slugDestacado) {
     const dg = f.dg > 0 ? `+${f.dg}` : String(f.dg);
     return `<tr class="fila-clasificacion${zona}${propio}">
       <td>${f.posicion}</td>
-      <th scope="row" class="tabla-equipo"><a href="${esc(enlaceClub(f.slug))}">${esc(f.nombre)}</a></th>
+      <th scope="row" class="tabla-equipo"><a href="${esc(enlaceClub(f.slug))}">${escudoMini(nombreCortoClub(f.slug))}${esc(f.nombre)}</a></th>
       <td>${f.pj}</td><td>${f.g}</td><td>${f.e}</td><td>${f.p}</td>
       <td>${f.gf}</td><td>${f.gc}</td><td>${dg}</td><td class="tabla-puntos">${f.puntos}${f.nota ? `<sup title="${esc(f.nota)}">*</sup>` : ""}</td></tr>`;
   }).join("");
@@ -1171,14 +1205,15 @@ function seccionDirectoClub(ficha) {
   const visitante = nombreCortoClub(destacado.visitante);
   const marcador = destacado.estado === "jugado"
     ? ` <strong>${destacado.goles_local}-${destacado.goles_visitante}</strong>` : "";
-  let attrs = `data-mf-directo data-codigo="${esc(equipo.codigo)}" data-espn-id="${esc(equipo.espn_id)}" data-idioma="${idioma}" data-local="${esc(local)}" data-visitante="${esc(visitante)}"`;
-  if (proximo) attrs += ` data-evento="${esc(proximo.id)}" data-fecha-evento="${esc(proximo.fecha)}"`;
-  if (ultimo) attrs += ` data-evento-anterior="${esc(ultimo.id)}" data-fecha-anterior="${esc(ultimo.fecha)}" data-local-anterior="${esc(nombreCortoClub(ultimo.local))}" data-visitante-anterior="${esc(nombreCortoClub(ultimo.visitante))}"`;
+  const urlEscudo = (slug) => { const e = escudoPorNombre(nombreCortoClub(slug)); return e ? e.escudo : ""; };
+  let attrs = `data-mf-directo data-codigo="${esc(equipo.codigo)}" data-espn-id="${esc(equipo.espn_id)}" data-idioma="${idioma}" data-local="${esc(local)}" data-visitante="${esc(visitante)}" data-escudo-local="${esc(urlEscudo(destacado.local))}" data-escudo-visitante="${esc(urlEscudo(destacado.visitante))}"`;
+  if (proximo) attrs += ` data-evento="${esc(proximo.id)}" data-fecha-evento="${esc(proximo.fecha)}" data-escudo-local-proximo="${esc(urlEscudo(proximo.local))}" data-escudo-visitante-proximo="${esc(urlEscudo(proximo.visitante))}"`;
+  if (ultimo) attrs += ` data-evento-anterior="${esc(ultimo.id)}" data-fecha-anterior="${esc(ultimo.fecha)}" data-local-anterior="${esc(nombreCortoClub(ultimo.local))}" data-visitante-anterior="${esc(nombreCortoClub(ultimo.visitante))}" data-escudo-local-anterior="${esc(urlEscudo(ultimo.local))}" data-escudo-visitante-anterior="${esc(urlEscudo(ultimo.visitante))}"`;
   return `<section class="club-seccion seccion-directo" ${attrs}>
     <h3>${esc(t().directoTitulo)}</h3>
     <div data-directo-cuerpo>
       <p class="directo-proximo"><strong>${esc(proximo ? t().proximoPartido : t().ultimoPartido)}:</strong>
-      ${esc(local)} - ${esc(visitante)}${marcador} · ${esc(fechaHoraPartido(destacado.fecha))}${destacado.estadio ? " · " + esc(destacado.estadio) : ""}</p>
+      ${escudoMini(local)}${esc(local)} - ${escudoMini(visitante)}${esc(visitante)}${marcador} · ${esc(fechaHoraPartido(destacado.fecha))}${destacado.estadio ? " · " + esc(destacado.estadio) : ""}</p>
       <p class="club-vacio">${esc(t().directoNota)}</p>
     </div></section>`;
 }
@@ -1189,9 +1224,10 @@ function seccionCalendarioClub(ficha) {
   let proximoMarcado = false;
   const filas = partidos.map((partido) => {
     const rival = partido.local === ficha.slug ? partido.visitante : partido.local;
-    const enlaceRival = `<a href="${esc(enlaceClub(rival))}">${esc(nombreCortoClub(rival))}</a>`;
-    const textoLocal = partido.local === rival ? enlaceRival : esc(nombreCortoClub(partido.local));
-    const textoVisitante = partido.visitante === rival ? enlaceRival : esc(nombreCortoClub(partido.visitante));
+    const conEscudo = (slug) => `${escudoMini(nombreCortoClub(slug))}${esc(nombreCortoClub(slug))}`;
+    const enlaceRival = `<a href="${esc(enlaceClub(rival))}">${conEscudo(rival)}</a>`;
+    const textoLocal = partido.local === rival ? enlaceRival : conEscudo(partido.local);
+    const textoVisitante = partido.visitante === rival ? enlaceRival : conEscudo(partido.visitante);
     let clase = "", centro;
     if (partido.estado === "jugado") {
       const propios = partido.local === ficha.slug ? partido.goles_local : partido.goles_visitante;
@@ -1224,7 +1260,7 @@ function seccionHistorialClub(ficha) {
     const cabecera = idsVivos.has(e.id)
       ? `<a href="${esc((idioma === "es" ? "noticia/" : idioma + "/noticia/") + encodeURIComponent(e.id) + ".html")}">${esc(titular)}</a>`
       : `<span>${esc(titular)}</span>`;
-    return `<li>${cabecera}<span class="club-lista-meta"><span class="etiqueta ${claseEstado(e.estado)}">${esc(t().estados[e.estado] || e.estado)}</span> ${esc(t().deA(e.desde, e.hacia))} · ${esc(fechaBonita(e.fecha))}</span></li>`;
+    return `<li>${cabecera}<span class="club-lista-meta"><span class="etiqueta ${claseEstado(e.estado)}">${esc(t().estados[e.estado] || e.estado)}</span> ${rutaMini(e.desde, e.hacia)}${esc(t().deA(e.desde, e.hacia))} · ${esc(fechaBonita(e.fecha))}</span></li>`;
   }).join("");
   return `<section class="club-seccion"><h3>${esc(t().historial)}</h3>
     <ul class="club-lista">${items}</ul></section>`;
@@ -1252,7 +1288,7 @@ function vistaClub(ficha) {
   ].join("");
   const e = ficha.escudo;
   const disco = e
-    ? `<span class="escudo-disco escudo-grande"><img class="club-escudo-img" src="${esc(e.escudo)}" alt="" referrerpolicy="no-referrer"
+    ? `<span class="escudo-disco escudo-grande"><img class="club-escudo-img" src="${esc(e.escudo)}" alt="${esc(ficha.nombre)}" referrerpolicy="no-referrer"
         data-iniciales="${esc(e.iniciales)}" data-color1="${esc(e.color1)}" data-color2="${esc(e.color2)}"></span>`
     : (() => { const c = datosClub(ficha.nombre);
         return `<span class="escudo-disco escudo-grande"><span class="escudo-fallback" style="background:linear-gradient(135deg,${c.c1} 58%,${c.c2} 58%);color:${c.fg}">${esc(c.ini)}</span></span>`; })();

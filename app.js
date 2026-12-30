@@ -1126,6 +1126,28 @@ function huecoPublicidadArticulo() {
     <div class="slot-banner" data-adsterra-nativo-articulo></div>
   </aside>`;
 }
+
+/* Compartir + YouTube (2026-12-31): el enlace compartido es la página
+   estática de la noticia (indexable y con foto al compartir), no el hash. */
+const MF_COMPARTIR = { es:["Compartir","Copiar enlace"], en:["Share","Copy link"],
+  fr:["Partager","Copier le lien"], de:["Teilen","Link kopieren"],
+  ca:["Comparteix","Copia l'enllaç"], it:["Condividi","Copia il link"], zh:["分享","复制链接"] };
+function botonesCompartir(m, titular) {
+  const prefijo = idioma === "es" ? "" : idioma + "/";
+  const url = `https://mundofichaje.github.io/${prefijo}noticia/${m.id}.html`;
+  const texto = encodeURIComponent(titular), enlace = encodeURIComponent(url);
+  const [compartir, copiar] = MF_COMPARTIR[idioma] || MF_COMPARTIR.es;
+  return `<nav class="compartir" aria-label="${esc(compartir)}">
+    <span class="compartir-etiqueta">${esc(compartir)}</span>
+    <a class="compartir-boton" target="_blank" rel="noopener" href="https://wa.me/?text=${texto}%20${enlace}">WhatsApp</a>
+    <a class="compartir-boton" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${texto}&url=${enlace}">X</a>
+    <a class="compartir-boton" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${enlace}">Facebook</a>
+    <a class="compartir-boton" target="_blank" rel="noopener" href="https://t.me/share/url?url=${enlace}&text=${texto}">Telegram</a>
+    <button type="button" class="compartir-boton" data-copiar-spa="${esc(url)}">${esc(copiar)}</button>
+    <a class="compartir-boton" target="_blank" rel="noopener" href="https://www.youtube.com/@FichajesdeInvierno">▶ YouTube</a>
+  </nav>`;
+}
+
 function vistaArticulo(m) {
   const a = articuloDe(m) || { titular: "", entradilla: "", cuerpo: [] };
   const titular = a.titular || m.jugador;
@@ -1147,8 +1169,10 @@ function vistaArticulo(m) {
     ${filaEtiquetas(m, true)}
     <h2>${esc(titular)}</h2>
     ${entradilla ? `<p class="entradilla">${esc(entradilla)}</p>` : ""}
+    ${botonesCompartir(m, titular)}
     <div class="cuerpo-articulo">${cuerpoHtml}</div>
     <p class="fuente fuente-articulo">${t().fuente}: ${esc(m.fuente)}${m.url ? ` · <a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${t().leerNoticia} ↗</a>` : ""}</p>
+    ${botonesCompartir(m, titular)}
   </article>`;
 }
 /* Ficha de club: clubes.js (window.CLUBES_FICHA) manda; escudos.js aporta
@@ -1620,6 +1644,16 @@ window.addEventListener("hashchange", () => {
 // Popunder (preparado en consentimiento.js): primer clic en imagen/titular
 // de tarjeta. No bloquea la navegación; sin código pegado no hace nada.
 document.addEventListener("click", (e) => {
+  const botonCopiar = e.target.closest && e.target.closest("[data-copiar-spa]");
+  if (botonCopiar) {
+    const urlCopiar = botonCopiar.getAttribute("data-copiar-spa");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(urlCopiar).catch(() => {});
+    }
+    const antes = botonCopiar.textContent;
+    botonCopiar.textContent = "✓";
+    window.setTimeout(() => { botonCopiar.textContent = antes; }, 2000);
+  }
   if (e.target.closest && e.target.closest("[data-mf-popunder]") && window.MF_popunderAlClic) {
     window.MF_popunderAlClic();
   }

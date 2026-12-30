@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mundofichaje.github.io/sitemap.xml
+Sitemap: https://mundofichaje.github.io/sitemap-noticias.xml

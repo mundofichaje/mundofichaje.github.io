@@ -20,4 +20,22 @@
       el.hidden = false;
     }
   });
+  document.querySelectorAll("[data-copiar-enlace]").forEach(function (boton) {
+    boton.addEventListener("click", function () {
+      var url = boton.getAttribute("data-copiar-enlace");
+      var hecho = function () {
+        var antes = boton.textContent;
+        boton.textContent = boton.getAttribute("data-copiado") || antes;
+        window.setTimeout(function () { boton.textContent = antes; }, 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(hecho, hecho);
+      } else {
+        var caja = document.createElement("textarea");
+        caja.value = url; document.body.appendChild(caja);
+        caja.select(); try { document.execCommand("copy"); } catch (e) {}
+        caja.remove(); hecho();
+      }
+    });
+  });
 })();

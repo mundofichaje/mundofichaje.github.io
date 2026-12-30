@@ -295,3 +295,48 @@ resultado final, marcador en directo y próximos partidos.
   snapshots ni tarjetas. Al acabar, queda el resultado final.
 - Cada ronda ya refresca calendarios y regenera páginas, así que la
   jornada estática se actualiza sola en cada ronda.
+
+## Crecimiento: tráfico, compartir y monetización (2026-12-31)
+
+Jose pidió dirigir todo el tráfico posible a la web y ganar algún euro sin
+spam ni tácticas de riesgo. Auditoría de esa noche: SEO estático ya sólido
+(canonical, hreflang, JSON-LD, OG/Twitter, sitemap 1.179 URLs), pero
+`site:mundofichaje.github.io` aún sin resultados en buscador (indexación en
+curso desde el 29; Search Console verificado y sitemap enviado). Lo añadido:
+
+- **Compartir en cada artículo/ficha/clasificación/liga** (estáticos y vista
+  artículo de la portada): WhatsApp, X, Facebook, Telegram y copiar enlace.
+  El enlace compartido es siempre la página estática (indexable, con foto).
+- **YouTube @FichajesdeInvierno enlazado** en cabecera y pie de portada y
+  páginas estáticas, bloque «Sigue el mercado en directo» al final de
+  artículo/ficha/clasificación/liga con enlaces a liga, clasificación,
+  YouTube y RSS. JSON-LD publisher con `sameAs` al canal.
+- **Hubs de liga** `/liga/<liga>.html` en 7 idiomas: noticias de la liga,
+  clasificación, jornada actual y equipos con enlace a cada ficha. Migas de
+  noticia/club/clasificación enlazan al hub. En sitemap y validador.
+- **RSS por idioma** (`/rss.xml`, `/en/rss.xml`, …): 50 últimas historias
+  con titular, enlace, fecha, categoría y foto. Para agregadores y lectores.
+- **Sitemap de noticias** `sitemap-noticias.xml` (historias de 48 h, formato
+  Google News) y `robots.txt` apuntando a ambos sitemaps. Estar en Google
+  News/Discover no está garantizado: depende de Google y de la indexación.
+- **Manifest PWA** `manifest.webmanifest` + theme-color + icono logo.svg:
+  la web se puede guardar en pantalla de inicio.
+- **Velocidad:** scripts de portada con `defer` (img-data.js pesa ~3,6 MB;
+  sigue siendo el mayor coste de la portada, las páginas estáticas no lo
+  cargan y son las que reciben tráfico de Google/YouTube).
+- **Publicidad menos agresiva:** el Popunder ya NO se inyecta solo tras
+  1,5 s; solo se arma con el clic real en imagen/titular de una noticia,
+  máximo una vez por sesión y tras aceptar cookies. Banners/nativo igual:
+  solo tras consentimiento, etiquetados «Publicidad». Relleno e ingresos
+  sin confirmar hasta verlos en el panel de Adsterra.
+- **Medición preparada, sin rastreadores:** `GA_ID` vacío en
+  `consentimiento.js`. Cuando Jose dé el ID de medición (G-...) de Google
+  Analytics, se rellena esa constante y solo carga tras aceptar cookies.
+  Search Console ya está verificado; ahí se mira indexación y consultas.
+
+Norma de ronda: cada ronda regenera hubs/RSS/sitemaps con
+`generar_paginas.py` (sale solo de los datos) y el validador exige páginas
+de liga, RSS por idioma, manifest y sitemap de noticias. En el pack del
+vídeo diario: descripción y comentario fijado enlazan la noticia y la ficha
+del club con UTM (`?utm_source=youtube&utm_medium=video&utm_campaign=diario`)
+para saber qué tráfico trae YouTube cuando haya medición.

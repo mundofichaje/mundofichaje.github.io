@@ -42,7 +42,9 @@ import json
 import re
 import sys
 import unicodedata
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
+from email.utils import format_datetime
+from urllib.parse import quote
 from pathlib import Path
 
 RAIZ = Path(__file__).parent
@@ -407,7 +409,7 @@ UI = {
 
 # Calendario, directo e historial (2026-12-30): etiquetas en los 7 idiomas.
 UI_EXTRA = {
-    "es": dict(directoTitulo="Partido en directo", proximoPartido="Próximo partido",
+    "es": dict(directoTitulo="Partido en directo", jornada="Jornada {n}", jornadaNota="Todos los resultados de la jornada. Horas peninsulares. Marcadores en directo: ESPN, cada minuto.", proximoPartido="Próximo partido",
                ultimoPartido="Último partido",
                directoNota="Aquí aparecerán el marcador en directo (desde 0-0), la retransmisión minuto a minuto y las alineaciones con suplentes cuando se publiquen, normalmente una hora antes.",
                calendario="Calendario y resultados 2026-27",
@@ -416,7 +418,7 @@ UI_EXTRA = {
                sinHistorial="Todavía no hay noticias registradas de este equipo en el historial.",
                aplazado="Aplazado", suspendido="Suspendido",
                mesesCortos=["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]),
-    "en": dict(directoTitulo="Live match", proximoPartido="Next match",
+    "en": dict(directoTitulo="Live match", jornada="Matchday {n}", jornadaNota="All the matchday results. Spanish mainland times. Live scores: ESPN, every minute.", proximoPartido="Next match",
                ultimoPartido="Last match",
                directoNota="The live score (from 0-0), minute-by-minute commentary and line-ups with substitutes will appear here when published, usually an hour before kick-off.",
                calendario="Fixtures and results 2026-27",
@@ -425,7 +427,7 @@ UI_EXTRA = {
                sinHistorial="No news recorded for this team in the history yet.",
                aplazado="Postponed", suspendido="Cancelled",
                mesesCortos=["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]),
-    "fr": dict(directoTitulo="Match en direct", proximoPartido="Prochain match",
+    "fr": dict(directoTitulo="Match en direct", jornada="Journée {n}", jornadaNota="Tous les résultats de la journée. Heures de l'Espagne péninsulaire. Scores en direct : ESPN, chaque minute.", proximoPartido="Prochain match",
                ultimoPartido="Dernier match",
                directoNota="Le score en direct (dès 0-0), le commentaire minute par minute et les compositions avec remplaçants apparaîtront ici dès leur publication, en général une heure avant le match.",
                calendario="Calendrier et résultats 2026-27",
@@ -434,7 +436,7 @@ UI_EXTRA = {
                sinHistorial="Aucune nouvelle enregistrée pour ce club dans l'historique pour le moment.",
                aplazado="Reporté", suspendido="Annulé",
                mesesCortos=["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]),
-    "de": dict(directoTitulo="Live-Spiel", proximoPartido="Nächstes Spiel",
+    "de": dict(directoTitulo="Live-Spiel", jornada="Spieltag {n}", jornadaNota="Alle Ergebnisse des Spieltags. Spanische Festlandzeit. Live-Ergebnisse: ESPN, jede Minute.", proximoPartido="Nächstes Spiel",
                ultimoPartido="Letztes Spiel",
                directoNota="Hier erscheinen der Live-Spielstand (ab 0-0), der Ticker Minute für Minute und die Aufstellungen mit Ersatzspielern, sobald sie veröffentlicht sind, meist eine Stunde vor Anpfiff.",
                calendario="Spielplan und Ergebnisse 2026-27",
@@ -443,7 +445,7 @@ UI_EXTRA = {
                sinHistorial="Noch keine Nachrichten zu diesem Team im Verlauf.",
                aplazado="Verschoben", suspendido="Abgesagt",
                mesesCortos=["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]),
-    "ca": dict(directoTitulo="Partit en directe", proximoPartido="Proper partit",
+    "ca": dict(directoTitulo="Partit en directe", jornada="Jornada {n}", jornadaNota="Tots els resultats de la jornada. Hores peninsulars. Marcadors en directe: ESPN, cada minut.", proximoPartido="Proper partit",
                ultimoPartido="Últim partit",
                directoNota="Aquí apareixeran el marcador en directe (des de 0-0), la retransmissió minut a minut i les alineacions amb suplents quan es publiquin, normalment una hora abans.",
                calendario="Calendari i resultats 2026-27",
@@ -452,7 +454,7 @@ UI_EXTRA = {
                sinHistorial="Encara no hi ha notícies registrades d'aquest equip a l'historial.",
                aplazado="Ajornat", suspendido="Suspes",
                mesesCortos=["gen", "feb", "mar", "abr", "mai", "jun", "jul", "ago", "set", "oct", "nov", "des"]),
-    "it": dict(directoTitulo="Partita in diretta", proximoPartido="Prossima partita",
+    "it": dict(directoTitulo="Partita in diretta", jornada="Giornata {n}", jornadaNota="Tutti i risultati della giornata. Orari della Spagna peninsulare. Punteggi in diretta: ESPN, ogni minuto.", proximoPartido="Prossima partita",
                ultimoPartido="Ultima partita",
                directoNota="Qui appariranno il punteggio in diretta (da 0-0), la diretta minuto per minuto e le formazioni con la panchina appena pubblicate, di solito un'ora prima.",
                calendario="Calendario e risultati 2026-27",
@@ -461,7 +463,7 @@ UI_EXTRA = {
                sinHistorial="Nessuna notizia registrata per questa squadra nello storico, per ora.",
                aplazado="Rinviata", suspendido="Annullata",
                mesesCortos=["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]),
-    "zh": dict(directoTitulo="比赛直播", proximoPartido="下一场比赛",
+    "zh": dict(directoTitulo="比赛直播", jornada="第{n}轮", jornadaNota="本轮全部赛果，时间为西班牙本土时间。实时比分：ESPN，每分钟更新。", proximoPartido="下一场比赛",
                ultimoPartido="上一场比赛",
                directoNota="实时比分（从0-0开始）、逐分钟文字直播以及含替补的阵容公布后会出现在这里，通常在开球前一小时。",
                calendario="2026-27赛程与赛果",
@@ -472,6 +474,62 @@ UI_EXTRA = {
                mesesCortos=["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"]),
 }
 for _idioma, _extra in UI_EXTRA.items():
+    UI[_idioma].update(_extra)
+
+# Crecimiento (2026-12-31): compartir, YouTube, hubs de liga, RSS.
+YOUTUBE_URL = "https://www.youtube.com/@FichajesdeInvierno"
+UI_CRECIMIENTO = {
+ "es": dict(compartir="Compartir", copiar="Copiar enlace", copiado="¡Enlace copiado!",
+   youtube="Mundo Fichaje en YouTube", youtubeCta="El mercado también en vídeo: síguenos en YouTube",
+   sigueTitulo="Sigue el mercado en directo", sigueTexto="Última hora, clasificación, jornada y fichas de cada equipo, actualizados en cada ronda.",
+   verLiga="Fichajes de {l}", ligaTitulo="Fichajes {l}: rumores, oficiales y última hora | Mundo Fichaje",
+   ligaDesc="Todo el mercado de {l}: rumores, fichajes oficiales, altas, bajas, clasificación y resultados de la jornada, actualizado en cada ronda.",
+   ligaIntro="El mercado de {l} en un solo sitio: las noticias más recientes, la clasificación con la jornada actual y la ficha de cada equipo con su calendario, lesionados y movimientos.",
+   noticiasLiga="Últimas noticias de {l}", equiposLiga="Equipos de {l}", sinNoticiasLiga="Todavía no hay noticias de esta liga en la web."),
+ "en": dict(compartir="Share", copiar="Copy link", copiado="Link copied!",
+   youtube="Mundo Fichaje on YouTube", youtubeCta="The market on video too: follow us on YouTube",
+   sigueTitulo="Follow the market live", sigueTexto="Breaking news, standings, matchday results and every club page, updated each round.",
+   verLiga="{l} transfers", ligaTitulo="{l} transfers: rumours, done deals and breaking news | Mundo Fichaje",
+   ligaDesc="The whole {l} market: rumours, done deals, ins, outs, standings and matchday results, updated each round.",
+   ligaIntro="The {l} market in one place: the latest stories, the standings with the current matchday and every club page with fixtures, injuries and moves.",
+   noticiasLiga="Latest {l} news", equiposLiga="{l} clubs", sinNoticiasLiga="No news from this league on the site yet."),
+ "fr": dict(compartir="Partager", copiar="Copier le lien", copiado="Lien copié !",
+   youtube="Mundo Fichaje sur YouTube", youtubeCta="Le mercato aussi en vidéo : suivez-nous sur YouTube",
+   sigueTitulo="Suivez le mercato en direct", sigueTexto="Dernières infos, classement, journée et fiches de chaque club, mis à jour à chaque ronde.",
+   verLiga="Mercato {l}", ligaTitulo="Mercato {l} : rumeurs, officiels et dernières infos | Mundo Fichaje",
+   ligaDesc="Tout le mercato de {l} : rumeurs, transferts officiels, arrivées, départs, classement et résultats de la journée.",
+   ligaIntro="Le mercato de {l} au même endroit : les dernières nouvelles, le classement avec la journée en cours et la fiche de chaque club.",
+   noticiasLiga="Dernières nouvelles de {l}", equiposLiga="Clubs de {l}", sinNoticiasLiga="Pas encore de nouvelles de ce championnat sur le site."),
+ "de": dict(compartir="Teilen", copiar="Link kopieren", copiado="Link kopiert!",
+   youtube="Mundo Fichaje auf YouTube", youtubeCta="Der Markt auch als Video: Folge uns auf YouTube",
+   sigueTitulo="Den Markt live verfolgen", sigueTexto="Eilmeldungen, Tabelle, Spieltag und jede Vereinsseite, bei jeder Runde aktualisiert.",
+   verLiga="Transfers {l}", ligaTitulo="Transfers {l}: Gerüchte, fixierte Deals und Eilmeldungen | Mundo Fichaje",
+   ligaDesc="Der ganze Markt der {l}: Gerüchte, fixierte Transfers, Zugänge, Abgänge, Tabelle und Spieltagsergebnisse.",
+   ligaIntro="Der Markt der {l} an einem Ort: die neuesten Meldungen, die Tabelle mit dem aktuellen Spieltag und jede Vereinsseite.",
+   noticiasLiga="Neueste Meldungen: {l}", equiposLiga="Vereine der {l}", sinNoticiasLiga="Noch keine Meldungen aus dieser Liga auf der Seite."),
+ "ca": dict(compartir="Comparteix", copiar="Copia l'enllaç", copiado="Enllaç copiat!",
+   youtube="Mundo Fichaje a YouTube", youtubeCta="El mercat també en vídeo: segueix-nos a YouTube",
+   sigueTitulo="Segueix el mercat en directe", sigueTexto="Última hora, classificació, jornada i fitxes de cada equip, actualitzats a cada ronda.",
+   verLiga="Fitxatges de {l}", ligaTitulo="Fitxatges {l}: rumors, oficials i última hora | Mundo Fichaje",
+   ligaDesc="Tot el mercat de {l}: rumors, fitxatges oficials, altes, baixes, classificació i resultats de la jornada.",
+   ligaIntro="El mercat de {l} en un sol lloc: les notícies més recents, la classificació amb la jornada actual i la fitxa de cada equip.",
+   noticiasLiga="Últimes notícies de {l}", equiposLiga="Equips de {l}", sinNoticiasLiga="Encara no hi ha notícies d'aquesta lliga a la web."),
+ "it": dict(compartir="Condividi", copiar="Copia il link", copiado="Link copiato!",
+   youtube="Mundo Fichaje su YouTube", youtubeCta="Il mercato anche in video: seguici su YouTube",
+   sigueTitulo="Segui il mercato in diretta", sigueTexto="Ultim'ora, classifica, giornata e schede di ogni squadra, aggiornate a ogni giro.",
+   verLiga="Calciomercato {l}", ligaTitulo="Calciomercato {l}: voci, ufficiali e ultim'ora | Mundo Fichaje",
+   ligaDesc="Tutto il mercato di {l}: voci, trasferimenti ufficiali, acquisti, cessioni, classifica e risultati della giornata.",
+   ligaIntro="Il mercato di {l} in un unico posto: le notizie più recenti, la classifica con la giornata in corso e la scheda di ogni squadra.",
+   noticiasLiga="Ultime notizie di {l}", equiposLiga="Squadre di {l}", sinNoticiasLiga="Ancora nessuna notizia di questo campionato sul sito."),
+ "zh": dict(compartir="分享", copiar="复制链接", copiado="链接已复制！",
+   youtube="YouTube 上的 Mundo Fichaje", youtubeCta="转会市场也有视频：在 YouTube 上关注我们",
+   sigueTitulo="实时关注转会市场", sigueTexto="最新消息、积分榜、本轮赛果和每支球队的页面，每轮更新。",
+   verLiga="{l}转会", ligaTitulo="{l}转会：传闻、官方与最新消息 | Mundo Fichaje",
+   ligaDesc="{l}的全部转会动态：传闻、官方转会、引援、离队、积分榜和本轮赛果，每轮更新。",
+   ligaIntro="{l}转会市场一站看全：最新新闻、含本轮赛果的积分榜，以及每支球队的赛程、伤病和动态页面。",
+   noticiasLiga="{l}最新新闻", equiposLiga="{l}球队", sinNoticiasLiga="本站暂无该联赛新闻。"),
+}
+for _idioma, _extra in UI_CRECIMIENTO.items():
     UI[_idioma].update(_extra)
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E"
@@ -524,6 +582,18 @@ def url_clasificacion(idioma, liga):
 
 def ruta_clasificacion(idioma, liga):
     return RAIZ / prefijo(idioma) / "clasificacion" / f"{SLUG_LIGA[liga]}.html"
+
+
+def url_liga(idioma, liga):
+    return f"{BASE}/{prefijo(idioma)}liga/{SLUG_LIGA[liga]}.html"
+
+
+def ruta_liga(idioma, liga):
+    return RAIZ / prefijo(idioma) / "liga" / f"{SLUG_LIGA[liga]}.html"
+
+
+def url_rss(idioma):
+    return f"{BASE}/{prefijo(idioma)}rss.xml"
 
 
 def fecha_larga(iso, idioma):
@@ -678,6 +748,7 @@ def cabecera(idioma, url_por_idioma):
   <div class="cabecera-barra">
     <a class="marca-mini" href="/" aria-label="Mundo Fichaje"><span class="marca-mf" aria-hidden="true">MF</span><span class="marca-nombre">MUNDO <b>FICHAJE</b></span></a>
     <nav class="idiomas-estaticos" aria-label="Idioma / Language">{enlaces}</nav>
+    <a class="enlace-youtube" href="{YOUTUBE_URL}" target="_blank" rel="noopener" aria-label="{esc(u["youtube"])}">▶ YouTube</a>
   </div>
   <div class="cabecera-inner">
     <a class="logo" href="/"><span class="logo-mundo">MUNDO</span><span class="logo-fichaje">FICHAJE</span></a>
@@ -691,7 +762,7 @@ def pie(idioma):
     return f"""<footer class="pie">
   <p>{u["pie1"]}</p>
   <p class="pie-nota">{esc(u["pieNota1"])}</p>
-  <p class="pie-enlaces"><a href="/privacidad.html">{esc(u["privacidad"])}</a> · <a href="/cookies.html">{esc(u["cookies"])}</a> · <button type="button" class="pie-cookies" data-abrir-consentimiento>{esc(u["configurar"])}</button></p>
+  <p class="pie-enlaces"><a href="{YOUTUBE_URL}" target="_blank" rel="noopener">{esc(u["youtube"])}</a> · <a href="/{prefijo(idioma)}rss.xml">RSS</a> · <a href="/privacidad.html">{esc(u["privacidad"])}</a> · <a href="/cookies.html">{esc(u["cookies"])}</a> · <button type="button" class="pie-cookies" data-abrir-consentimiento>{esc(u["configurar"])}</button></p>
   <p class="pie-nota">{esc(u["pieNota2"])}</p>
 </footer>"""
 
@@ -732,6 +803,9 @@ def documento(idioma, titulo, descripcion, canonical, url_por_idioma, cuerpo,
 <meta name="description" content="{esc(descripcion)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="{esc(canonical)}">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#d90400">
+<link rel="alternate" type="application/rss+xml" title="Mundo Fichaje RSS" href="{esc(url_rss(idioma))}">
 {alternates(url_por_idioma)}
 <meta property="og:type" content="{og_tipo}">
 <meta property="og:site_name" content="Mundo Fichaje">
@@ -933,6 +1007,38 @@ def relacionadas(m, idioma, movimientos, clubes):
             f'<ul class="club-lista">{items}</ul></section>')
 
 
+
+def botones_compartir(idioma, titulo, url):
+    u = UI[idioma]
+    texto = quote(titulo)
+    enlace = quote(url, safe="")
+    return (f'<nav class="compartir" aria-label="{esc(u["compartir"])}">'
+            f'<span class="compartir-etiqueta">{esc(u["compartir"])}</span>'
+            f'<a class="compartir-boton compartir-whatsapp" target="_blank" rel="noopener" '
+            f'href="https://wa.me/?text={texto}%20{enlace}">WhatsApp</a>'
+            f'<a class="compartir-boton compartir-x" target="_blank" rel="noopener" '
+            f'href="https://twitter.com/intent/tweet?text={texto}&amp;url={enlace}">X</a>'
+            f'<a class="compartir-boton compartir-facebook" target="_blank" rel="noopener" '
+            f'href="https://www.facebook.com/sharer/sharer.php?u={enlace}">Facebook</a>'
+            f'<a class="compartir-boton compartir-telegram" target="_blank" rel="noopener" '
+            f'href="https://t.me/share/url?url={enlace}&amp;text={texto}">Telegram</a>'
+            f'<button type="button" class="compartir-boton compartir-copiar" '
+            f'data-copiar-enlace="{esc(url)}" data-copiado="{esc(u["copiado"])}">{esc(u["copiar"])}</button></nav>')
+
+
+def bloque_sigue(idioma, liga=None):
+    u = UI[idioma]
+    enlaces = [f'<a href="/">{esc(u["inicio"])}</a>']
+    if liga in SLUG_LIGA:
+        enlaces.append(f'<a href="/{prefijo(idioma)}liga/{SLUG_LIGA[liga]}.html">{esc(u["verLiga"].format(l=liga))}</a>')
+        enlaces.append(f'<a href="/{prefijo(idioma)}clasificacion/{SLUG_LIGA[liga]}.html">{esc(u["clasificacionDe"].format(l=liga))}</a>')
+    enlaces.append(f'<a href="{YOUTUBE_URL}" target="_blank" rel="noopener">{esc(u["youtubeCta"])}</a>')
+    enlaces.append(f'<a href="/{prefijo(idioma)}rss.xml">RSS</a>')
+    return (f'<aside class="sigue-mercado"><h2>{esc(u["sigueTitulo"])}</h2>'
+            f'<p>{esc(u["sigueTexto"])}</p><p class="sigue-enlaces">'
+            + " · ".join(enlaces) + "</p></aside>")
+
+
 def pagina_noticia(m, idioma, movimientos, clubes):
     u = UI[idioma]
     a = articulo_de(m, idioma)
@@ -957,7 +1063,7 @@ def pagina_noticia(m, idioma, movimientos, clubes):
                                u["tipos"].get(m["tipo"], m["tipo"]),
                                u["estados"].get(m["estado"], m["estado"]), m["liga"]]),
         "author": {"@type": "Organization", "name": "Mundo Fichaje", "url": BASE + "/"},
-        "publisher": {"@type": "Organization", "name": "Mundo Fichaje", "url": BASE + "/",
+        "publisher": {"@type": "Organization", "name": "Mundo Fichaje", "url": BASE + "/", "sameAs": [YOUTUBE_URL],
                       "logo": {"@type": "ImageObject", "url": BASE + "/logo.svg"}},
         "mainEntityOfPage": {"@type": "WebPage", "@id": urls[idioma]},
         "isAccessibleForFree": True,
@@ -976,7 +1082,7 @@ def pagina_noticia(m, idioma, movimientos, clubes):
     corte = 2 if len(parrafos) >= 3 else 0
     cuerpo_html = "".join(parrafos[:corte]) + hueco_nativo(idioma) + "".join(parrafos[corte:])
     cuerpo = f"""{hueco_banner(idioma, "slot-cabecera")}
-<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <span>{esc(m["liga"])}</span> › <span aria-current="page">{esc(m["jugador"])}</span></nav>
+<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <a href="/{prefijo(idioma)}liga/{SLUG_LIGA.get(m["liga"], "laliga")}.html">{esc(m["liga"])}</a> › <span aria-current="page">{esc(m["jugador"])}</span></nav>
 <a class="boton-volver boton-volver-enlace" href="/">{esc(u["volver"])}</a>
 <article class="articulo">
 {cartel}
@@ -985,9 +1091,12 @@ def pagina_noticia(m, idioma, movimientos, clubes):
 {fila_etiquetas(m, idioma)}
 <h1>{esc(titular)}</h1>
 <p class="entradilla">{esc(a["entradilla"])}</p>
+{botones_compartir(idioma, titular, urls[idioma])}
 <div class="cuerpo-articulo">{cuerpo_html}</div>
 <p class="fuente fuente-articulo">{esc(u["fuente"])}: {esc(m["fuente"])} · <a href="{esc(m["url"])}" target="_blank" rel="noopener noreferrer">{esc(u["leerNoticia"])} ↗</a></p>
+{botones_compartir(idioma, titular, urls[idioma])}
 </article>
+{bloque_sigue(idioma, m["liga"])}
 {relacionadas(m, idioma, movimientos, clubes)}
 {hueco_banner(idioma, "slot-pie")}"""
     return documento(idioma, f"{titular} | Mundo Fichaje", descripcion, urls[idioma],
@@ -1155,6 +1264,92 @@ def seccion_clasificacion_club(slug_club, ficha, idioma, clubes):
             f'{esc(u["verClasificacion"])}</a> · {fuente_clasificacion(liga, idioma)}</p></section>')
 
 
+CODIGO_LIGA_ESPN = {"LaLiga": "esp.1", "Premier League": "eng.1",
+                    "Serie A": "ita.1", "Bundesliga": "ger.1", "Ligue 1": "fra.1"}
+
+
+def jornada_actual(liga):
+    """Jornada actual de la liga desde data/calendarios.json (Jose
+    2026-12-30): el bloque de partidos sin repetir equipo alrededor del
+    próximo partido (o del último si acabó hace <36 h y el siguiente
+    tarda más), expandiendo ±6 días. El número sale de los partidos
+    anteriores al bloque / partidos por jornada. ESPN no marca el
+    número de jornada; con aplazados es la mejor derivación posible.
+    Devuelve (numero, [partidos]) o (None, [])."""
+    from datetime import datetime, timezone, timedelta
+    partidos = sorted((p for p in CALENDARIOS.get("partidos") or []
+                       if p["liga"] == liga), key=lambda p: p["fecha"])
+    if not partidos:
+        return None, []
+    def momento(p):
+        return datetime.fromisoformat(p["fecha"].replace("Z", "+00:00"))
+    ahora = datetime.now(timezone.utc)
+    por_jornada = max(1, len({t for p in partidos
+                              for t in (p["local"], p["visitante"])}) // 2)
+    def bloque(ancla):
+        # Segmento completo de una jornada (10/9 partidos, sin repetir
+        # equipo) que contiene el ancla, con el menor span de fechas:
+        # así un partido de hoy no se mezcla con la jornada anterior.
+        mejor = None
+        for ini in range(max(0, ancla - por_jornada + 1),
+                         min(ancla, len(partidos) - por_jornada) + 1):
+            segmento = partidos[ini:ini + por_jornada]
+            equipos = [t for p in segmento for t in (p["local"], p["visitante"])]
+            if len(set(equipos)) != len(equipos):
+                continue
+            span = momento(segmento[-1]) - momento(segmento[0])
+            if mejor is None or span < mejor[0]:
+                mejor = (span, ini, ini + por_jornada - 1)
+        if mejor:
+            return mejor[1], mejor[2]
+        return ancla, ancla
+    ancla = next((i for i, p in enumerate(partidos)
+                  if momento(p) > ahora - timedelta(hours=5)), len(partidos) - 1)
+    ini, fin = bloque(ancla)
+    if momento(partidos[ini]) - ahora > timedelta(hours=36) and ini > 0:
+        ini2, fin2 = bloque(ini - 1)
+        if ahora - momento(partidos[fin2]) < timedelta(hours=36):
+            ini, fin = ini2, fin2
+    return ini // por_jornada + 1, partidos[ini:fin + 1]
+
+
+def seccion_jornada(liga, idioma, clubes):
+    """Jornada actual con todos sus resultados junto a la clasificación
+    (Jose 2026-12-30). directo.js refresca los marcadores cada minuto
+    en ventana de partido desde ESPN, sin publicar snapshots."""
+    u = UI[idioma]
+    numero, partidos = jornada_actual(liga)
+    if not partidos:
+        return ""
+    filas = []
+    for partido in partidos:
+        local = nombre_corto(partido["local"], clubes)
+        visitante = nombre_corto(partido["visitante"], clubes)
+        if partido["estado"] == "jugado":
+            centro = (f'<b class="cal-marcador" data-jornada-marcador>'
+                      f'{partido["goles_local"]}-{partido["goles_visitante"]}</b>')
+        elif partido["estado"] in ("aplazado", "suspendido"):
+            centro = f'<span class="cal-estado">{esc(u[partido["estado"]])}</span>'
+        else:
+            centro = '<b class="cal-marcador" data-jornada-marcador>-</b>'
+        filas.append(
+            f'<li class="cal-partido jornada-partido" data-jornada-evento="{esc(partido["id"])}" '
+            f'data-jornada-fecha="{esc(partido["fecha"])}">'
+            f'<time datetime="{esc(partido["fecha"])}">'
+            f'{esc(fecha_hora_partido(partido["fecha"], idioma))}</time>'
+            f'<span class="cal-equipos">'
+            f'<a href="/{prefijo(idioma)}club/{partido["local"]}.html">'
+            f'{escudo_mini(local, clubes)}{esc(local)}</a> {centro} '
+            f'<a href="/{prefijo(idioma)}club/{partido["visitante"]}.html">'
+            f'{escudo_mini(visitante, clubes)}{esc(visitante)}</a>'
+            f' <span class="jornada-estado" data-jornada-estado></span></span></li>')
+    return (f'<section class="club-seccion seccion-jornada" data-mf-jornada '
+            f'data-codigo="{esc(CODIGO_LIGA_ESPN.get(liga, ""))}" data-idioma="{idioma}">'
+            f'<h2>{esc(u["jornada"].format(n=numero))} · {esc(liga)}</h2>'
+            f'<ol class="calendario-lista jornada-lista">{"".join(filas)}</ol>'
+            f'<p class="club-fuente">{esc(u["jornadaNota"])}</p></section>')
+
+
 def pagina_clasificacion(liga, idioma, clubes):
     u = UI[idioma]
     urls = {i: url_clasificacion(i, liga) for i in IDIOMAS}
@@ -1166,17 +1361,21 @@ def pagina_clasificacion(liga, idioma, clubes):
              f'{json.dumps(jsonld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}'
              f'</script>\n')
     cuerpo = f"""{hueco_banner(idioma, "slot-cabecera")}
-<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <span>{esc(liga)}</span> › <span aria-current="page">{esc(u["clasificacion"])}</span></nav>
+<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <a href="/{prefijo(idioma)}liga/{SLUG_LIGA[liga]}.html">{esc(liga)}</a> › <span aria-current="page">{esc(u["clasificacion"])}</span></nav>
 <a class="boton-volver boton-volver-enlace" href="/">{esc(u["volver"])}</a>
 <article class="ficha-club">
 <h1>{esc(u["clasificacionDe"].format(l=liga))}</h1>
 <p class="club-intro">{esc(u["clasifIntro"].format(l=liga))}</p>
 <section class="club-seccion">{tabla_clasificacion(liga, idioma, clubes=clubes)}
 <p class="club-fuente">{fuente_clasificacion(liga, idioma)}</p></section>
+{seccion_jornada(liga, idioma, clubes)}
+{botones_compartir(idioma, titulo, urls[idioma])}
 </article>
+{bloque_sigue(idioma, liga)}
 {hueco_banner(idioma, "slot-pie")}"""
     return documento(idioma, titulo, descripcion, urls[idioma], urls, cuerpo,
-                     og_tipo="website", extra_head=extra)
+                     og_tipo="website", extra_head=extra,
+                     scripts_extra='<script src="/directo.js" defer></script>\n')
 
 
 # --- Calendario, directo e historial (2026-12-30) ---
@@ -1406,7 +1605,7 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
     seccion = lambda titulo_s, lista: (f'<section class="club-seccion"><h2>{esc(titulo_s)}</h2>'
                                        f'{lista_club(lista, idioma, clubes)}</section>')
     cuerpo = f"""{hueco_banner(idioma, "slot-cabecera")}
-<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <span>{esc(ficha.get("liga") or "")}</span> › <span aria-current="page">{esc(ficha["nombre"])}</span></nav>
+<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <a href="/{prefijo(idioma)}liga/{SLUG_LIGA.get(ficha.get("liga"), "laliga")}.html">{esc(ficha.get("liga") or "")}</a> › <span aria-current="page">{esc(ficha["nombre"])}</span></nav>
 <a class="boton-volver boton-volver-enlace" href="/">{esc(u["volver"])}</a>
 <article class="ficha-club">
 <header class="club-cabecera">
@@ -1429,12 +1628,133 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
 {hueco_nativo(idioma)}
 {seccion_resumen_plantilla(u["altas"], altas, u["sinAltasOficiales"], idioma, clubes)}
 {seccion_resumen_plantilla(u["bajas"], bajas, u["sinBajasOficiales"], idioma, clubes)}
+{botones_compartir(idioma, titulo, urls[idioma])}
 </article>
+{bloque_sigue(idioma, ficha.get("liga"))}
 {hueco_banner(idioma, "slot-pie")}"""
     return documento(idioma, titulo, descripcion, urls[idioma], urls, cuerpo,
                      og_tipo="website", imagen=imagen, imagen_alt=ficha["nombre"],
                      extra_head=extra,
                      scripts_extra='<script src="/directo.js" defer></script>\n')
+
+
+
+def pagina_liga(liga, idioma, movimientos, clubes):
+    u = UI[idioma]
+    urls = {i: url_liga(i, liga) for i in IDIOMAS}
+    titulo = u["ligaTitulo"].format(l=liga)
+    descripcion = recortar(u["ligaDesc"].format(l=liga), 90 if idioma == "zh" else 160)
+    de_liga = [m for m in movimientos if m["liga"] == liga]
+    noticias = lista_club(de_liga[:20], idioma, clubes) if de_liga else f'<p class="club-vacio">{esc(u["sinNoticiasLiga"])}</p>'
+    equipos = "".join(
+        f'<li><a href="/{prefijo(idioma)}club/{slug_club}.html">'
+        f'{escudo_mini(ficha["nombre"], clubes)}{esc(ficha["nombre"])}</a></li>'
+        for slug_club, ficha in clubes.fichas.items() if ficha.get("liga") == liga)
+    jsonld = {"@context": "https://schema.org", "@type": "CollectionPage",
+              "name": titulo, "description": descripcion, "url": urls[idioma],
+              "inLanguage": idioma,
+              "publisher": {"@type": "Organization", "name": "Mundo Fichaje",
+                            "url": BASE + "/", "sameAs": [YOUTUBE_URL]}}
+    extra = (f'<script type="application/ld+json">'
+             f'{json.dumps(jsonld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}'
+             f'</script>\n')
+    cuerpo = f"""{hueco_banner(idioma, "slot-cabecera")}
+<nav class="migas" aria-label="Breadcrumb"><a href="/">{esc(u["inicio"])}</a> › <span aria-current="page">{esc(liga)}</span></nav>
+<a class="boton-volver boton-volver-enlace" href="/">{esc(u["volver"])}</a>
+<article class="ficha-club">
+<h1>{esc(u["verLiga"].format(l=liga))}</h1>
+<p class="club-intro">{esc(u["ligaIntro"].format(l=liga))}</p>
+{botones_compartir(idioma, titulo, urls[idioma])}
+<section class="club-seccion"><h2>{esc(u["noticiasLiga"].format(l=liga))}</h2>{noticias}</section>
+<section class="club-seccion">{tabla_clasificacion(liga, idioma, clubes=clubes)}
+<p class="club-fuente">{fuente_clasificacion(liga, idioma)} · <a href="/{prefijo(idioma)}clasificacion/{SLUG_LIGA[liga]}.html">{esc(u["verClasificacion"])}</a></p></section>
+{seccion_jornada(liga, idioma, clubes)}
+<section class="club-seccion"><h2>{esc(u["equiposLiga"].format(l=liga))}</h2><ul class="equipos-liga">{equipos}</ul></section>
+</article>
+{bloque_sigue(idioma, liga)}
+{hueco_banner(idioma, "slot-pie")}"""
+    return documento(idioma, titulo, descripcion, urls[idioma], urls, cuerpo,
+                     og_tipo="website", extra_head=extra,
+                     scripts_extra='<script src="/directo.js" defer></script>\n')
+
+
+def fecha_rss(m):
+    marca = str(m.get("ultima_hora_en") or "")
+    try:
+        return datetime.fromisoformat(marca.replace("Z", "+00:00"))
+    except ValueError:
+        pass
+    try:
+        return datetime.fromisoformat(m["fecha"]).replace(tzinfo=timezone.utc)
+    except ValueError:
+        return datetime.now(timezone.utc)
+
+
+def rss_idioma(idioma, movimientos):
+    items = []
+    for m in movimientos[:50]:
+        a = articulo_de(m, idioma)
+        url = url_noticia(idioma, m["id"])
+        foto = (f'\n      <media:content url="{esc(m["foto_url"])}" medium="image"/>'
+                if m.get("foto_url") else "")
+        items.append(f"""    <item>
+      <title>{esc(a["titular"])}</title>
+      <link>{esc(url)}</link>
+      <guid isPermaLink="true">{esc(url)}</guid>
+      <pubDate>{format_datetime(fecha_rss(m))}</pubDate>
+      <category>{esc(m["liga"])}</category>
+      <description>{esc(recortar(detalle_de(m, idioma), 300))}</description>{foto}
+    </item>""")
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Mundo Fichaje</title>
+    <link>{BASE}/</link>
+    <atom:link href="{esc(url_rss(idioma))}" rel="self" type="application/rss+xml"/>
+    <description>{esc(UI[idioma]["lema"])}</description>
+    <language>{idioma}</language>
+{chr(10).join(items)}
+  </channel>
+</rss>
+"""
+
+
+def sitemap_noticias(movimientos):
+    # Sitemap de noticias (Google News): solo historias de las últimas 48 h.
+    ahora = datetime.now(timezone.utc)
+    urls = []
+    for m in movimientos:
+        cuando = fecha_rss(m)
+        if ahora - cuando <= timedelta(hours=48):
+            urls.append(f"""  <url>
+    <loc>{esc(url_noticia("es", m["id"]))}</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>{cuando.isoformat()}</news:publication_date>
+      <news:title>{esc(m["articulo"]["titular"])}</news:title>
+    </news:news>
+  </url>""")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+            + "\n".join(urls) + "\n</urlset>\n")
+
+
+MANIFEST = """{
+  "name": "Mundo Fichaje",
+  "short_name": "Mundo Fichaje",
+  "description": "Rumores, oficiales y última hora del mercado de fichajes",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d90400",
+  "icons": [
+    {"src": "/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
+"""
 
 
 LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
@@ -1487,10 +1807,18 @@ def main():
                      pagina_clasificacion(liga, idioma, clubes), generados)
             urls_sitemap.append((url_clasificacion(idioma, liga),
                                  CLASIFICACIONES["ligas"][liga].get("actualizado") or actualizado))
+            escribir(ruta_liga(idioma, liga),
+                     pagina_liga(liga, idioma, movimientos, clubes), generados)
+            urls_sitemap.append((url_liga(idioma, liga), actualizado))
+        escribir(RAIZ / prefijo(idioma) / "rss.xml",
+                 rss_idioma(idioma, movimientos), generados)
 
     escribir(RAIZ / "logo.svg", LOGO_SVG, generados)
+    escribir(RAIZ / "manifest.webmanifest", MANIFEST, generados)
+    escribir(RAIZ / "sitemap-noticias.xml", sitemap_noticias(movimientos), generados)
     escribir(RAIZ / "robots.txt",
-             f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n", generados)
+             f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n"
+             f"Sitemap: {BASE}/sitemap-noticias.xml\n", generados)
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, lastmod in urls_sitemap:
@@ -1508,9 +1836,10 @@ def main():
     for m in movimientos:
         enlaces.append(f'<li><a href="noticia/{m["id"]}.html">'
                        f'{esc(m["articulo"]["titular"])}</a></li>')
-    enlaces.append("</ul><h2>Clasificaciones</h2><ul>")
+    enlaces.append("</ul><h2>Ligas y clasificaciones</h2><ul>")
     for liga, slug_liga in SLUG_LIGA.items():
-        enlaces.append(f'<li><a href="clasificacion/{slug_liga}.html">Clasificación {esc(liga)}</a></li>')
+        enlaces.append(f'<li><a href="liga/{slug_liga}.html">Fichajes {esc(liga)}</a> · '
+                       f'<a href="clasificacion/{slug_liga}.html">Clasificación {esc(liga)}</a></li>')
     enlaces.append("</ul><h2>Clubes</h2><ul>")
     for slug_club, ficha in clubes.fichas.items():
         enlaces.append(f'<li><a href="club/{slug_club}.html">{esc(ficha["nombre"])}</a></li>')
@@ -1528,7 +1857,7 @@ def main():
     # Limpieza: páginas generadas de historias/clubes que ya no existen.
     borradas = 0
     for idioma in IDIOMAS:
-        for carpeta in ("noticia", "club", "clasificacion"):
+        for carpeta in ("noticia", "club", "clasificacion", "liga"):
             directorio = RAIZ / prefijo(idioma) / carpeta
             if directorio.is_dir():
                 for archivo in directorio.glob("*.html"):

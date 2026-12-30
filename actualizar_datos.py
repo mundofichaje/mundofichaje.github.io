@@ -377,6 +377,22 @@ def main() -> int:
                     faltan.append(str(ruta.relative_to(raiz)))
                 elif url not in texto_sitemap:
                     errores.append(f"sitemap.xml no lista {url}: regenerar páginas")
+        for liga, slug_liga in LIGAS.items():
+            for idioma in idiomas:
+                prefijo = "" if idioma == "es" else idioma + "/"
+                ruta = raiz / prefijo / "liga" / f"{slug_liga}.html"
+                url = f"https://mundofichaje.github.io/{prefijo}liga/{slug_liga}.html"
+                if not ruta.exists() or ruta.stat().st_size == 0:
+                    faltan.append(str(ruta.relative_to(raiz)))
+                elif url not in texto_sitemap:
+                    errores.append(f"sitemap.xml no lista {url}: regenerar páginas")
+        for idioma in idiomas:
+            prefijo = "" if idioma == "es" else idioma + "/"
+            if not (raiz / prefijo / "rss.xml").exists():
+                errores.append(f"Falta {prefijo}rss.xml: regenerar páginas")
+        for nombre in ("manifest.webmanifest", "sitemap-noticias.xml"):
+            if not (raiz / nombre).exists():
+                errores.append(f"Falta {nombre}: regenerar páginas")
         for slug_club in slugs_club:
             for idioma in idiomas:
                 prefijo = "" if idioma == "es" else idioma + "/"

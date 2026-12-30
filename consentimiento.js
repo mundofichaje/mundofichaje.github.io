@@ -171,13 +171,12 @@
      inyectado en esta sesión (sessionStorage). Nunca bloquea el clic. */
   var popunderProgramado = false;
   function programarPopunder() {
-    if (popunderProgramado || leerEleccion() !== ACEPTADO) {
-      return;
-    }
+    /* 2026-12-31: ya NO se inyecta solo tras 1,5 s. El popunder solo se
+       arma con el clic real en imagen/titular de una noticia
+       (app.js llama a MF_popunderAlClic en [data-mf-popunder]), máximo
+       una vez por sesión y tras aceptar cookies. Menos agresivo y sin
+       espantar al lector que llega de Google o YouTube. */
     popunderProgramado = true;
-    /* Diferido: da tiempo a que el visitante llegue a una noticia;
-       el script queda armado para el clic en la imagen/titular. */
-    window.setTimeout(function () { window.MF_popunderAlClic(); }, 1500);
   }
   window.MF_popunderAlClic = function () {
     try {
@@ -219,8 +218,28 @@
     }
   };
 
+  /* Medición: hueco preparado para Google Analytics. Jose debe dar el
+     ID de medición (G-...) de su propiedad; mientras esté vacío no se
+     carga ningún rastreador. Con ID, solo se carga tras aceptar cookies,
+     igual que la publicidad. */
+  var GA_ID = "";
+  function cargarMedicion() {
+    if (!GA_ID || leerEleccion() !== ACEPTADO || document.getElementById("mf-ga")) {
+      return;
+    }
+    var s = document.createElement("script");
+    s.id = "mf-ga"; s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID, { anonymize_ip: true });
+  }
+
   function cargarPublicidad() {
     programarPopunder();
+    cargarMedicion();
     var huecoArticulo = document.querySelector("[data-adsterra-nativo-articulo]");
     var enArticulo = huecoArticulo ? pintarNativoArticulo(huecoArticulo) : 0;
     if (publicidadCargada) {

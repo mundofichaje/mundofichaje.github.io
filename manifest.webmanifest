@@ -1,0 +1,14 @@
+{
+  "name": "Mundo Fichaje",
+  "short_name": "Mundo Fichaje",
+  "description": "Rumores, oficiales y última hora del mercado de fichajes",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d90400",
+  "icons": [
+    {"src": "/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}

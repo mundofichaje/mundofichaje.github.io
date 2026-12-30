@@ -1260,6 +1260,24 @@ window.ESCUDOS = {
    "alias": [
     "West Ham United"
    ]
+  },
+  {
+   "nombre": "Mallorca",
+   "buscar": "Mallorca",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e0/Rcd_mallorca.svg/250px-Rcd_mallorca.svg.png",
+   "iniciales": "MAL",
+   "color1": "#e20613",
+   "color2": "#111111",
+   "liga": ""
+  },
+  {
+   "nombre": "Alcorcón",
+   "buscar": "Alcorcón",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/AD_Alcorc%C3%B3n_logo.svg/250px-AD_Alcorc%C3%B3n_logo.svg.png",
+   "iniciales": "ALC",
+   "color1": "#f7c600",
+   "color2": "#111111",
+   "liga": ""
   }
  ]
 };

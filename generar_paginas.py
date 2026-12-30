@@ -91,18 +91,18 @@ PAISES = {
 # coinciden con el diccionario I18N de app.js (misma voz en toda la web).
 UI = {
     "es": dict(lema="Rumores, oficiales y última hora del mercado", volver="← Volver a la portada",
-               inicio="Inicio", ultimaHora="ÚLTIMA HORA", fuente="Fuente", leerNoticia="Leer la noticia",
+               inicio="Inicio", ultimaHora="ÚLTIMA HORA", fuente="Fuentes", leerNoticia="Leer la noticia",
                foto="Foto", fotosReales="Fotos reales", origen="origen", destino="destino",
                publicidad="Publicidad", publicidadAria="Espacio publicitario",
                estados={"Oficial": "Oficial", "Muy cerca": "Muy cerca", "Rumor": "Rumor"},
                tipos={"Fichaje": "Fichaje", "Cesión": "Cesión", "Salida": "Salida",
-                      "Renovación": "Renovación", "Lesión": "Lesión"},
+                      "Renovación": "Renovación", "Lesión": "Lesión", "Plantilla": "Plantilla"},
                altPartido="{j} en un partido", altDiptico="Díptico de fotografías reales de partido: {a} y {b}",
                altFotoClub="{a}, club de origen", altFotoClub2="{a}, club de destino",
                deA="De {a} a {b}", relacionadas="Más noticias del mercado", agenteLibre="Agente libre", destinoConcretar="Destino por concretar",
                clubLiga="Liga", clubFundacion="Fundación", clubEstadio="Estadio", clubAforo="Aforo",
                clubCiudad="Ciudad", clubPais="País", datosFuente="Datos: Wikipedia",
-               noticiasClub="Noticias del equipo", altas="Altas", bajas="Bajas", lesionados="Lesionados",
+               noticiasClub="Noticias del equipo", altas="Altas", bajas="Bajas", lesionados="Lesionados", sinAltasOficiales="Sin altas oficiales todavía", sinBajasOficiales="Sin bajas oficiales todavía",
                sinMovimientosClub="Sin movimientos registrados en la web todavía",
                equipaciones="Equipaciones 2026-27", primeraEquipacion="Primera equipación",
                segundaEquipacion="Segunda equipación", terceraEquipacion="Tercera equipación",
@@ -136,18 +136,18 @@ UI = {
                privacidad="Política de privacidad", cookies="Política de cookies", configurar="Configurar cookies",
                pieNota2="Fotos de jugadores: Wikimedia Commons con licencia libre, autor y licencia en cada noticia. Cuando no hay foto libre, se usa un díptico de fotografías reales de partido."),
     "en": dict(lema="Transfer rumours, done deals and latest market news", volver="← Back to the front page",
-               inicio="Home", ultimaHora="BREAKING", fuente="Source", leerNoticia="Read the story",
+               inicio="Home", ultimaHora="BREAKING", fuente="Sources", leerNoticia="Read the story",
                foto="Photo", fotosReales="Real photos", origen="origin", destino="destination",
                publicidad="Advertisement", publicidadAria="Advertising space",
                estados={"Oficial": "Official", "Muy cerca": "Very close", "Rumor": "Rumour"},
                tipos={"Fichaje": "Signing", "Cesión": "Loan", "Salida": "Departure",
-                      "Renovación": "Renewal", "Lesión": "Injury"},
+                      "Renovación": "Renewal", "Lesión": "Injury", "Plantilla": "Squad news"},
                altPartido="{j} in a match", altDiptico="Diptych of real match photographs: {a} and {b}",
                altFotoClub="{a}, the club he is leaving", altFotoClub2="{a}, the destination club",
                deA="From {a} to {b}", relacionadas="More transfer news", agenteLibre="Free agent", destinoConcretar="Destination to be decided",
                clubLiga="League", clubFundacion="Founded", clubEstadio="Stadium", clubAforo="Capacity",
                clubCiudad="City", clubPais="Country", datosFuente="Data: Wikipedia",
-               noticiasClub="Team news", altas="Arrivals", bajas="Departures", lesionados="Injured players",
+               noticiasClub="Team news", altas="Arrivals", bajas="Departures", lesionados="Injured players", sinAltasOficiales="No official arrivals yet", sinBajasOficiales="No official departures yet",
                sinMovimientosClub="No moves registered on this site yet",
                equipaciones="Kits 2026-27", primeraEquipacion="Home kit",
                segundaEquipacion="Away kit", terceraEquipacion="Third kit",
@@ -181,18 +181,18 @@ UI = {
                privacidad="Privacy policy", cookies="Cookie policy", configurar="Cookie settings",
                pieNota2="Player photos: Wikimedia Commons under a free licence, author and licence on each story. When no free photo exists, a diptych of real match photographs is used."),
     "fr": dict(lema="Rumeurs, officialisations et dernières nouvelles du mercato", volver="← Retour à la page d'accueil",
-               inicio="Accueil", ultimaHora="DERNIÈRE MINUTE", fuente="Source", leerNoticia="Lire l'article",
+               inicio="Accueil", ultimaHora="DERNIÈRE MINUTE", fuente="Sources", leerNoticia="Lire l'article",
                foto="Photo", fotosReales="Photos réelles", origen="origine", destino="destination",
                publicidad="Publicité", publicidadAria="Espace publicitaire",
                estados={"Oficial": "Officiel", "Muy cerca": "Très proche", "Rumor": "Rumeur"},
                tipos={"Fichaje": "Recrutement", "Cesión": "Prêt", "Salida": "Départ",
-                      "Renovación": "Prolongation", "Lesión": "Blessure"},
+                      "Renovación": "Prolongation", "Lesión": "Blessure", "Plantilla": "Effectif"},
                altPartido="{j} en match", altDiptico="Diptyque de photographies réelles de match : {a} et {b}",
                altFotoClub="{a}, club de départ", altFotoClub2="{a}, club de destination",
                deA="De {a} à {b}", relacionadas="Plus d'actualités du mercato", agenteLibre="Agent libre", destinoConcretar="Destination à déterminer",
                clubLiga="Championnat", clubFundacion="Fondation", clubEstadio="Stade", clubAforo="Capacité",
                clubCiudad="Ville", clubPais="Pays", datosFuente="Données : Wikipédia",
-               noticiasClub="Actualités de l'équipe", altas="Arrivées", bajas="Départs", lesionados="Blessés",
+               noticiasClub="Actualités de l'équipe", altas="Arrivées", bajas="Départs", lesionados="Blessés", sinAltasOficiales="Aucune arrivée officielle pour le moment", sinBajasOficiales="Aucun départ officiel pour le moment",
                sinMovimientosClub="Aucun mouvement enregistré sur le site pour le moment",
                equipaciones="Tenues 2026-27", primeraEquipacion="Tenue domicile",
                segundaEquipacion="Tenue extérieur", terceraEquipacion="Troisième tenue",
@@ -226,18 +226,18 @@ UI = {
                privacidad="Politique de confidentialité", cookies="Politique de cookies", configurar="Configurer les cookies",
                pieNota2="Photos des joueurs : Wikimedia Commons sous licence libre, auteur et licence sur chaque article. Quand il n'y a pas de photo libre, un diptyque de photographies réelles de match est utilisé."),
     "de": dict(lema="Gerüchte, offizielle Transfers und Aktuelles vom Markt", volver="← Zurück zur Startseite",
-               inicio="Start", ultimaHora="EILMELDUNG", fuente="Quelle", leerNoticia="Artikel lesen",
+               inicio="Start", ultimaHora="EILMELDUNG", fuente="Quellen", leerNoticia="Artikel lesen",
                foto="Foto", fotosReales="Echte Fotos", origen="Herkunft", destino="Ziel",
                publicidad="Werbung", publicidadAria="Werbefläche",
                estados={"Oficial": "Offiziell", "Muy cerca": "Sehr nah", "Rumor": "Gerücht"},
                tipos={"Fichaje": "Verpflichtung", "Cesión": "Leihe", "Salida": "Abgang",
-                      "Renovación": "Verlängerung", "Lesión": "Verletzung"},
+                      "Renovación": "Verlängerung", "Lesión": "Verletzung", "Plantilla": "Kader"},
                altPartido="{j} in einem Spiel", altDiptico="Diptychon echter Spielfotos: {a} und {b}",
                altFotoClub="{a}, abgebender Verein", altFotoClub2="{a}, Zielverein",
                deA="Von {a} zu {b}", relacionadas="Mehr vom Transfermarkt", agenteLibre="Vereinslos", destinoConcretar="Ziel noch offen",
                clubLiga="Liga", clubFundacion="Gründung", clubEstadio="Stadion", clubAforo="Kapazität",
                clubCiudad="Stadt", clubPais="Land", datosFuente="Daten: Wikipedia",
-               noticiasClub="Teamnachrichten", altas="Zugänge", bajas="Abgänge", lesionados="Verletzte",
+               noticiasClub="Teamnachrichten", altas="Zugänge", bajas="Abgänge", lesionados="Verletzte", sinAltasOficiales="Noch keine offiziellen Zugänge", sinBajasOficiales="Noch keine offiziellen Abgänge",
                sinMovimientosClub="Noch keine Transfers auf dieser Seite registriert",
                equipaciones="Trikots 2026-27", primeraEquipacion="Heimtrikot",
                segundaEquipacion="Auswärtstrikot", terceraEquipacion="Ausweichtrikot",
@@ -271,18 +271,18 @@ UI = {
                privacidad="Datenschutzerklärung", cookies="Cookie-Richtlinie", configurar="Cookies konfigurieren",
                pieNota2="Spielerfotos: Wikimedia Commons unter freier Lizenz, Autor und Lizenz in jedem Artikel. Gibt es kein freies Foto, wird ein Diptychon echter Spielfotos verwendet."),
     "ca": dict(lema="Rumors, oficials i última hora del mercat", volver="← Tornar a la portada",
-               inicio="Inici", ultimaHora="ÚLTIMA HORA", fuente="Font", leerNoticia="Llegeix la notícia",
+               inicio="Inici", ultimaHora="ÚLTIMA HORA", fuente="Fonts", leerNoticia="Llegeix la notícia",
                foto="Foto", fotosReales="Fotos reals", origen="origen", destino="destinació",
                publicidad="Publicitat", publicidadAria="Espai publicitari",
                estados={"Oficial": "Oficial", "Muy cerca": "Molt a prop", "Rumor": "Rumor"},
                tipos={"Fichaje": "Fitxatge", "Cesión": "Cessió", "Salida": "Sortida",
-                      "Renovación": "Renovació", "Lesión": "Lesió"},
+                      "Renovación": "Renovació", "Lesión": "Lesió", "Plantilla": "Plantilla"},
                altPartido="{j} en un partit", altDiptico="Díptic de fotografies reals de partit: {a} i {b}",
                altFotoClub="{a}, club d'origen", altFotoClub2="{a}, club de destinació",
                deA="De {a} a {b}", relacionadas="Més notícies del mercat", agenteLibre="Agent lliure", destinoConcretar="Destinació per concretar",
                clubLiga="Lliga", clubFundacion="Fundació", clubEstadio="Estadi", clubAforo="Aforament",
                clubCiudad="Ciutat", clubPais="País", datosFuente="Dades: Viquipèdia",
-               noticiasClub="Notícies de l'equip", altas="Altes", bajas="Baixes", lesionados="Lesionats",
+               noticiasClub="Notícies de l'equip", altas="Altes", bajas="Baixes", lesionados="Lesionats", sinAltasOficiales="Encara no hi ha altes oficials", sinBajasOficiales="Encara no hi ha baixes oficials",
                sinMovimientosClub="Encara no hi ha moviments registrats a la web",
                equipaciones="Equipacions 2026-27", primeraEquipacion="Primera equipació",
                segundaEquipacion="Segona equipació", terceraEquipacion="Tercera equipació",
@@ -316,18 +316,18 @@ UI = {
                privacidad="Política de privadesa", cookies="Política de galetes", configurar="Configura les galetes",
                pieNota2="Fotos de jugadors: Wikimedia Commons amb llicència lliure, autor i llicència a cada notícia. Quan no hi ha foto lliure, s'usa un díptic de fotografies reals de partit."),
     "it": dict(lema="Voci, ufficialità e ultime notizie di mercato", volver="← Torna alla home",
-               inicio="Home", ultimaHora="ULTIM'ORA", fuente="Fonte", leerNoticia="Leggi la notizia",
+               inicio="Home", ultimaHora="ULTIM'ORA", fuente="Fonti", leerNoticia="Leggi la notizia",
                foto="Foto", fotosReales="Foto reali", origen="origine", destino="destinazione",
                publicidad="Pubblicità", publicidadAria="Spazio pubblicitario",
                estados={"Oficial": "Ufficiale", "Muy cerca": "Molto vicino", "Rumor": "Voce"},
                tipos={"Fichaje": "Acquisto", "Cesión": "Prestito", "Salida": "Cessione",
-                      "Renovación": "Rinnovo", "Lesión": "Infortunio"},
+                      "Renovación": "Rinnovo", "Lesión": "Infortunio", "Plantilla": "Rosa"},
                altPartido="{j} in partita", altDiptico="Dittico di fotografie reali di partita: {a} e {b}",
                altFotoClub="{a}, club di partenza", altFotoClub2="{a}, club di destinazione",
                deA="Da {a} a {b}", relacionadas="Altre notizie di mercato", agenteLibre="Svincolato", destinoConcretar="Destinazione da definire",
                clubLiga="Campionato", clubFundacion="Fondazione", clubEstadio="Stadio", clubAforo="Capienza",
                clubCiudad="Città", clubPais="Paese", datosFuente="Dati: Wikipedia",
-               noticiasClub="Notizie della squadra", altas="Acquisti", bajas="Cessioni", lesionados="Infortunati",
+               noticiasClub="Notizie della squadra", altas="Acquisti", bajas="Cessioni", lesionados="Infortunati", sinAltasOficiales="Nessun acquisto ufficiale finora", sinBajasOficiales="Nessuna cessione ufficiale finora",
                sinMovimientosClub="Nessun movimento ancora registrato sul sito",
                equipaciones="Divise 2026-27", primeraEquipacion="Prima divisa",
                segundaEquipacion="Seconda divisa", terceraEquipacion="Terza divisa",
@@ -366,13 +366,13 @@ UI = {
                publicidad="广告", publicidadAria="广告位",
                estados={"Oficial": "已官宣", "Muy cerca": "非常接近", "Rumor": "传闻"},
                tipos={"Fichaje": "引援", "Cesión": "租借", "Salida": "离队",
-                      "Renovación": "续约", "Lesión": "伤病"},
+                      "Renovación": "续约", "Lesión": "伤病", "Plantilla": "球队动态"},
                altPartido="{j} 在比赛中", altDiptico="真实比赛照片双联图：{a} 与 {b}",
                altFotoClub="{a}，原俱乐部", altFotoClub2="{a}，目标俱乐部",
                deA="从 {a} 到 {b}", relacionadas="更多转会新闻", agenteLibre="自由球员", destinoConcretar="去向待定",
                clubLiga="联赛", clubFundacion="成立", clubEstadio="球场", clubAforo="容量",
                clubCiudad="城市", clubPais="国家", datosFuente="数据来源：维基百科",
-               noticiasClub="球队新闻", altas="引援", bajas="离队", lesionados="伤员",
+               noticiasClub="球队新闻", altas="引援", bajas="离队", lesionados="伤员", sinAltasOficiales="暂无官宣引援", sinBajasOficiales="暂无官宣离队",
                sinMovimientosClub="本站暂无登记的转会动态",
                equipaciones="2026-27赛季球衣", primeraEquipacion="主场球衣",
                segundaEquipacion="客场球衣", terceraEquipacion="第三球衣",
@@ -1311,33 +1311,53 @@ def seccion_calendario(slug_club, idioma, clubes):
             f'<p class="club-fuente">{esc(u["calendarioNota"])}</p></section>')
 
 
-def seccion_historial(slug_club, idioma, movimientos, clubes):
+def seccion_noticias_club(slug_club, idioma, movimientos, clubes, noticias):
+    """Una sola sección (Jose 2026-12-30): actuales + historial + plantilla,
+    sin repetir la misma historia; orden cronológico descendente."""
     u = UI[idioma]
-    entradas = [e for e in HISTORIAL.get("entradas") or []
-                if slug_club in (e.get("equipos") or [])]
-    if not entradas:
-        return (f'<section class="club-seccion"><h2>{esc(u["historial"])}</h2>'
-                f'<p class="club-vacio">{esc(u["sinHistorial"])}</p></section>')
-    ids_vivos = {m["id"] for m in movimientos}
+    ids_actuales = {m["id"] for m in noticias}
     items = []
-    for e in entradas:
+    for m in noticias:
+        items.append((m["fecha"],
+            f'<li><a href="/{prefijo(idioma)}noticia/{m["id"]}.html">'
+            f'{esc(articulo_de(m, idioma)["titular"])}</a>'
+            f'<span class="club-lista-meta"><span class="etiqueta {clase_estado(m["estado"])}">'
+            f'{esc(u["estados"].get(m["estado"], m["estado"]))}</span> '
+            f'{ruta_mini(m["desde"], m["hacia"], clubes)}{esc(ruta_texto(m["desde"], m["hacia"], idioma))} · '
+            f'<time datetime="{esc(m["fecha"])}">{esc(fecha_larga(m["fecha"], idioma))}</time></span></li>'))
+    for e in HISTORIAL.get("entradas") or []:
+        if slug_club not in (e.get("equipos") or []) or e["id"] in ids_actuales:
+            continue
         titular = (e.get("titular") or {}).get(idioma) or \
             (e.get("titular") or {}).get("es") or e["jugador"]
-        if e["id"] in ids_vivos:
-            cabecera = (f'<a href="/{prefijo(idioma)}noticia/{e["id"]}.html">'
-                        f'{esc(titular)}</a>')
-        else:
-            cabecera = f'<span>{esc(titular)}</span>'
-        items.append(
+        etiqueta = u["tipos"].get("Plantilla", "Plantilla") if e.get("tipo") == "Plantilla" \
+            else u["estados"].get(e["estado"], e["estado"])
+        cabecera = (f'<a href="{esc(e["url"])}" target="_blank" rel="noopener noreferrer">{esc(titular)}</a>'
+                    if e.get("url") else f'<span>{esc(titular)}</span>')
+        items.append((e["fecha"],
             f'<li>{cabecera}<span class="club-lista-meta">'
-            f'<span class="etiqueta {clase_estado(e["estado"])}">'
-            f'{esc(u["estados"].get(e["estado"], e["estado"]))}</span> '
+            f'<span class="etiqueta {clase_estado(e["estado"])}">{esc(etiqueta)}</span> '
             f'{ruta_mini(e["desde"], e["hacia"], clubes)}{esc(ruta_texto(e["desde"], e["hacia"], idioma))} · '
-            f'<time datetime="{esc(e["fecha"])}">'
-            f'{esc(fecha_larga(e["fecha"], idioma))}</time></span></li>')
-    return (f'<section class="club-seccion"><h2>{esc(u["historial"])}</h2>'
-            f'<ul class="club-lista">{"".join(items)}</ul></section>')
+            f'<time datetime="{esc(e["fecha"])}">{esc(fecha_larga(e["fecha"], idioma))}</time></span></li>'))
+    items.sort(key=lambda x: x[0], reverse=True)
+    cuerpo = (f'<ul class="club-lista">{"".join(i[1] for i in items)}</ul>' if items
+              else f'<p class="club-vacio">{esc(u["sinHistorial"])}</p>')
+    return (f'<section class="club-seccion"><h2>{esc(u["noticiasClub"])}</h2>{cuerpo}</section>')
 
+
+def seccion_resumen_plantilla(titulo, lista, vacio, idioma, clubes):
+    """Altas/bajas: solo oficiales, resumen breve (Jose 2026-12-30)."""
+    oficiales = [m for m in lista if m["estado"] == "Oficial"]
+    if oficiales:
+        cuerpo = '<ul class="club-lista lista-resumen">' + "".join(
+            f'<li><a href="/{prefijo(idioma)}noticia/{m["id"]}.html">{esc(m["jugador"])}</a> '
+            f'<span class="club-lista-meta">{ruta_mini(m["desde"], m["hacia"], clubes)}'
+            f'{esc(ruta_texto(m["desde"], m["hacia"], idioma))} · '
+            f'<time datetime="{esc(m["fecha"])}">{esc(fecha_larga(m["fecha"], idioma))}</time></span></li>'
+            for m in oficiales) + '</ul>'
+    else:
+        cuerpo = f'<p class="club-vacio">{esc(vacio)}</p>'
+    return f'<section class="club-seccion"><h2>{esc(titulo)}</h2>{cuerpo}</section>'
 
 def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
     u = UI[idioma]
@@ -1405,11 +1425,10 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
 {seccion_lesionados(slug_club, idioma)}
 {seccion_clasificacion_club(slug_club, ficha, idioma, clubes)}
 {seccion_calendario(slug_club, idioma, clubes)}
-{seccion(u["noticiasClub"], noticias)}
+{seccion_noticias_club(slug_club, idioma, movimientos, clubes, noticias)}
 {hueco_nativo(idioma)}
-{seccion_historial(slug_club, idioma, movimientos, clubes)}
-{seccion(u["altas"], altas)}
-{seccion(u["bajas"], bajas)}
+{seccion_resumen_plantilla(u["altas"], altas, u["sinAltasOficiales"], idioma, clubes)}
+{seccion_resumen_plantilla(u["bajas"], bajas, u["sinBajasOficiales"], idioma, clubes)}
 </article>
 {hueco_banner(idioma, "slot-pie")}"""
     return documento(idioma, titulo, descripcion, urls[idioma], urls, cuerpo,

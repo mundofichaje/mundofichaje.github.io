@@ -335,6 +335,8 @@ def main() -> int:
             if not e.get("equipos") or any(slug_e not in slugs_club
                                            for slug_e in e["equipos"]):
                 errores.append(f"Historial {e.get('id')}: equipos no válidos")
+            if e.get("tipo") == "Plantilla" and not e.get("url"):
+                errores.append(f"Historial {e.get('id')}: novedad de plantilla sin fuente")
             titular = e.get("titular") or {}
             if not titular.get("es"):
                 errores.append(f"Historial {e.get('id')}: sin titular")
@@ -393,7 +395,7 @@ def main() -> int:
             if ruta.exists():
                 texto_ficha = ruta.read_text(encoding="utf-8")
                 for marcador in ("data-mf-directo", "calendario-lista",
-                                 "Historial de noticias"):
+                                 "Noticias del equipo"):
                     if marcador not in texto_ficha:
                         errores.append(f"Ficha {slug_club}: falta {marcador} "
                                        "(regenerar páginas)")

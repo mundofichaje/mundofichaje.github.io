@@ -102,27 +102,27 @@
    "lesionados": [
     {
      "jugador": "Hugo Novoa",
-     "lesion": "Lesión de ligamento de rodilla",
-     "desde": "2026-12-17",
-     "vuelta_estimada": "resto de la temporada",
+     "lesion": "Rotura del ligamento colateral medial de la rodilla izquierda (tratamiento conservador)",
+     "desde": "2026-12-16",
+     "vuelta_estimada": "principios-mediados de febrero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.jornadaperfecta.com/blog/hugo-novoa-lesion-rodilla-alaves/"
     },
     {
      "jugador": "Facundo Garcés",
-     "lesion": "Lesión de ligamento cruzado",
+     "lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
      "desde": "2026-09-08",
-     "vuelta_estimada": "resto de la temporada",
+     "vuelta_estimada": "abril de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Mikel Rodríguez",
-     "lesion": "Lesión de ligamento cruzado",
+     "lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
      "desde": "2026-09-04",
-     "vuelta_estimada": "resto de la temporada",
+     "vuelta_estimada": "abril de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Lander Wilson Pinillos",
@@ -130,6 +130,14 @@
      "desde": "2026-11-25",
      "vuelta_estimada": "finales de enero de 2027",
      "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Ander Guevara",
+     "lesion": "Fractura de arco cigomático / lesión en la cabeza",
+     "desde": "2026-12-19",
+     "vuelta_estimada": "duda, sin fecha confirmada",
+     "fuente": "Auditoría 2026-12-30",
      "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
     }
    ]
@@ -196,51 +204,59 @@
    "lesionados": [
     {
      "jugador": "Aymeric Laporte",
-     "lesion": "Lesión de rodilla",
-     "desde": "2026-12-25",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "lesion": "Condropatía en la rodilla derecha, tratamiento PRP intraóseo el 24 de diciembre",
+     "desde": "2026-12-24",
+     "vuelta_estimada": "pendiente de evolución, duda a principios de enero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.diariodesantiago.es/deportes/laporte-recibe-un-tratamiento-de-plasma-para-tratar-su-rodilla-derecha/"
     },
     {
      "jugador": "Beñat Gerenabarrena",
-     "lesion": "Lesión de ligamento",
-     "desde": "2026-12-22",
-     "vuelta_estimada": "principios de marzo de 2027",
+     "lesion": "Esguince del ligamento lateral interno de la rodilla izquierda",
+     "desde": "2026-12-21",
+     "vuelta_estimada": "sin plazo oficial (no principios de marzo)",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://lado.mx/noticia/22652979/"
     },
     {
      "jugador": "Beñat Prados",
-     "lesion": "Lesión de ligamento cruzado",
-     "desde": "2026-12-22",
+     "lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
+     "desde": "2026-12-21",
      "vuelta_estimada": "resto de la temporada",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://lado.mx/noticia/22652979/"
     },
     {
      "jugador": "Iñigo Ruiz de Galarreta",
-     "lesion": "Lesión en los isquiotibiales",
-     "desde": "2026-12-22",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "lesion": "Lesión muscular moderada en el bíceps femoral de la pierna derecha",
+     "desde": "2026-12-21",
+     "vuelta_estimada": "mediados de enero de 2027; sin entrenar con el grupo el 30 de diciembre",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Yeray Álvarez",
-     "lesion": "Lesión en el gemelo",
+     "lesion": "Lesión moderada en el sóleo de la pierna izquierda",
      "desde": "2026-12-15",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "enero de 2027, duda",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://lado.mx/noticia/22652979/"
     },
     {
      "jugador": "Gorka Guruzeta",
-     "lesion": "Lesión de ligamento cruzado",
-     "desde": "2026-10-19",
-     "vuelta_estimada": "resto de la temporada",
+     "lesion": "Rotura del ligamento cruzado anterior de la rodilla izquierda",
+     "desde": "2026-10-17",
+     "vuelta_estimada": "mayo de 2027 / resto de la temporada",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
+    },
+    {
+     "jugador": "Unai Egiluz",
+     "lesion": "Rotura de la plastia del ligamento cruzado anterior de la rodilla derecha; entrena a pleno rendimiento, pendiente de alta y sin dorsal",
+     "desde": "2026-05-14",
+     "vuelta_estimada": "duda para el 3 de enero de 2027 / sin alta",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/es/players/athletic-unai-egiluz/"
     }
    ]
   },
@@ -311,19 +327,27 @@
    "lesionados": [
     {
      "jugador": "Álex Baena",
-     "lesion": "Lesión en la ingle",
+     "lesion": "Lesión muscular en el muslo izquierdo; sin entrenar con el grupo el 30 de diciembre",
      "desde": "2026-12-10",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "sin fecha del club (no mediados de enero confirmado)",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Morten Hjulmand",
-     "lesion": "Lesión en el recto anterior",
+     "lesion": "Lesión muscular en el muslo izquierdo / recto anterior; trabajo en solitario el 30 de diciembre, descartado ante el Rayo",
      "desde": "2026-12-16",
-     "vuelta_estimada": "mediados de febrero de 2027",
+     "vuelta_estimada": "enero de 2027, sin plazo del club",
      "fuente": "Analítica Fantasy",
-     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
+    },
+    {
+     "jugador": "Alexander Sørloth",
+     "lesion": "Lesión muscular en la pierna derecha; sin entrenar con el grupo el 30 de diciembre",
+     "desde": "2026-11-26",
+     "vuelta_estimada": "enero de 2027; baja ante el Rayo el 2 de enero",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     }
    ]
   },
@@ -389,11 +413,11 @@
    "lesionados": [
     {
      "jugador": "Frenkie de Jong",
-     "lesion": "Lesión en el gemelo",
+     "lesion": "Lesión en el gemelo interno de la pierna izquierda; descartado para el derbi del 2 de enero",
      "desde": "2026-11-29",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "enero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://barcahoy.com/de-jong-christensen-bajas-derbi-espanyol-barca"
     },
     {
      "jugador": "Hamza Abdelkarim",
@@ -429,11 +453,11 @@
     },
     {
      "jugador": "Andreas Christensen",
-     "lesion": "Problema en el sóleo, sin entrenar con el grupo el 29 de diciembre",
+     "lesion": "Molestias musculares (sóleo); sin entrenar con el grupo el 30 de diciembre, descartado para el derbi del 2 de enero",
      "desde": null,
-     "vuelta_estimada": null,
+     "vuelta_estimada": "sin fecha",
      "fuente": "Injury Wire",
-     "url": "https://injurywire.com/es/players/barcelona-andreas-christensen/"
+     "url": "https://barcahoy.com/de-jong-christensen-bajas-derbi-espanyol-barca"
     }
    ]
   },
@@ -494,19 +518,35 @@
    "lesionados": [
     {
      "jugador": "Carl Starfelt",
-     "lesion": "Lesión en los isquiotibiales",
-     "desde": "2026-12-21",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "lesion": "Lesión en el músculo semimembranoso del muslo derecho con afectación del tendón proximal",
+     "desde": "2026-12-20",
+     "vuelta_estimada": "sin plazo, pendiente de pruebas; descartado para el derbi del 3 de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.riazor.org/celta-derbi-starfelt-aspas-borja-iglesias-caceres/"
     },
     {
      "jugador": "Borja Iglesias",
-     "lesion": "Lesión muscular",
+     "lesion": "Molestias en el gemelo y el sóleo izquierdos",
      "desde": "2026-12-15",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "enero de 2027; prácticamente descartado para el derbi del 3 de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://as.com/futbol/primera/pesimismo-con-aspas-y-borja-iglesias-f202612-n/"
+    },
+    {
+     "jugador": "Iago Aspas",
+     "lesion": "Rotura fibrilar en el bíceps femoral derecho; carrera al margen el 29 de diciembre",
+     "desde": "2026-12-07",
+     "vuelta_estimada": "enero de 2027; prácticamente descartado para el derbi del 3 de enero",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://as.com/futbol/primera/pesimismo-con-aspas-y-borja-iglesias-f202612-n/"
+    },
+    {
+     "jugador": "Sebastián Cáceres",
+     "lesion": "Rotura fibrilar de grado I en el bíceps femoral derecho; al margen el 29 de diciembre",
+     "desde": "2026-12-10",
+     "vuelta_estimada": "enero de 2027; prácticamente descartado para el derbi del 3 de enero",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://as.com/futbol/primera/pesimismo-con-aspas-y-borja-iglesias-f202612-n/"
     }
    ]
   },
@@ -576,12 +616,12 @@
    },
    "lesionados": [
     {
-     "jugador": "Zakaria Eddahchouri",
-     "lesion": "Lesión en los isquiotibiales",
-     "desde": "2026-12-17",
-     "vuelta_estimada": "mediados de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "jugador": "Noé Carrillo",
+     "lesion": "Problema en el sóleo",
+     "desde": "2026-12-01",
+     "vuelta_estimada": "sin fecha; no vuelve ni esta semana ni la siguiente",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://as.com/futbol/todos-a-bordo-en-el-depor-para-el-derbi-f202612-n/"
     }
    ]
   },
@@ -650,30 +690,6 @@
     }
    },
    "lesionados": [
-    {
-     "jugador": "Gonzalo Villar",
-     "lesion": "Lesión muscular",
-     "desde": "2026-12-21",
-     "vuelta_estimada": "mediados de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
-    },
-    {
-     "jugador": "Pedro Bigas",
-     "lesion": "Lesión muscular",
-     "desde": "2026-12-21",
-     "vuelta_estimada": "mediados de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
-    },
-    {
-     "jugador": "Thomas Lemar",
-     "lesion": "Lesión en los isquiotibiales",
-     "desde": "2026-12-12",
-     "vuelta_estimada": "mediados de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
-    },
     {
      "jugador": "Yago Santiago",
      "lesion": "Lesión de rodilla",
@@ -751,11 +767,11 @@
    "lesionados": [
     {
      "jugador": "Edu Expósito",
-     "lesion": "Lesión de hombro",
+     "lesion": "Luxación acromioclavicular en el hombro derecho, operado el 21 de diciembre",
      "desde": "2026-12-19",
-     "vuelta_estimada": "finales de enero de 2027",
+     "vuelta_estimada": "finales de marzo de 2027 (unos 3 meses), no finales de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Gabriel Moscardo",
@@ -772,6 +788,14 @@
      "vuelta_estimada": "resto de la temporada",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Kike García",
+     "lesion": "Rotura completa del tendón proximal del bíceps femoral derecho, operado; entrena con el grupo sin alta médica el 30 de diciembre",
+     "desde": "2026-08-01",
+     "vuelta_estimada": "enero-principios de febrero de 2027, duda para el derbi del 2 de enero",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/es/players/espanyol-kike-garcia/"
     }
    ]
   },
@@ -832,19 +856,19 @@
    "lesionados": [
     {
      "jugador": "Mario Martín",
-     "lesion": "Lesión de rodilla",
-     "desde": "2026-12-21",
-     "vuelta_estimada": "finales de enero de 2027",
+     "lesion": "Golpe en la rodilla",
+     "desde": "2026-12-20",
+     "vuelta_estimada": "duda leve; finales de diciembre-principios de enero de 2027, no finales de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.jornadaperfecta.com/blog/mario-martin-lesion-getafe-2/"
     },
     {
      "jugador": "Chrisantus Uche",
-     "lesion": "Lesión de ligamento cruzado",
-     "desde": "2026-08-10",
-     "vuelta_estimada": "resto de la temporada",
+     "lesion": "Rotura del ligamento cruzado y del menisco de la rodilla derecha",
+     "desde": "2026-08-06",
+     "vuelta_estimada": "mayo de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/players/getafe-christantus-uche/"
     },
     {
      "jugador": "Juanmi Jiménez",
@@ -911,6 +935,22 @@
      "vuelta_estimada": "resto de la temporada",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Oriol Rey",
+     "lesion": "Lesión en el recto interno / aductor; hizo parte del entrenamiento del 29 de diciembre",
+     "desde": "2026-11-27",
+     "vuelta_estimada": "duda para el derbi del 2 de enero; enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
+    },
+    {
+     "jugador": "Jeremy Toljan",
+     "lesion": "Lesión en los isquiotibiales; hizo parte del entrenamiento del 29 de diciembre",
+     "desde": "2026-11-25",
+     "vuelta_estimada": "duda para el derbi del 2 de enero; enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     }
    ]
   },
@@ -981,19 +1021,19 @@
    "lesionados": [
     {
      "jugador": "Ramón Enríquez",
-     "lesion": "Operación de rodilla (artroscopia)",
+     "lesion": "Artroscopia en la rodilla derecha (limpieza de fibrosis)",
      "desde": "2026-12-29",
-     "vuelta_estimada": "tres o cuatro semanas",
+     "vuelta_estimada": "finales de enero de 2027 (varias semanas)",
      "fuente": "El Diario de Málaga",
-     "url": "https://eldiariodemalaga.es/deportes/ramon-enriquez-baja-tres-o-cuatro-semanas-tras-una-artroscopia-en-la-rodilla-der/"
+     "url": "https://www.merchanendirecto.es/malaga-entrenamiento-nochevieja-ano-nuevo/"
     },
     {
      "jugador": "José Salinas",
-     "lesion": "Fractura de nariz",
+     "lesion": "Fractura de nariz; al margen el 30 de diciembre, duda ante el Elche",
      "desde": "2026-12-17",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "sin fecha / duda para el 3 de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Dani Lorenzo",
@@ -1005,19 +1045,19 @@
     },
     {
      "jugador": "Carlos Dotor",
-     "lesion": "Lesión muscular",
+     "lesion": "Lesión en el bíceps femoral; al margen el 30 de diciembre",
      "desde": "2026-12-04",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "sin fecha",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Rafita Garrido",
-     "lesion": "Lesión en los isquiotibiales",
+     "lesion": "Lesión en el tendón conjunto de los isquiotibiales de la pierna izquierda",
      "desde": "2026-11-07",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "febrero-marzo de 2027 (3-4 meses), no mediados de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Julen Lobete",
@@ -1170,19 +1210,19 @@
    "lesionados": [
     {
      "jugador": "Pablo Ramón",
-     "lesion": "Lesión de tobillo",
+     "lesion": "Lesión en los isquiotibiales (no de tobillo); sin entrenar con el grupo el 30 de diciembre",
      "desde": "2026-12-05",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "principios de enero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Andrés Martín",
-     "lesion": "Lesión en los isquiotibiales",
+     "lesion": "Lesión en los isquiotibiales; sin entrenar con el grupo el 30 de diciembre",
      "desde": "2026-11-18",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "principios de enero de 2027; el técnico espera contar con él ante el Athletic o en el siguiente partido",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Maguette Gueye",
@@ -1199,6 +1239,14 @@
      "vuelta_estimada": "resto de la temporada",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Pablo García",
+     "lesion": "Lesión en los isquiotibiales; sin entrenar con el grupo el 30 de diciembre",
+     "desde": "2026-12-01",
+     "vuelta_estimada": "sin fecha del club",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     }
    ]
   },
@@ -1279,27 +1327,27 @@
    "lesionados": [
     {
      "jugador": "Florian Lejeune",
-     "lesion": "Lesión muscular",
+     "lesion": "Lesión muscular en la parte posterior del muslo izquierdo; al margen el 28 de diciembre",
      "desde": "2026-12-19",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "enero de 2027, duda ante el Atlético el 2 de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Luiz Felipe",
-     "lesion": "Lesión de ligamento cruzado",
-     "desde": "2026-10-16",
+     "lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha",
+     "desde": "2026-09-19",
      "vuelta_estimada": "resto de la temporada",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Augusto Batalla",
-     "lesion": "Fractura de pierna",
+     "lesion": "Fractura de tibia; aún no disponible el 29 de diciembre",
      "desde": "2026-08-21",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "enero de 2027, duda",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     }
    ]
   },
@@ -1369,44 +1417,28 @@
    },
    "lesionados": [
     {
-     "jugador": "Valentín Gómez",
-     "lesion": "Lesión de espalda",
-     "desde": "2026-12-12",
-     "vuelta_estimada": "mediados de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
-    },
-    {
      "jugador": "Antony",
-     "lesion": "Lesión en los isquiotibiales",
+     "lesion": "Lesión en los isquiotibiales; sin entrenar con el grupo el 30 de diciembre",
      "desde": "2026-12-11",
      "vuelta_estimada": "mediados de enero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Dani Ceballos",
-     "lesion": "Lesión muscular",
+     "lesion": "Molestias musculares; sin entrenar con el grupo el 30 de diciembre",
      "desde": "2026-12-10",
      "vuelta_estimada": "mediados de enero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
-    },
-    {
-     "jugador": "Pablo Fornals",
-     "lesion": "Lesión muscular",
-     "desde": "2026-12-10",
-     "vuelta_estimada": "mediados de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Giovani Lo Celso",
-     "lesion": "Lesión de ligamento",
+     "lesion": "Distensión de los ligamentos de la rodilla derecha; trabajo parcial con el grupo el 30 de diciembre, pendiente de alta",
      "desde": "2026-11-26",
-     "vuelta_estimada": "principios de febrero de 2027",
+     "vuelta_estimada": "enero de 2027, no principios de febrero confirmado",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.comuniate.com/noticias/39993/el-betis-recupera-a-tres-jugadores-y-sigue-pendiente-de-antony"
     }
    ]
   },
@@ -1467,27 +1499,27 @@
    "lesionados": [
     {
      "jugador": "Dean Huijsen",
-     "lesion": "Lesión de ligamento de rodilla",
+     "lesion": "Esguince del ligamento lateral externo de la rodilla derecha",
      "desde": "2026-12-16",
-     "vuelta_estimada": "principios de marzo de 2027",
+     "vuelta_estimada": "principios de enero de 2027, duda ante el Getafe el 3 de enero (no principios de marzo)",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://betbrothers.es/noticias/lesionados-real-madrid/"
     },
     {
      "jugador": "Raúl Asencio",
-     "lesion": "Lesión en la pierna",
-     "desde": "2026-09-29",
-     "vuelta_estimada": "principios de febrero de 2027",
+     "lesion": "Fractura por estrés en la tibia derecha, reoperado el 17 de diciembre",
+     "desde": "2026-09-30",
+     "vuelta_estimada": "febrero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://betbrothers.es/noticias/lesionados-real-madrid/"
     },
     {
      "jugador": "Rodrygo",
-     "lesion": "Rotura del ligamento cruzado anterior y del menisco de la rodilla derecha, aún sin alta médica",
+     "lesion": "Rotura del ligamento cruzado anterior y del menisco externo de la rodilla derecha; ya entrena con el grupo, aún sin alta médica",
      "desde": "2026-03-02",
-     "vuelta_estimada": "posible convocatoria a principios de enero de 2027",
+     "vuelta_estimada": "posible convocatoria el 3 de enero de 2027",
      "fuente": "Injury Wire",
-     "url": "https://injurywire.com/es/players/real-madrid-rodrygo/"
+     "url": "https://betbrothers.es/noticias/lesionados-real-madrid/"
     }
    ]
   },
@@ -1553,27 +1585,27 @@
    "lesionados": [
     {
      "jugador": "Job Ochieng",
-     "lesion": "Lesión de tobillo",
+     "lesion": "Esguince de tobillo; al margen del grupo",
      "desde": "2026-12-19",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "sin fecha del club",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Ander Barrenetxea",
-     "lesion": "Lesión en los isquiotibiales",
-     "desde": "2026-11-09",
-     "vuelta_estimada": "resto de la temporada",
+     "lesion": "Lesión tendinosa en los isquiotibiales del muslo derecho, intervenido en noviembre",
+     "desde": "2026-11-08",
+     "vuelta_estimada": "mayo de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Álvaro Odriozola",
-     "lesion": "Rotura del ligamento cruzado anterior, aún sin alta médica",
+     "lesion": "Rotura del ligamento cruzado anterior; trabajo parcial con el grupo el 29 de diciembre, sin alta comunicada",
      "desde": "2026-08-29",
-     "vuelta_estimada": null,
+     "vuelta_estimada": "sin fecha",
      "fuente": "Analítica Fantasy",
-     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
+     "url": "https://www.futbolfantasy.com/laliga/noticias/158624-soler-y-ochieng-siguen-al-margen-en-la-real-sociedad"
     }
    ]
   },
@@ -1647,11 +1679,11 @@
     },
     {
      "jugador": "José Ángel Carmona",
-     "lesion": "Fractura de pierna",
+     "lesion": "Fractura de tibia y peroné de la pierna derecha",
      "desde": "2026-11-17",
      "vuelta_estimada": "resto de la temporada",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Alfon González",
@@ -1725,27 +1757,27 @@
    "lesionados": [
     {
      "jugador": "Jesús Vázquez",
-     "lesion": "Lesión en el muslo",
-     "desde": "2026-12-26",
-     "vuelta_estimada": "finales de enero de 2027",
+     "lesion": "Rotura muscular en el muslo derecho (zona de aductores), sufrida ante el Espanyol; parte del club el 23 de diciembre, sin plazo oficial",
+     "desde": "2026-12-19",
+     "vuelta_estimada": "cerca de un mes: mediados-finales de enero de 2027; baja en el derbi del 2 de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.superdeporte.es/valencia-cf/2026/12/23/parte-medico-rotura-muscular-muslo-frenar-jesus-vazquez-137793802.html"
     },
     {
      "jugador": "Aliou Dieng",
-     "lesion": "Lesión en los isquiotibiales",
+     "lesion": "Rotura en el isquiotibial; trabajo con readaptador el 28 de diciembre",
      "desde": "2026-12-04",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "finales de enero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Diego López",
-     "lesion": "Lesión de ligamento cruzado",
-     "desde": "2026-06-10",
-     "vuelta_estimada": "mediados de febrero de 2027",
+     "lesion": "Rotura del ligamento cruzado anterior de la rodilla derecha (operado el 10 de junio; tercera intervención en octubre por adherencias); sin ficha y sin entrenar con el grupo el 30 de diciembre",
+     "desde": "2026-05-23",
+     "vuelta_estimada": "sin fecha oficial; estimación mediados de febrero de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.superdeporte.es/valencia-cf/2026/10/07/parte-medico-oficial-valencia-cf-135107590.html"
     }
    ]
   },
@@ -1816,27 +1848,19 @@
    "lesionados": [
     {
      "jugador": "Tajon Buchanan",
-     "lesion": "Lesión en los isquiotibiales",
+     "lesion": "Lesión en el bíceps femoral derecho; al margen el 29 de diciembre",
      "desde": "2026-12-08",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "enero de 2027; apunta a baja ante el Sevilla el 3 de enero",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
-    },
-    {
-     "jugador": "Renato Veiga",
-     "lesion": "Lesión de rodilla",
-     "desde": "2026-11-29",
-     "vuelta_estimada": "mediados de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://injurywire.com/es/la-liga/fantasy/"
     },
     {
      "jugador": "Nathan Saliba",
-     "lesion": "Lesión de tobillo",
+     "lesion": "Lesión ligamentosa en el tobillo izquierdo, operado en Madrid",
      "desde": "2026-11-23",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "vuelta_estimada": "larga duración, sin plazo del club (no mediados de enero)",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
+     "url": "https://www.analiticafantasy.com/la-liga/jugadores-lesionados"
     },
     {
      "jugador": "Alassane Diatta",
@@ -2010,9 +2034,9 @@
      "jugador": "Bukayo Saka",
      "lesion": "lesión muscular en el muslo/cuádriceps",
      "desde": "2026-10-22",
-     "vuelta_estimada": "ya entrena; FPL estima el 2 de enero de 2027",
+     "vuelta_estimada": "ya entrena; dudoso, sin fecha firme (en el fichero: FPL estima 2 ene 2027)",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+     "url": "https://www.injurywire.com/clubs/arsenal/"
     }
    ]
   },
@@ -2201,6 +2225,14 @@
      "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Kaye Furo",
+     "lesion": "lesión en el metatarsiano (operado en septiembre)",
+     "desde": "2026-09-14",
+     "vuelta_estimada": "sin fecha confirmada; ya jugó con el sub-21 el 19-23 dic y construye la vuelta al primer equipo",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.injurywire.com/players/brentford-kaye-furo/"
     }
    ]
   },
@@ -2297,6 +2329,14 @@
      "desde": "2026-05-14",
      "vuelta_estimada": "ya entrena",
      "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Stefanos Tzimas",
+     "lesion": "lesión de ligamento cruzado",
+     "desde": "2025-12-03",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
    ]
@@ -2467,7 +2507,7 @@
      "jugador": "Taiwo Awoniyi",
      "lesion": "lesión de tobillo",
      "desde": "2026-11-21",
-     "vuelta_estimada": null,
+     "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
@@ -2482,10 +2522,10 @@
     {
      "jugador": "Luke Woolfenden",
      "lesion": "lesión de rodilla",
-     "desde": null,
-     "vuelta_estimada": null,
+     "desde": "2026-08-21",
+     "vuelta_estimada": "sin fecha confirmada; ya entrena y coge ritmo, fuera de convocatoria el 27 dic",
      "fuente": "Football Edge Lab (datos Fantasy Premier League)",
-     "url": "https://footballedgelab.com/premier-league/injuries"
+     "url": "https://www.injurywire.com/players/coventry-luke-woolfenden/"
     },
     {
      "jugador": "Haji Wright",
@@ -2595,6 +2635,22 @@
      "desde": "2026-10-25",
      "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Ben Chilwell",
+     "lesion": "lesión en la pantorrilla",
+     "desde": "2026-12-23",
+     "vuelta_estimada": "finales de diciembre de 2026",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Cheick Doucouré",
+     "lesion": "golpe",
+     "desde": "2026-12-18",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
    ]
@@ -3029,11 +3085,11 @@
     },
     {
      "jugador": "Mateo Joseph",
-     "lesion": "lesión de rodilla",
+     "lesion": "rotura del ligamento cruzado anterior, en rehabilitación tras operación",
      "desde": "2026-07-21",
-     "vuelta_estimada": "principios de enero de 2027",
+     "vuelta_estimada": "sin fecha confirmada; no entra en los planes del Leeds esta temporada",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-addresses-mateo-joseph-situation-as-striker-works-through-acl-rehab"
     }
    ]
   },
@@ -3131,11 +3187,19 @@
     },
     {
      "jugador": "Vitezslav Jaros",
-     "lesion": "lesión de rodilla",
-     "desde": null,
-     "vuelta_estimada": null,
+     "lesion": "lesión grave de rodilla (ligamento cruzado)",
+     "desde": "2026-02-20",
+     "vuelta_estimada": "objetivo: recuperar forma/entrenar en enero de 2027; sin fecha firme",
      "fuente": "Football Edge Lab (datos Fantasy Premier League)",
-     "url": "https://footballedgelab.com/premier-league/injuries"
+     "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-aston-villa-dec-2026/"
+    },
+    {
+     "jugador": "Amara Nallo",
+     "lesion": "lesión en la pierna",
+     "desde": "2026-10-06",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
    ]
   },
@@ -3776,26 +3840,18 @@
    "lesionados": [
     {
      "jugador": "Isak Hien",
-     "lesion": "Rotura del tendón isquiotibial, operado",
+     "lesion": "rotura del tendón isquiotibial, operado",
      "desde": "2026-06-26",
-     "vuelta_estimada": "Sin fecha confirmada",
+     "vuelta_estimada": "no antes de mediados de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     },
     {
      "jugador": "Marco Carnesecchi",
-     "lesion": "Rotura de menisco de la rodilla izquierda, operado",
+     "lesion": "rotura de menisco de la rodilla izquierda, operado",
      "desde": "2026-11-22",
-     "vuelta_estimada": "Finales de enero de 2027",
+     "vuelta_estimada": "dudoso: valoración a última hora para el 3 ene; grupo a principios de año",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://www.injurywire.com/serie-a/"
-    },
-    {
-     "jugador": "Giacomo Raspadori",
-     "lesion": "Elongación del bíceps femoral derecho",
-     "desde": null,
-     "vuelta_estimada": "Sin fecha confirmada",
-     "fuente": "Injury Wire",
      "url": "https://www.injurywire.com/serie-a/"
     }
    ]
@@ -3950,9 +4006,9 @@
    "lesionados": [
     {
      "jugador": "Mattia Felici",
-     "lesion": "Rotura del ligamento cruzado de la rodilla",
+     "lesion": "rotura del ligamento cruzado de la rodilla",
      "desde": "2026-09-07",
-     "vuelta_estimada": "Fuera el resto de la temporada",
+     "vuelta_estimada": "marzo de 2027 como pronto",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     },
@@ -3974,11 +4030,11 @@
     },
     {
      "jugador": "Raphael Kofler",
-     "lesion": "Operación de menisco de la rodilla derecha",
+     "lesion": "operación de menisco de la rodilla derecha",
      "desde": "2026-12-14",
-     "vuelta_estimada": "Se perderá gran parte de enero de 2027",
+     "vuelta_estimada": "conflicto: se perderá gran parte de enero (Injury Wire) vs principios de marzo (SoccerNews)",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://www.injurywire.com/serie-a/"
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     },
     {
      "jugador": "Yerry Mina",
@@ -4052,9 +4108,9 @@
     },
     {
      "jugador": "Jesús Rodríguez",
-     "lesion": "Lesión muscular",
-     "desde": null,
-     "vuelta_estimada": "Sin fecha confirmada",
+     "lesion": "lesión muscular grave en el muslo/cuádriceps",
+     "desde": "2026-10-20",
+     "vuelta_estimada": "principios de 2027, sin fecha confirmada",
      "fuente": "Injury Wire",
      "url": "https://www.injurywire.com/serie-a/"
     },
@@ -4138,6 +4194,14 @@
      "vuelta_estimada": "Marzo de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
+    },
+    {
+     "jugador": "Pedro Gonçalves Pote",
+     "lesion": "lesión de tobillo derecho",
+     "desde": "2026-12-20",
+     "vuelta_estimada": "mediados de enero de 2027 (otras fuentes: principios de enero / 10 ene)",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     }
    ]
   },
@@ -4279,6 +4343,14 @@
      "vuelta_estimada": "Fuera el resto de la temporada",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
+    },
+    {
+     "jugador": "Junior Messias",
+     "lesion": "lesión en la pantorrilla",
+     "desde": "2026-12-30",
+     "vuelta_estimada": "mediados de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     }
    ]
   },
@@ -4349,9 +4421,9 @@
    "lesionados": [
     {
      "jugador": "Federico Dimarco",
-     "lesion": "Distensión del aductor derecho",
+     "lesion": "distensión del aductor derecho",
      "desde": "2026-12-23",
-     "vuelta_estimada": "Mediados de enero de 2027",
+     "vuelta_estimada": "objetivo 10 ene 2027 (se pierde 3 y 6 ene)",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     }
@@ -4529,11 +4601,11 @@
     },
     {
      "jugador": "Danilho Doekhi",
-     "lesion": "Problema muscular en el sóleo (gemelo)",
+     "lesion": "problema muscular en el sóleo (gemelo)",
      "desde": "2026-12-22",
-     "vuelta_estimada": "Sin fecha confirmada",
+     "vuelta_estimada": "mediados de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://www.injurywire.com/serie-a/"
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     }
    ]
   },
@@ -4717,9 +4789,9 @@
     },
     {
      "jugador": "Adrien Rabiot",
-     "lesion": "Rotura del bíceps femoral izquierdo",
+     "lesion": "rotura del bíceps femoral izquierdo",
      "desde": "2026-12-07",
-     "vuelta_estimada": "Mediados de enero de 2027",
+     "vuelta_estimada": "dudoso para el 2 ene, trabajo personalizado; mediados ene como referencia",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     },
@@ -4811,19 +4883,19 @@
    "lesionados": [
     {
      "jugador": "Cyril Ngonge",
-     "lesion": "Problema muscular",
+     "lesion": "problema muscular",
      "desde": "2026-11-24",
-     "vuelta_estimada": "Sin fecha confirmada",
+     "vuelta_estimada": "dudoso para el 2 ene; vuelta prevista finales dic ya vencida sin alta",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     },
     {
      "jugador": "Samuele Birindelli",
-     "lesion": "Fractura en el pie",
+     "lesion": "fractura en el pie",
      "desde": "2026-12-11",
-     "vuelta_estimada": "Enero de 2027",
+     "vuelta_estimada": "conflicto: enero de 2027 (Injury Wire/Sky) vs principios de marzo de 2027 (SoccerNews)",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://www.injurywire.com/serie-a/"
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     },
     {
      "jugador": "Ebenezer Akinsanmiro",
@@ -5022,6 +5094,22 @@
      "vuelta_estimada": "Mediados de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
+    },
+    {
+     "jugador": "Diego Carlos",
+     "lesion": "rotura de bajo grado del pectíneo izquierdo (muslo)",
+     "desde": "2026-12-12",
+     "vuelta_estimada": "mediados de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
+    },
+    {
+     "jugador": "Sascha Britschgi",
+     "lesion": "distensión de bajo grado del flexor del muslo",
+     "desde": "2026-12-19",
+     "vuelta_estimada": "mediados de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     }
    ]
   },
@@ -5100,6 +5188,14 @@
      "vuelta_estimada": "Mediados de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
+    },
+    {
+     "jugador": "Muhammed Bah",
+     "lesion": "rotura del ligamento cruzado anterior de la rodilla derecha, operado el 21 ago",
+     "desde": "2026-08-08",
+     "vuelta_estimada": "fuera el resto de la temporada (mínimo unos 9 meses desde agosto)",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://romapress.net/bah-undergoes-successful-acl-surgery/"
     }
    ]
   },
@@ -5167,27 +5263,27 @@
    "lesionados": [
     {
      "jugador": "Vasilije Adžić",
-     "lesion": "Operación de rodilla derecha (fragmento osteocondral)",
+     "lesion": "operación de rodilla derecha (fragmento osteocondral)",
      "desde": "2026-11-15",
-     "vuelta_estimada": "Principios de marzo de 2027",
+     "vuelta_estimada": "conflicto: principios de marzo (SoccerNews) vs podría perderse el resto de la temporada (Injury Wire)",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     },
     {
      "jugador": "Ismaël Koné",
-     "lesion": "Fractura de pierna, operado",
+     "lesion": "fractura de pierna, operado",
      "desde": "2026-06-19",
-     "vuelta_estimada": "Principios de 2027",
+     "vuelta_estimada": "ya entrena (SoccerNews: Back in training); objetivo principios de 2027",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://www.injurywire.com/serie-a/"
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     },
     {
      "jugador": "Daniel Boloca",
-     "lesion": "Problema de rodilla",
+     "lesion": "problema de rodilla",
      "desde": "2026-08-17",
-     "vuelta_estimada": "Enero de 2027",
+     "vuelta_estimada": "ya entrena (SoccerNews: Back in training); vuelta en enero",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://www.injurywire.com/serie-a/"
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     },
     {
      "jugador": "Fedde Leysen",
@@ -5306,11 +5402,11 @@
     },
     {
      "jugador": "Duván Zapata",
-     "lesion": "Distensión muscular",
+     "lesion": "distensión muscular",
      "desde": "2026-12-26",
-     "vuelta_estimada": "Sin fecha confirmada",
+     "vuelta_estimada": "dudoso para el 2 ene, sin fecha confirmada",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://www.injurywire.com/serie-a/"
+     "url": "https://www.soccernews.com/soccer-stats/serie-a/injuries-suspensions/"
     }
    ]
   },
@@ -5485,17 +5581,17 @@
    "lesionados": [
     {
      "jugador": "Bartol Franjić",
-     "lesion": "Lesión de hombro, operado",
+     "lesion": "lesión de hombro, operado",
      "desde": "2026-09-01",
-     "vuelta_estimada": "Sin fecha confirmada",
+     "vuelta_estimada": "vuelta prevista finales dic ya vencida; aún fuera el 20 dic, sin alta confirmada",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     },
     {
      "jugador": "Marin Šverko",
-     "lesion": "Problemas de cadera",
+     "lesion": "problemas de cadera",
      "desde": "2026-04-18",
-     "vuelta_estimada": "Sin fecha confirmada",
+     "vuelta_estimada": "vuelta prevista segunda mitad dic ya vencida; aún fuera el 20 dic, sin alta confirmada",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://www.injurywire.com/serie-a/"
     },
@@ -5584,6 +5680,22 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Chrislain Matsima",
+     "lesion": "cirugía dental",
+     "desde": "2026-12-17",
+     "vuelta_estimada": "unas semanas",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Faik Sakar",
+     "lesion": "lesión de tobillo",
+     "desde": "2026-09-10",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -5659,6 +5771,22 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Kennet Eichhorn",
+     "lesion": "trastorno metabólico (enfermedad)",
+     "desde": null,
+     "vuelta_estimada": "enero de 2027 (entrenamiento)",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Victor Boniface",
+     "lesion": "enfermedad",
+     "desde": "2026-12-09",
+     "vuelta_estimada": "",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://wmrtips.com/en/injuries/bundesliga/"
     }
    ]
   },
@@ -5761,6 +5889,14 @@
      "vuelta_estimada": "enero de 2027, sin confirmar",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Aleksandar Pavlović",
+     "lesion": "resfriado / enfermedad",
+     "desde": "2026-12-18",
+     "vuelta_estimada": "1-2 semanas",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -5829,11 +5965,11 @@
     },
     {
      "jugador": "Giannis Konstantelias",
-     "lesion": "Rotura del ligamento cruzado de la rodilla",
+     "lesion": "rotura del ligamento cruzado de la rodilla",
      "desde": "2026-08-29",
-     "vuelta_estimada": "varios meses",
+     "vuelta_estimada": "finales de mayo de 2027",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://injurywire.com/bundesliga/"
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     },
     {
      "jugador": "Samuele Inácio",
@@ -5866,6 +6002,14 @@
      "vuelta_estimada": null,
      "fuente": "Injury Wire",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Justin Lerma",
+     "lesion": "lesión muscular",
+     "desde": "2026-08-29",
+     "vuelta_estimada": "finales de diciembre de 2026",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -5941,6 +6085,14 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Jessic Ngankam",
+     "lesion": "lesión en el muslo",
+     "desde": "2026-08-07",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -6018,11 +6170,11 @@
     },
     {
      "jugador": "Derry Scherhant",
-     "lesion": "Lesión en un dedo del pie",
+     "lesion": "lesión en un dedo del pie",
      "desde": "2026-12-02",
-     "vuelta_estimada": "enero de 2027",
+     "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "OneFootball / Transfermarkt",
-     "url": "https://onefootball.com.br/en/news/international-derry-scherhant-klopps-find-trains-in-pool-for-comeback-44024946"
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -6106,17 +6258,17 @@
     },
     {
      "jugador": "Bilal Nadir",
-     "lesion": "Lesión muscular y tendinosa en el muslo",
+     "lesion": "lesión muscular y tendinosa en el muslo",
      "desde": "2026-10-24",
-     "vuelta_estimada": "finales de diciembre de 2026",
+     "vuelta_estimada": "sin fecha confirmada (seguía fuera el 28 dic)",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
     },
     {
      "jugador": "Miro Muheim",
-     "lesion": "Rotura de fibras en el gemelo",
+     "lesion": "rotura de fibras en el gemelo",
      "desde": "2026-11-22",
-     "vuelta_estimada": "finales de diciembre de 2026",
+     "vuelta_estimada": "sin fecha confirmada (seguía fuera el 28 dic)",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
     },
@@ -6126,6 +6278,14 @@
      "desde": "2026-12-09",
      "vuelta_estimada": "principios de febrero de 2027",
      "fuente": "Injury Wire / SoccerNews",
+     "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Daniel Heuer Fernandes",
+     "lesion": "enfermedad (secuelas de una infección)",
+     "desde": null,
+     "vuelta_estimada": "",
+     "fuente": "Auditoría 2026-12-30",
      "url": "https://injurywire.com/bundesliga/"
     }
    ]
@@ -6314,11 +6474,11 @@
     },
     {
      "jugador": "Thijs Dallinga",
-     "lesion": "Rotura del ligamento cruzado de la rodilla",
+     "lesion": "rotura del ligamento cruzado de la rodilla",
      "desde": "2026-10-03",
-     "vuelta_estimada": "podría perderse el resto de la temporada",
+     "vuelta_estimada": "finales de junio de 2027",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://injurywire.com/bundesliga/"
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     },
     {
      "jugador": "Timo Hübers",
@@ -6362,11 +6522,19 @@
     },
     {
      "jugador": "Ragnar Ache",
-     "lesion": "Lesión muscular en el gemelo",
+     "lesion": "lesión muscular en el gemelo",
      "desde": "2026-12-19",
-     "vuelta_estimada": null,
+     "vuelta_estimada": "después del 2 de enero de 2027, sin fecha confirmada",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Marvin Schwäbe",
+     "lesion": "lesión de espalda",
+     "desde": "2026-12-12",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -6453,9 +6621,9 @@
     },
     {
      "jugador": "Nicolas Seiwald",
-     "lesion": "Lesión en el gemelo",
+     "lesion": "lesión en el gemelo",
      "desde": "2026-12-05",
-     "vuelta_estimada": "finales de diciembre de 2026",
+     "vuelta_estimada": "sin fecha confirmada (seguía fuera el 28 dic)",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
     },
@@ -6531,9 +6699,9 @@
    "lesionados": [
     {
      "jugador": "Kacper Potulski",
-     "lesion": "Lesión muscular grave en el muslo derecho",
+     "lesion": "lesión muscular grave en el muslo derecho",
      "desde": "2026-11-28",
-     "vuelta_estimada": "finales de diciembre de 2026",
+     "vuelta_estimada": "sin fecha confirmada (seguía fuera el 28 dic)",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
     },
@@ -6544,6 +6712,30 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Dominik Kohr",
+     "lesion": "enfermedad",
+     "desde": "2026-12-18",
+     "vuelta_estimada": "1-2 semanas",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Anthony Caci",
+     "lesion": "enfermedad",
+     "desde": null,
+     "vuelta_estimada": "",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Silas Katompa Mvumpa",
+     "lesion": "fractura de tobillo",
+     "desde": "2026-03-12",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -6635,6 +6827,14 @@
      "vuelta_estimada": null,
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Daiki Hashioka",
+     "lesion": "lesión muscular",
+     "desde": "2026-11-05",
+     "vuelta_estimada": "unas semanas",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -6713,6 +6913,14 @@
      "vuelta_estimada": "1-2 semanas",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Timur Gayret",
+     "lesion": "lesión del ligamento cruzado de la rodilla",
+     "desde": "2026-04-21",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -6802,6 +7010,14 @@
      "vuelta_estimada": null,
      "fuente": "Transfermarkt",
      "url": "https://www.transfermarkt.co.uk/bundesliga/verletztespieler/wettbewerb/L1/1/"
+    },
+    {
+     "jugador": "Bryan Lasme",
+     "lesion": "lesión en el muslo",
+     "desde": "2026-11-24",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -6880,9 +7096,9 @@
     },
     {
      "jugador": "Cole Campbell",
-     "lesion": "Lesión de tobillo",
+     "lesion": "lesión de tobillo",
      "desde": "2026-11-28",
-     "vuelta_estimada": "finales de diciembre de 2026",
+     "vuelta_estimada": "sin fecha confirmada (seguía fuera el 28 dic)",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
     }
@@ -6973,6 +7189,30 @@
      "vuelta_estimada": "unas semanas",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Yanik Spalt",
+     "lesion": "lesión de cadera",
+     "desde": "2026-11-25",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Justin Diehl",
+     "lesion": "lesión muscular en el muslo",
+     "desde": "2026-07-22",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Jeremy Arévalo",
+     "lesion": "lesión de espalda",
+     "desde": "2026-08-20",
+     "vuelta_estimada": "día a día / principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -7043,11 +7283,11 @@
    "lesionados": [
     {
      "jugador": "Andrik Markgraf",
-     "lesion": "Rotura del ligamento cruzado de la rodilla",
+     "lesion": "rotura del ligamento cruzado de la rodilla",
      "desde": "2026-07-09",
-     "vuelta_estimada": null,
+     "vuelta_estimada": "principios de marzo de 2027",
      "fuente": "Injury Wire / SoccerNews",
-     "url": "https://injurywire.com/bundesliga/"
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     },
     {
      "jugador": "Stanley Nsoki",
@@ -7080,6 +7320,14 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Josip Juranović",
+     "lesion": "enfermedad",
+     "desde": "2026-11-19",
+     "vuelta_estimada": "1-2 semanas",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -7195,6 +7443,30 @@
      "vuelta_estimada": "tras el parón de invierno",
      "fuente": "Injury Wire / SoccerNews",
      "url": "https://injurywire.com/bundesliga/"
+    },
+    {
+     "jugador": "Kenny Quetant",
+     "lesion": "enfermedad",
+     "desde": "2026-12-17",
+     "vuelta_estimada": "1-2 semanas",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Youri Regeer",
+     "lesion": "conmoción cerebral",
+     "desde": "2026-12-13",
+     "vuelta_estimada": "1-2 semanas",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
+    },
+    {
+     "jugador": "Olivier Deman",
+     "lesion": "lesión en el pie / irritación de tendón",
+     "desde": "2026-12-11",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/bundesliga/injuries-suspensions/"
     }
    ]
   },
@@ -7272,6 +7544,14 @@
      "vuelta_estimada": null,
      "fuente": "Blessé.fr",
      "url": "https://blesse.fr/joueur/jordan-lefort/"
+    },
+    {
+     "jugador": "Melvin Zinga",
+     "lesion": "luxación de hombro, operado a principios de diciembre",
+     "desde": "2026-11-20",
+     "vuelta_estimada": "principios de marzo de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     }
    ]
   },
@@ -7394,12 +7674,12 @@
      "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
     },
     {
-     "jugador": "Bryan Okoh",
-     "lesion": "rotura del ligamento cruzado anterior",
+     "jugador": "Danny Namaso",
+     "lesion": "lesión de tobillo",
      "desde": null,
-     "vuelta_estimada": null,
-     "fuente": "Injury Wire",
-     "url": "https://www.injurywire.com/ligue-1/"
+     "vuelta_estimada": "",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.rotowire.com/soccer/headlines/cameron-archer-news-returns-to-full-training-555557"
     }
    ]
   },
@@ -7582,6 +7862,14 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+    },
+    {
+     "jugador": "Daren Mosengo",
+     "lesion": "lesión no especificada (tobillo según Transfermarkt)",
+     "desde": "2026-12-05",
+     "vuelta_estimada": "",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     }
    ]
   },
@@ -7694,6 +7982,22 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+    },
+    {
+     "jugador": "Harold Voyer",
+     "lesion": "lesión en el pie",
+     "desde": "2026-12-18",
+     "vuelta_estimada": "principios de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
+    },
+    {
+     "jugador": "Erwan Colas",
+     "lesion": "dolor de espalda / lumbalgia",
+     "desde": "2026-12-18",
+     "vuelta_estimada": "principios de 2027",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     }
    ]
   },
@@ -8042,9 +8346,9 @@
      "jugador": "Tyler Morton",
      "lesion": "problema en la ingle (pubalgia)",
      "desde": "2026-10-26",
-     "vuelta_estimada": "principios de febrero de 2027",
+     "vuelta_estimada": "finales de febrero / marzo de 2027",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     },
     {
      "jugador": "Clinton Mata",
@@ -8064,19 +8368,35 @@
     },
     {
      "jugador": "Ernest Nuamah",
-     "lesion": "golpe en el tobillo",
-     "desde": null,
+     "lesion": "lesión de tobillo",
+     "desde": "2026-12-13",
      "vuelta_estimada": null,
      "fuente": "OneFootball",
-     "url": "https://onefootball.com.br/fr/news/lol-devra-faire-sans-nuamah-ni-niakhate-contre-nancy-43992657"
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     },
     {
      "jugador": "Rémy Descamps",
-     "lesion": "dolor sufrido en un entrenamiento",
-     "desde": null,
+     "lesion": "lesión no especificada / molestia muscular",
+     "desde": "2026-12-18",
      "vuelta_estimada": null,
      "fuente": "OneFootball",
-     "url": "https://onefootball.com.br/fr/news/lol-devra-faire-sans-nuamah-ni-niakhate-contre-nancy-43992657"
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
+    },
+    {
+     "jugador": "Loïs Openda",
+     "lesion": "golpe con dolor e inflamación en la zona de la anterior fractura de peroné",
+     "desde": "2026-11-29",
+     "vuelta_estimada": "mediados de enero de 2027 como pronto",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.injurywire.com/ligue-1/"
+    },
+    {
+     "jugador": "Mads Bidstrup",
+     "lesion": "lesión en el pie",
+     "desde": "2026-11-25",
+     "vuelta_estimada": "principios de enero de 2027 (posible el 3 de enero)",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
     }
    ]
   },
@@ -8144,12 +8464,12 @@
      "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
     },
     {
-     "jugador": "Emerson Palmieri",
-     "lesion": "lesión de rodilla",
-     "desde": null,
-     "vuelta_estimada": "principios de 2027",
-     "fuente": "Injury Wire",
-     "url": "https://www.injurywire.com/ligue-1/"
+     "jugador": "Ulisses Garcia",
+     "lesion": "lesión leve en los aductores",
+     "desde": "2026-12-13",
+     "vuelta_estimada": "principios de enero de 2027 (apto para el 2 de enero según el jugador)",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     }
    ]
   },
@@ -8393,6 +8713,14 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+    },
+    {
+     "jugador": "Nhoa Sangui",
+     "lesion": "lesión en el muslo (cuádriceps)",
+     "desde": "2026-10-14",
+     "vuelta_estimada": "",
+     "fuente": "Auditoría 2026-12-30",
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     }
    ]
   },
@@ -8663,9 +8991,9 @@
      "jugador": "Fábio Baldé",
      "lesion": "lesión muscular",
      "desde": "2026-10-17",
-     "vuelta_estimada": "1-2 semanas",
+     "vuelta_estimada": "sin fecha confirmada (seguía fuera el 18 dic)",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+     "url": "https://www.injurywire.com/ligue-1/"
     },
     {
      "jugador": "Ismaël Doukouré",
@@ -8687,9 +9015,9 @@
      "jugador": "Dário Essugo",
      "lesion": "lesión de rodilla",
      "desde": "2026-11-26",
-     "vuelta_estimada": "1-2 semanas",
+     "vuelta_estimada": "sin fecha confirmada, ausencia larga",
      "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+     "url": "https://blesse.fr/infirmerie-ligue-1/"
     }
    ]
   },
@@ -8869,5 +9197,6 @@
     }
    ]
   }
- }
+ },
+ "nota_lesionados": "Auditoría completa 2026-12-30 de los 96 equipos (LaLiga, Premier, Serie A, Bundesliga y Ligue 1) contra SoccerNews, Injury Wire, Blessé.fr y partes/entrenamientos de club; solo bajas firmes con fuente."
 }

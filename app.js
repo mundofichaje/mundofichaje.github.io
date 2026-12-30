@@ -19,8 +19,8 @@ const I18N = {
     filtroEstado: "Filtrar por estado", filtroLiga: "Filtrar por liga", filtroTipo: "Filtrar por tipo",
     filtrosAria: "Filtros", publicidad: "Publicidad", publicidadAria: "Espacio publicitario",
     estados: { "Oficial": "Oficial", "Muy cerca": "Muy cerca", "Rumor": "Rumor" },
-    tipos: { "Fichaje": "Fichaje", "Cesión": "Cesión", "Salida": "Salida", "Renovación": "Renovación", "Lesión": "Lesión" },
-    fuente: "Fuente", leerNoticia: "Leer la noticia", foto: "Foto", fotosReales: "Fotos reales",
+    tipos: { "Fichaje": "Fichaje", "Cesión": "Cesión", "Salida": "Salida", "Renovación": "Renovación", "Lesión": "Lesión", "Plantilla": "Plantilla" },
+    fuente: "Fuentes", leerNoticia: "Leer la noticia", foto: "Foto", fotosReales: "Fotos reales",
     origen: "origen", destino: "destino",
     altPartido: (j) => `${j} en un partido`,
     altDiptico: (a, b) => `Díptico de fotografías reales de partido: ${a} y ${b}`,
@@ -34,7 +34,7 @@ const I18N = {
     sinResultados: "Ningún movimiento encaja con esos filtros. Prueba a quitar alguno.",
     error: "No se han podido cargar los movimientos. Recarga la página en unos minutos; si sigue fallando, avisa a Mundo Fichaje.",
     avisoTitulo: "Cómo leer esta web",
-    avisoTexto: "<strong>Oficial</strong> significa que un club lo ha anunciado. <strong>Muy cerca</strong> significa que el acuerdo está cerrado o casi, a falta de reconocimiento médico o anuncio. <strong>Rumor</strong> es solo eso, un rumor publicado por un medio: hasta que un club lo hace oficial, todo puede caerse. Cada tarjeta lleva su fuente para que puedas comprobarla.",
+    avisoTexto: "<strong>Oficial</strong> significa que un club lo ha anunciado. <strong>Muy cerca</strong> significa que el acuerdo está cerrado o casi, a falta de reconocimiento médico o anuncio. <strong>Rumor</strong> es solo eso, un rumor contrastado por nuestra redacción: hasta que un club lo hace oficial, todo puede caerse.",
     pie1: "<strong>Mundo Fichaje</strong> · Mercado de invierno 2027 · Datos actualizados automáticamente con fuentes verificadas.",
     pieNota1: "Web de aficionados sin afiliación con clubes ni ligas. Los escudos y nombres de clubes y ligas pertenecen a sus propietarios y se muestran solo para identificarlos.",
     privacidad: "Política de privacidad", cookies: "Política de cookies", configurarCookies: "Configurar cookies",
@@ -51,6 +51,7 @@ const I18N = {
     clubLiga: "Liga", clubFundacion: "Fundación", clubEstadio: "Estadio", clubAforo: "Aforo",
     clubCiudad: "Ciudad", clubPais: "País", datosFuente: "Datos: Wikipedia",
     noticiasClub: "Noticias del equipo", altas: "Altas", bajas: "Bajas", lesionados: "Lesionados",
+    sinAltasOficiales: "Sin altas oficiales todavía", sinBajasOficiales: "Sin bajas oficiales todavía",
     sinMovimientosClub: "Sin movimientos registrados en la web todavía",
     equipaciones: "Equipaciones 2026-27", primeraEquipacion: "Primera equipación",
     segundaEquipacion: "Segunda equipación", terceraEquipacion: "Tercera equipación",
@@ -78,8 +79,8 @@ const I18N = {
     filtroEstado: "Filter by status", filtroLiga: "Filter by league", filtroTipo: "Filter by type",
     filtrosAria: "Filters", publicidad: "Advertisement", publicidadAria: "Advertising space",
     estados: { "Oficial": "Official", "Muy cerca": "Very close", "Rumor": "Rumour" },
-    tipos: { "Fichaje": "Signing", "Cesión": "Loan", "Salida": "Departure", "Renovación": "Renewal", "Lesión": "Injury" },
-    fuente: "Source", leerNoticia: "Read the story", foto: "Photo", fotosReales: "Real photos",
+    tipos: { "Fichaje": "Signing", "Cesión": "Loan", "Salida": "Departure", "Renovación": "Renewal", "Lesión": "Injury", "Plantilla": "Squad news" },
+    fuente: "Sources", leerNoticia: "Read the story", foto: "Photo", fotosReales: "Real photos",
     origen: "origin", destino: "destination",
     altPartido: (j) => `${j} in a match`,
     altDiptico: (a, b) => `Diptych of real match photographs: ${a} and ${b}`,
@@ -110,6 +111,7 @@ const I18N = {
     clubLiga: "League", clubFundacion: "Founded", clubEstadio: "Stadium", clubAforo: "Capacity",
     clubCiudad: "City", clubPais: "Country", datosFuente: "Data: Wikipedia",
     noticiasClub: "Team news", altas: "Arrivals", bajas: "Departures", lesionados: "Injured players",
+    sinAltasOficiales: "No official arrivals yet", sinBajasOficiales: "No official departures yet",
     sinMovimientosClub: "No moves registered on this site yet",
     equipaciones: "Kits 2026-27", primeraEquipacion: "Home kit",
     segundaEquipacion: "Away kit", terceraEquipacion: "Third kit",
@@ -137,8 +139,8 @@ const I18N = {
     filtroEstado: "Filtrer par statut", filtroLiga: "Filtrer par championnat", filtroTipo: "Filtrer par type",
     filtrosAria: "Filtres", publicidad: "Publicité", publicidadAria: "Espace publicitaire",
     estados: { "Oficial": "Officiel", "Muy cerca": "Très proche", "Rumor": "Rumeur" },
-    tipos: { "Fichaje": "Recrutement", "Cesión": "Prêt", "Salida": "Départ", "Renovación": "Prolongation", "Lesión": "Blessure" },
-    fuente: "Source", leerNoticia: "Lire l'article", foto: "Photo", fotosReales: "Photos réelles",
+    tipos: { "Fichaje": "Recrutement", "Cesión": "Prêt", "Salida": "Départ", "Renovación": "Prolongation", "Lesión": "Blessure", "Plantilla": "Effectif" },
+    fuente: "Sources", leerNoticia: "Lire l'article", foto: "Photo", fotosReales: "Photos réelles",
     origen: "origine", destino: "destination",
     altPartido: (j) => `${j} en match`,
     altDiptico: (a, b) => `Diptyque de photographies réelles de match : ${a} et ${b}`,
@@ -169,6 +171,7 @@ const I18N = {
     clubLiga: "Championnat", clubFundacion: "Fondation", clubEstadio: "Stade", clubAforo: "Capacité",
     clubCiudad: "Ville", clubPais: "Pays", datosFuente: "Données : Wikipédia",
     noticiasClub: "Actualités de l'équipe", altas: "Arrivées", bajas: "Départs", lesionados: "Blessés",
+    sinAltasOficiales: "Aucune arrivée officielle pour le moment", sinBajasOficiales: "Aucun départ officiel pour le moment",
     sinMovimientosClub: "Aucun mouvement enregistré sur le site pour le moment",
     equipaciones: "Tenues 2026-27", primeraEquipacion: "Tenue domicile",
     segundaEquipacion: "Tenue extérieur", terceraEquipacion: "Troisième tenue",
@@ -196,8 +199,8 @@ const I18N = {
     filtroEstado: "Nach Status filtern", filtroLiga: "Nach Liga filtern", filtroTipo: "Nach Art filtern",
     filtrosAria: "Filter", publicidad: "Werbung", publicidadAria: "Werbefläche",
     estados: { "Oficial": "Offiziell", "Muy cerca": "Sehr nah", "Rumor": "Gerücht" },
-    tipos: { "Fichaje": "Verpflichtung", "Cesión": "Leihe", "Salida": "Abgang", "Renovación": "Verlängerung", "Lesión": "Verletzung" },
-    fuente: "Quelle", leerNoticia: "Artikel lesen", foto: "Foto", fotosReales: "Echte Fotos",
+    tipos: { "Fichaje": "Verpflichtung", "Cesión": "Leihe", "Salida": "Abgang", "Renovación": "Verlängerung", "Lesión": "Verletzung", "Plantilla": "Kader" },
+    fuente: "Quellen", leerNoticia: "Artikel lesen", foto: "Foto", fotosReales: "Echte Fotos",
     origen: "Herkunft", destino: "Ziel",
     altPartido: (j) => `${j} in einem Spiel`,
     altDiptico: (a, b) => `Diptychon echter Spielfotos: ${a} und ${b}`,
@@ -228,6 +231,7 @@ const I18N = {
     clubLiga: "Liga", clubFundacion: "Gründung", clubEstadio: "Stadion", clubAforo: "Kapazität",
     clubCiudad: "Stadt", clubPais: "Land", datosFuente: "Daten: Wikipedia",
     noticiasClub: "Teamnachrichten", altas: "Zugänge", bajas: "Abgänge", lesionados: "Verletzte",
+    sinAltasOficiales: "Noch keine offiziellen Zugänge", sinBajasOficiales: "Noch keine offiziellen Abgänge",
     sinMovimientosClub: "Noch keine Transfers auf dieser Seite registriert",
     equipaciones: "Trikots 2026-27", primeraEquipacion: "Heimtrikot",
     segundaEquipacion: "Auswärtstrikot", terceraEquipacion: "Ausweichtrikot",
@@ -255,8 +259,8 @@ const I18N = {
     filtroEstado: "Filtra per estat", filtroLiga: "Filtra per lliga", filtroTipo: "Filtra per tipus",
     filtrosAria: "Filtres", publicidad: "Publicitat", publicidadAria: "Espai publicitari",
     estados: { "Oficial": "Oficial", "Muy cerca": "Molt a prop", "Rumor": "Rumor" },
-    tipos: { "Fichaje": "Fitxatge", "Cesión": "Cessió", "Salida": "Sortida", "Renovación": "Renovació", "Lesión": "Lesió" },
-    fuente: "Font", leerNoticia: "Llegeix la notícia", foto: "Foto", fotosReales: "Fotos reals",
+    tipos: { "Fichaje": "Fitxatge", "Cesión": "Cessió", "Salida": "Sortida", "Renovación": "Renovació", "Lesión": "Lesió", "Plantilla": "Plantilla" },
+    fuente: "Fonts", leerNoticia: "Llegeix la notícia", foto: "Foto", fotosReales: "Fotos reals",
     origen: "origen", destino: "destinació",
     altPartido: (j) => `${j} en un partit`,
     altDiptico: (a, b) => `Díptic de fotografies reals de partit: ${a} i ${b}`,
@@ -287,6 +291,7 @@ const I18N = {
     clubLiga: "Lliga", clubFundacion: "Fundació", clubEstadio: "Estadi", clubAforo: "Aforament",
     clubCiudad: "Ciutat", clubPais: "País", datosFuente: "Dades: Viquipèdia",
     noticiasClub: "Notícies de l'equip", altas: "Altes", bajas: "Baixes", lesionados: "Lesionats",
+    sinAltasOficiales: "Encara no hi ha altes oficials", sinBajasOficiales: "Encara no hi ha baixes oficials",
     sinMovimientosClub: "Encara no hi ha moviments registrats a la web",
     equipaciones: "Equipacions 2026-27", primeraEquipacion: "Primera equipació",
     segundaEquipacion: "Segona equipació", terceraEquipacion: "Tercera equipació",
@@ -314,8 +319,8 @@ const I18N = {
     filtroEstado: "Filtra per stato", filtroLiga: "Filtra per campionato", filtroTipo: "Filtra per tipo",
     filtrosAria: "Filtri", publicidad: "Pubblicità", publicidadAria: "Spazio pubblicitario",
     estados: { "Oficial": "Ufficiale", "Muy cerca": "Molto vicino", "Rumor": "Voce" },
-    tipos: { "Fichaje": "Acquisto", "Cesión": "Prestito", "Salida": "Cessione", "Renovación": "Rinnovo", "Lesión": "Infortunio" },
-    fuente: "Fonte", leerNoticia: "Leggi la notizia", foto: "Foto", fotosReales: "Foto reali",
+    tipos: { "Fichaje": "Acquisto", "Cesión": "Prestito", "Salida": "Cessione", "Renovación": "Rinnovo", "Lesión": "Infortunio", "Plantilla": "Rosa" },
+    fuente: "Fonti", leerNoticia: "Leggi la notizia", foto: "Foto", fotosReales: "Foto reali",
     origen: "origine", destino: "destinazione",
     altPartido: (j) => `${j} in partita`,
     altDiptico: (a, b) => `Dittico di fotografie reali di partita: ${a} e ${b}`,
@@ -346,6 +351,7 @@ const I18N = {
     clubLiga: "Campionato", clubFundacion: "Fondazione", clubEstadio: "Stadio", clubAforo: "Capienza",
     clubCiudad: "Città", clubPais: "Paese", datosFuente: "Dati: Wikipedia",
     noticiasClub: "Notizie della squadra", altas: "Acquisti", bajas: "Cessioni", lesionados: "Infortunati",
+    sinAltasOficiales: "Nessun acquisto ufficiale finora", sinBajasOficiales: "Nessuna cessione ufficiale finora",
     sinMovimientosClub: "Nessun movimento ancora registrato sul sito",
     equipaciones: "Divise 2026-27", primeraEquipacion: "Prima divisa",
     segundaEquipacion: "Seconda divisa", terceraEquipacion: "Terza divisa",
@@ -373,7 +379,7 @@ const I18N = {
     filtroEstado: "按状态筛选", filtroLiga: "按联赛筛选", filtroTipo: "按类型筛选",
     filtrosAria: "筛选", publicidad: "广告", publicidadAria: "广告位",
     estados: { "Oficial": "已官宣", "Muy cerca": "非常接近", "Rumor": "传闻" },
-    tipos: { "Fichaje": "引援", "Cesión": "租借", "Salida": "离队", "Renovación": "续约", "Lesión": "伤病" },
+    tipos: { "Fichaje": "引援", "Cesión": "租借", "Salida": "离队", "Renovación": "续约", "Lesión": "伤病", "Plantilla": "球队动态" },
     fuente: "来源", leerNoticia: "阅读新闻", foto: "照片", fotosReales: "真实照片",
     origen: "原俱乐部", destino: "目标俱乐部",
     altPartido: (j) => `${j} 在比赛中`,
@@ -405,6 +411,7 @@ const I18N = {
     clubLiga: "联赛", clubFundacion: "成立", clubEstadio: "球场", clubAforo: "容量",
     clubCiudad: "城市", clubPais: "国家", datosFuente: "数据来源：维基百科",
     noticiasClub: "球队新闻", altas: "引援", bajas: "离队", lesionados: "伤员",
+    sinAltasOficiales: "暂无官宣引援", sinBajasOficiales: "暂无官宣离队",
     sinMovimientosClub: "本站暂无登记的转会动态",
     equipaciones: "2026-27赛季球衣", primeraEquipacion: "主场球衣",
     segundaEquipacion: "客场球衣", terceraEquipacion: "第三球衣",
@@ -1285,25 +1292,37 @@ function seccionCalendarioClub(ficha) {
     <ol class="calendario-lista">${filas}</ol>
     <p class="club-fuente">${esc(t().calendarioNota)}</p></section>`;
 }
-function seccionHistorialClub(ficha) {
-  const entradas = ((datosHistorial && datosHistorial.entradas) || [])
-    .filter((e) => (e.equipos || []).includes(ficha.slug));
-  if (!entradas.length) {
-    return `<section class="club-seccion"><h3>${esc(t().historial)}</h3>
-      <p class="club-vacio">${esc(t().sinHistorial)}</p></section>`;
-  }
-  const idsVivos = new Set(movimientos.map((m) => idMovimiento(m)));
-  const items = entradas.map((e) => {
+function seccionNoticiasClub(ficha, noticias) {
+  // Una sola sección (Jose 2026-12-30): noticias actuales + historial
+  // acumulado + novedades de plantilla, sin repetir la misma historia.
+  const idsActuales = new Set(noticias.map((m) => idMovimiento(m)));
+  const items = noticias.map((m) => ({ fecha: m.fecha, html: `<li>
+    <a href="${esc(enlaceNoticia(m))}">${esc(titularDe(m))}</a>
+    <span class="club-lista-meta"><span class="etiqueta ${claseEstado(m.estado)}">${esc(t().estados[m.estado] || m.estado)}</span>
+    ${rutaMini(m.desde, m.hacia)}${esc(rutaTexto(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span></li>` }));
+  for (const e of ((datosHistorial && datosHistorial.entradas) || [])) {
+    if (!(e.equipos || []).includes(ficha.slug) || idsActuales.has(e.id)) continue;
     const titular = (e.titular && (e.titular[idioma] || e.titular.es)) || e.jugador;
-    const cabecera = idsVivos.has(e.id)
-      ? `<a href="${esc((idioma === "es" ? "noticia/" : idioma + "/noticia/") + encodeURIComponent(e.id) + ".html")}">${esc(titular)}</a>`
+    const etiqueta = e.tipo === "Plantilla" ? (t().tipos.Plantilla || e.tipo)
+      : (t().estados[e.estado] || e.estado);
+    const cabecera = e.url
+      ? `<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(titular)}</a>`
       : `<span>${esc(titular)}</span>`;
-    return `<li>${cabecera}<span class="club-lista-meta"><span class="etiqueta ${claseEstado(e.estado)}">${esc(t().estados[e.estado] || e.estado)}</span> ${rutaMini(e.desde, e.hacia)}${esc(rutaTexto(e.desde, e.hacia))} · ${esc(fechaBonita(e.fecha))}</span></li>`;
-  }).join("");
-  return `<section class="club-seccion"><h3>${esc(t().historial)}</h3>
-    <ul class="club-lista">${items}</ul></section>`;
+    items.push({ fecha: e.fecha, html: `<li>${cabecera}<span class="club-lista-meta"><span class="etiqueta ${claseEstado(e.estado)}">${esc(etiqueta)}</span> ${rutaMini(e.desde, e.hacia)}${esc(rutaTexto(e.desde, e.hacia))} · ${esc(fechaBonita(e.fecha))}</span></li>` });
+  }
+  items.sort((a, b) => b.fecha.localeCompare(a.fecha));
+  const cuerpo = items.length ? `<ul class="club-lista">${items.map((i) => i.html).join("")}</ul>`
+    : `<p class="club-vacio">${esc(t().sinHistorial)}</p>`;
+  return `<section class="club-seccion"><h3>${esc(t().noticiasClub)}</h3>${cuerpo}</section>`;
 }
-
+function seccionResumenPlantilla(titulo, lista, vacio) {
+  // Altas/bajas: solo oficiales, resumen breve de plantilla (Jose 2026-12-30).
+  const oficiales = lista.filter((m) => m.estado === "Oficial");
+  const cuerpo = oficiales.length
+    ? `<ul class="club-lista lista-resumen">${oficiales.map((m) => `<li><a href="${esc(enlaceNoticia(m))}">${esc(m.jugador)}</a> <span class="club-lista-meta">${rutaMini(m.desde, m.hacia)}${esc(rutaTexto(m.desde, m.hacia))} · ${esc(fechaBonita(m.fecha))}</span></li>`).join("")}</ul>`
+    : `<p class="club-vacio">${esc(vacio)}</p>`;
+  return `<section class="club-seccion"><h3>${esc(titulo)}</h3>${cuerpo}</section>`;
+}
 function vistaClub(ficha) {
   const terminos = terminosClub(ficha);
   const desde = movimientos.filter((m) => mencionaClub(m.desde, terminos));
@@ -1348,10 +1367,9 @@ function vistaClub(ficha) {
     ${seccionLesionados(ficha)}
     ${seccionClasificacionClub(ficha)}
     ${seccionCalendarioClub(ficha)}
-    ${seccion(t().noticiasClub, noticias)}
-    ${seccionHistorialClub(ficha)}
-    ${seccion(t().altas, hacia)}
-    ${seccion(t().bajas, desde)}
+    ${seccionNoticiasClub(ficha, noticias)}
+    ${seccionResumenPlantilla(t().altas, hacia, t().sinAltasOficiales)}
+    ${seccionResumenPlantilla(t().bajas, desde, t().sinBajasOficiales)}
   </article>`;
 }
 function pintarVista(subir) {

@@ -937,7 +937,8 @@ window.ESCUDOS = {
     "liga": "Ligue 1",
     "alias": [
      "Marsella",
-     "Marseille"
+     "Marseille",
+     "Olympique de Marsella"
     ]
    },
    {

@@ -12,6 +12,9 @@ Web estática gratuita del canal **Mundo Fichaje**: rumores, oficiales, altas, b
 - `data/movimientos.json` — **los datos** del mercado. Cambia en cada ronda.
 - `data/equipos.json` — equipaciones 2026-27 (primera/segunda/tercera: colores de camiseta, pantalón y medias) y lesionados con fuente de los 96 equipos (ver sección «Equipos»).
 - `data/clasificaciones.json` — clasificación de cada liga (posición, PJ, G, E, P, GF, GC, DG, puntos, zona) con fecha y fuente.
+- `data/calendarios.json` — mapeo ESPN de los 96 equipos y calendario completo 2026-27 (resultados y próximos); lo refresca `actualizar_calendarios.py`.
+- `data/historial-equipos.json` — historial acumulado de noticias por equipo; lo alimenta `actualizar_historial.py` sin duplicar.
+- `directo.js` — marcador en directo, retransmisión minuto a minuto y alineaciones en la ficha, consultando ESPN desde el navegador del visitante solo en ventana de partido.
 - `actualizar_datos.py` — validador del JSON y de las páginas estáticas antes de publicar.
 - `generar_paginas.py` — generador SEO: páginas estáticas por noticia y club en los 7 idiomas, `sitemap.xml` y `robots.txt` (ver sección SEO).
 - `estatico.js` — script mínimo de las páginas estáticas (idioma + caducidad del cartel ÚLTIMA HORA); el texto no depende de JS.
@@ -164,3 +167,90 @@ En cada ronda, además del mercado:
 2. **Lesionados**: refrescar las ligas que toque la ronda desde su fuente de lesionados (SoccerNews / Injury Wire u otra estructurada y enlazable), contrastando altas médicas y novedades; sustituir la lista del equipo, no acumular, y quitar al que ya volvió. Sin fuente enlazable no entra nadie; equipo sin bajas confirmadas = lista vacía.
 3. **Equipaciones**: solo al cambiar de temporada o si un club presenta una equipación nueva; misma fuente (infobox + patrón de Wikipedia).
 4. Después, el flujo de siempre: `python3 generar_paginas.py` → `python3 actualizar_datos.py` (valida también equipos y clasificaciones: 96 equipos, colores válidos, lesionado sin fuente = rechazo, filas/aritmética/zonas de cada tabla, páginas de clasificación en los 7 idiomas y en el sitemap) → snapshot de texto a GitHub en partes de ~3 MiB, páginas antes que el núcleo, incluyendo siempre `google8fe4ec5fbe8e148d.html` en el núcleo.
+
+## Calendario, directo, retransmisión, alineaciones e historial (2026-12-30)
+
+Jose pidió que cada ficha de club acumule las noticias del equipo día a día,
+lleve el calendario completo de liga (jugados con resultado y próximos con
+fecha/hora) y, durante el partido, el marcador en directo empezando 0-0 y
+actualizándose cada pocos minutos, con retransmisión en texto estilo locutor
+y alineaciones con suplentes y anotaciones por jugador (gol con minuto,
+amarilla, roja, lesión, entrada/salida en cambios). Ejemplo suyo: el
+Levante-Valencia del 2 de enero de 2027, 16:15, en la ficha de ambos.
+
+### Fuente: ESPN pública, consultada por el navegador del visitante
+
+Publicar snapshots cada pocos minutos pediría una tarjeta de aprobación a
+Jose en cada publicación, así que el directo NO pasa por GitHub: el
+navegador del visitante consulta directamente los endpoints públicos de
+ESPN (`site.api.espn.com/apis/site/v2/sports/soccer/<liga>/…`, sin clave,
+con CORS abierto `Access-Control-Allow-Origin: *` comprobado con curl el
+2026-12-30 en las cinco ligas: scoreboard, summary, teams y schedule).
+Códigos de liga: LaLiga `esp.1`, Premier `eng.1`, Serie A `ita.1`,
+Bundesliga `ger.1`, Ligue 1 `fra.1`. Atribución visible en la ficha:
+«Datos en directo: ESPN» enlazado. Uso razonable: solo se consulta en
+ventana de partido (desde 90 minutos antes del saque hasta 5 horas
+después), marcador y acontecimientos cada 60 segundos en juego,
+alineaciones cada 5 minutos antes del inicio, pausa con la pestaña oculta
+y parada al pintar el final. Fuera de ventana, cero peticiones.
+
+- **Marcador**: `scoreboard?dates=<fecha costa este EE. UU.>` (ESPN indexa
+  por esa fecha; el rango de fechas devuelve vacío, comprobado).
+- **Alineaciones, acontecimientos y retransmisión**: `summary?event=<id>`
+  (`rosters` con once, suplentes, dorsal, posición y formación;
+  `keyEvents` estructurados). La retransmisión se genera con frases
+  nuestras en los 7 idiomas desde esos eventos; nunca se reproduce el
+  comentario textual de ESPN. Cobertura comprobada el 2026-12-30 en las
+  cinco ligas (muestra de 12 partidos recientes por liga): saque inicial,
+  goles (de cabeza, de falta, de volea, de penalti y en propia puerta),
+  penalti parado/fallado, amarillas, rojas (incluida segunda amarilla),
+  cambios (con marca de lesión cuando la fuente lo indica), paradas por
+  lesión, descanso, segunda parte y final. **No vienen** en los eventos
+  estructurados las faltas ordinarias (solo se sabe si una amarilla fue
+  por falta fea), el VAR ni el penalti señalado antes de lanzarse: no se
+  inventan. Las alineaciones salen cuando la fuente las publica,
+  normalmente ~1 hora antes; antes de eso la ficha lo dice.
+- **Anotaciones por jugador** en titulares y suplentes, desde los mismos
+  eventos por id de jugador: ⚽ minuto, amarilla/roja con minuto, ✚ lesión
+  al salir, ↑ entrada y ↓ salida en cambios.
+
+### Archivos y flujo de ronda
+
+- `data/calendarios.json` — mapeo explícito slug → id ESPN de los 96
+  equipos y los 1.752 partidos únicos de liga 2026-27 (380/380/380/306/306;
+  jugados con marcador, próximos con fecha/hora UTC y estadio). Lo
+  refresca `actualizar_calendarios.py` (verifica el mapeo contra la lista
+  de equipos de ESPN y que cada equipo tenga 2×(n−1) partidos; acepta
+  `--liga <liga>`). **Cada ronda lo ejecuta** para que resultados y
+  horarios queden al día en el calendario estático; el directo no depende
+  de la ronda.
+- `data/historial-equipos.json` — historial acumulado de noticias por
+  equipo: una entrada fechada por historia, fecha y estado, con los
+  equipos implicados (origen, destino o mención, como «Noticias del
+  equipo») y titular en los 7 idiomas, enlazando a la noticia si sigue
+  viva. Lo alimenta `actualizar_historial.py`, idempotente y sin duplicar
+  (clave id+fecha+estado): **cada ronda lo ejecuta tras editar
+  `data/movimientos.json`** y antes de generar páginas. Siembra del
+  2026-12-30: 45 de las 48 historias vigentes (Cullen, Lukébakio y Adu
+  Ares no implican a ningún equipo de las 5 ligas), fechadas con la fecha
+  de cada item.
+- `directo.js` — motor del directo en ficha estática y vista SPA
+  (`#/club/<slug>`); la sección lleva en `data-*` el próximo y el último
+  partido desde el calendario.
+- La ficha (estática SEO y SPA) muestra, en los 7 idiomas: partido en
+  directo/próximo, equipaciones, lesionados, clasificación, calendario
+  completo (horas en horario peninsular español, resultado con color
+  ganado/empatado/perdido y próximo resaltado), noticias vigentes,
+  historial acumulado, altas y bajas.
+- `actualizar_datos.py` valida también calendarios (96 mapeos sin
+  duplicar, partidos por equipo, jugados con marcador y programados sin
+  él) e historial (sin claves duplicadas, equipos y titulares válidos) y
+  que las fichas lleven directo/calendario/historial.
+
+Orden de ronda actualizado: editar movimientos → `actualizar_historial.py`
+→ `actualizar_calendarios.py` → refrescar clasificación/lesionados si toca
+→ `generar_paginas.py` → `actualizar_datos.py` → snapshot de texto en
+partes de ~3 MiB (las fichas de club de cada idioma rondan 2,7 MB: un
+idioma por snapshot; el núcleo puede ir primero cuando solo añade archivos
+que las páginas nuevas necesitan, como `directo.js`, porque la portada no
+enlaza ninguna URL estática nueva).

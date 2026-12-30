@@ -400,3 +400,55 @@ a.escudo-btn{text-decoration:none}
 .leyenda-zona.zona-conference::before{background:#7ab648}
 .leyenda-zona.zona-descenso::before{background:#d90400}
 .leyenda-zona.zona-playoff_descenso::before{background:#e08a00}
+
+/* --- Calendario, directo, retransmisión y alineaciones (2026-12-30) --- */
+.seccion-directo{background:#fff;border:1px solid var(--borde);border-radius:14px;padding:18px}
+.seccion-directo h2,.seccion-directo h3{margin-bottom:12px}
+.directo-proximo{font-size:1.05rem;margin-bottom:8px}
+.directo-marcador{text-align:center;padding:8px 0 14px;border-bottom:1px solid #ececf1;margin-bottom:14px}
+.insignia-directo{display:inline-block;background:var(--rojo);color:#fff;font-weight:900;letter-spacing:1.2px;font-size:.78rem;border-radius:6px;padding:4px 10px;animation:parpadea-ultima-hora 1.2s steps(2,start) infinite}
+.insignia-final,.insignia-proximo{display:inline-block;background:#16181d;color:#fff;font-weight:900;letter-spacing:1.2px;font-size:.78rem;border-radius:6px;padding:4px 10px}
+.insignia-proximo{background:#eef0f3;color:var(--texto)}
+.directo-reloj{display:inline-block;margin-left:10px;font-weight:900;color:var(--rojo2);font-size:1.05rem}
+.directo-equipos{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:12px;flex-wrap:wrap}
+.directo-equipo{font-weight:900;font-size:1.15rem}
+.directo-goles{font-weight:900;font-size:2.2rem;background:#16181d;color:#fff;border-radius:12px;padding:2px 18px;letter-spacing:2px}
+.directo-subtitulo{font-size:.95rem;font-weight:900;text-transform:uppercase;letter-spacing:.8px;margin:16px 0 10px}
+.retransmision-lista{list-style:none;max-height:340px;overflow-y:auto;display:grid;gap:0;border:1px solid #ececf1;border-radius:12px}
+.retransmision-lista .evento{display:flex;gap:12px;padding:10px 14px;border-bottom:1px solid #f2f2f5;font-size:.95rem;line-height:1.4}
+.retransmision-lista .evento:last-child{border-bottom:none}
+.evento-minuto{flex:none;font-weight:900;color:var(--rojo2);min-width:52px}
+.evento-gol{background:#fff7e6;font-weight:700}
+.evento-tarjeta{background:#fff3f2}
+.alineaciones-rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.alineacion-equipo{background:#fbfbfa;border:1px solid #ececf1;border-radius:12px;padding:14px}
+.alineacion-equipo h4{font-size:1rem;font-weight:900;margin-bottom:4px}
+.alineacion-equipo .formacion{color:var(--suave);font-size:.85rem;font-weight:700}
+.alineacion-equipo h5{font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:1px;color:var(--suave);margin:12px 0 6px}
+.alineacion-lista{list-style:none;display:grid;gap:5px;font-size:.93rem}
+.alineacion-lista li{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.dorsal{flex:none;min-width:24px;text-align:center;background:#16181d;color:#fff;border-radius:6px;font-size:.8rem;font-weight:800;padding:1px 4px}
+.jugador-nombre{font-weight:700}
+.jugador-pos{color:var(--suave);font-size:.8rem}
+.chip-jugador{font-size:.78rem;font-weight:800;border-radius:999px;padding:1px 8px;background:#eef0f3}
+.chip-gol{background:#ffe9a8}
+.chip-gol-propia{background:#ffd7d4}
+.chip-amarilla{background:#ffd21f}
+.chip-roja{background:#d90400;color:#fff}
+.chip-lesion{background:#ffd7d4}
+.chip-entra{background:#d9f2e2}
+.directo-fuente{margin-top:12px}
+.calendario-lista{list-style:none;background:#fff;border:1px solid var(--borde);border-radius:14px;overflow:hidden}
+.cal-partido{display:flex;gap:14px;align-items:baseline;padding:9px 16px;border-bottom:1px solid #f2f2f5;border-left:4px solid transparent;font-size:.95rem}
+.cal-partido:last-child{border-bottom:none}
+.cal-partido time{flex:none;min-width:148px;color:var(--suave);font-size:.87rem;font-weight:700}
+.cal-equipos a{color:var(--texto);font-weight:700;text-decoration:none}
+.cal-equipos a:hover{color:var(--rojo2);text-decoration:underline}
+.cal-marcador{background:#16181d;color:#fff;border-radius:6px;padding:1px 9px;letter-spacing:1px}
+.cal-vs{color:var(--suave);font-weight:800}
+.cal-ganado{border-left-color:#1a9e4b}
+.cal-empatado{border-left-color:#c9ccd4}
+.cal-perdido{border-left-color:#d90400}
+.cal-proximo{background:#fff3f2;font-weight:800}
+.cal-aplazado{opacity:.65}
+@media (max-width:640px){.cal-partido{flex-direction:column;gap:2px}.cal-partido time{min-width:0}.directo-goles{font-size:1.7rem}}

@@ -405,6 +405,75 @@ UI = {
                pieNota2="球员照片：来自 Wikimedia Commons 的自由许可图片，每条新闻均标注作者与许可。没有自由照片时，使用真实比赛照片双联图。"),
 }
 
+# Calendario, directo e historial (2026-12-30): etiquetas en los 7 idiomas.
+UI_EXTRA = {
+    "es": dict(directoTitulo="Partido en directo", proximoPartido="Próximo partido",
+               ultimoPartido="Último partido",
+               directoNota="Aquí aparecerán el marcador en directo (desde 0-0), la retransmisión minuto a minuto y las alineaciones con suplentes cuando se publiquen, normalmente una hora antes.",
+               calendario="Calendario y resultados 2026-27",
+               calendarioNota="Resultados y próximos partidos de liga. Horas en horario peninsular español. Datos: ESPN.",
+               historial="Historial de noticias del equipo",
+               sinHistorial="Todavía no hay noticias registradas de este equipo en el historial.",
+               aplazado="Aplazado", suspendido="Suspendido",
+               mesesCortos=["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]),
+    "en": dict(directoTitulo="Live match", proximoPartido="Next match",
+               ultimoPartido="Last match",
+               directoNota="The live score (from 0-0), minute-by-minute commentary and line-ups with substitutes will appear here when published, usually an hour before kick-off.",
+               calendario="Fixtures and results 2026-27",
+               calendarioNota="League results and upcoming fixtures. Times in Spanish mainland time. Data: ESPN.",
+               historial="Team news history",
+               sinHistorial="No news recorded for this team in the history yet.",
+               aplazado="Postponed", suspendido="Cancelled",
+               mesesCortos=["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]),
+    "fr": dict(directoTitulo="Match en direct", proximoPartido="Prochain match",
+               ultimoPartido="Dernier match",
+               directoNota="Le score en direct (dès 0-0), le commentaire minute par minute et les compositions avec remplaçants apparaîtront ici dès leur publication, en général une heure avant le match.",
+               calendario="Calendrier et résultats 2026-27",
+               calendarioNota="Résultats et prochains matchs de championnat. Heures de l'Espagne péninsulaire. Données : ESPN.",
+               historial="Historique des nouvelles du club",
+               sinHistorial="Aucune nouvelle enregistrée pour ce club dans l'historique pour le moment.",
+               aplazado="Reporté", suspendido="Annulé",
+               mesesCortos=["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]),
+    "de": dict(directoTitulo="Live-Spiel", proximoPartido="Nächstes Spiel",
+               ultimoPartido="Letztes Spiel",
+               directoNota="Hier erscheinen der Live-Spielstand (ab 0-0), der Ticker Minute für Minute und die Aufstellungen mit Ersatzspielern, sobald sie veröffentlicht sind, meist eine Stunde vor Anpfiff.",
+               calendario="Spielplan und Ergebnisse 2026-27",
+               calendarioNota="Liga-Ergebnisse und kommende Spiele. Zeiten in spanischer Festlandzeit. Daten: ESPN.",
+               historial="Nachrichtenverlauf des Teams",
+               sinHistorial="Noch keine Nachrichten zu diesem Team im Verlauf.",
+               aplazado="Verschoben", suspendido="Abgesagt",
+               mesesCortos=["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]),
+    "ca": dict(directoTitulo="Partit en directe", proximoPartido="Proper partit",
+               ultimoPartido="Últim partit",
+               directoNota="Aquí apareixeran el marcador en directe (des de 0-0), la retransmissió minut a minut i les alineacions amb suplents quan es publiquin, normalment una hora abans.",
+               calendario="Calendari i resultats 2026-27",
+               calendarioNota="Resultats i propers partits de lliga. Hores en horari peninsular espanyol. Dades: ESPN.",
+               historial="Historial de notícies de l'equip",
+               sinHistorial="Encara no hi ha notícies registrades d'aquest equip a l'historial.",
+               aplazado="Ajornat", suspendido="Suspes",
+               mesesCortos=["gen", "feb", "mar", "abr", "mai", "jun", "jul", "ago", "set", "oct", "nov", "des"]),
+    "it": dict(directoTitulo="Partita in diretta", proximoPartido="Prossima partita",
+               ultimoPartido="Ultima partita",
+               directoNota="Qui appariranno il punteggio in diretta (da 0-0), la diretta minuto per minuto e le formazioni con la panchina appena pubblicate, di solito un'ora prima.",
+               calendario="Calendario e risultati 2026-27",
+               calendarioNota="Risultati e prossime partite di campionato. Orari della Spagna peninsulare. Dati: ESPN.",
+               historial="Storico delle notizie della squadra",
+               sinHistorial="Nessuna notizia registrata per questa squadra nello storico, per ora.",
+               aplazado="Rinviata", suspendido="Annullata",
+               mesesCortos=["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]),
+    "zh": dict(directoTitulo="比赛直播", proximoPartido="下一场比赛",
+               ultimoPartido="上一场比赛",
+               directoNota="实时比分（从0-0开始）、逐分钟文字直播以及含替补的阵容公布后会出现在这里，通常在开球前一小时。",
+               calendario="2026-27赛程与赛果",
+               calendarioNota="联赛赛果与 后续赛程，时间为西班牙本土时间。数据：ESPN。",
+               historial="球队新闻历史",
+               sinHistorial="该球队在历史记录中尚无新闻。",
+               aplazado="延期", suspendido="取消",
+               mesesCortos=["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"]),
+}
+for _idioma, _extra in UI_EXTRA.items():
+    UI[_idioma].update(_extra)
+
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E"
            "%3Crect width='100' height='100' rx='18' fill='%23ffffff'/%3E%3Ctext x='50' y='66' "
            "font-size='44' font-family='Arial Black,Arial' font-weight='900' fill='%23d90400' "
@@ -637,7 +706,8 @@ SCRIPT_ESTATICO = '<script src="/estatico.js"></script>'
 
 
 def documento(idioma, titulo, descripcion, canonical, url_por_idioma, cuerpo,
-              og_tipo="article", imagen=None, imagen_alt="", extra_head=""):
+              og_tipo="article", imagen=None, imagen_alt="", extra_head="",
+              scripts_extra=""):
     og_imagen = ""
     if imagen:
         og_imagen = (f'\n<meta property="og:image" content="{esc(imagen)}">'
@@ -672,7 +742,7 @@ def documento(idioma, titulo, descripcion, canonical, url_por_idioma, cuerpo,
 </main>
 {pie(idioma)}
 {SCRIPT_ESTATICO}
-<script src="/consentimiento.js"></script>
+{scripts_extra}<script src="/consentimiento.js"></script>
 </body>
 </html>
 """
@@ -866,9 +936,12 @@ def lista_club(lista, idioma):
     return f'<ul class="club-lista">{items}</ul>'
 
 
-# data/equipos.json y data/clasificaciones.json (los carga main()).
+# data/equipos.json, data/clasificaciones.json, data/calendarios.json
+# y data/historial-equipos.json (los carga main()).
 EQUIPOS = {}
 CLASIFICACIONES = {}
+CALENDARIOS = {}
+HISTORIAL = {}
 
 
 def cargar_json_datos(nombre):
@@ -1032,6 +1105,154 @@ def pagina_clasificacion(liga, idioma):
                      og_tipo="website", extra_head=extra)
 
 
+# --- Calendario, directo e historial (2026-12-30) ---
+# data/calendarios.json: partidos únicos de las 5 ligas (ESPN, ver
+# actualizar_calendarios.py). data/historial-equipos.json: entradas
+# acumuladas por equipo (ver actualizar_historial.py). La sección de
+# directo lleva en data-* el próximo y el último partido: directo.js
+# consulta ESPN desde el navegador solo en ventana de partido.
+
+def partidos_de(slug_club):
+    return [p for p in CALENDARIOS.get("partidos") or []
+            if slug_club in (p["local"], p["visitante"])]
+
+
+def nombre_corto(slug_club, clubes):
+    ficha = clubes.fichas.get(slug_club) or {}
+    return ficha.get("buscar") or ficha.get("nombre") or slug_club
+
+
+def fecha_hora_partido(iso, idioma):
+    """ISO en UTC -> «2 ene 2027 · 16:15» en horario peninsular español."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    try:
+        momento = datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
+    except ValueError:
+        return str(iso)
+    local = momento.astimezone(ZoneInfo("Europe/Madrid"))
+    mes = UI[idioma]["mesesCortos"][local.month - 1]
+    if idioma == "zh":
+        return f"{local.year}年{mes}{local.day}日 · {local:%H:%M}"
+    return f"{local.day} {mes} {local.year} · {local:%H:%M}"
+
+
+def seccion_directo(slug_club, idioma, clubes):
+    u = UI[idioma]
+    equipo = (CALENDARIOS.get("equipos") or {}).get(slug_club) or {}
+    partidos = partidos_de(slug_club)
+    if not equipo or not partidos:
+        return ""
+    from datetime import datetime, timezone
+    ahora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    proximos = [p for p in partidos if p["fecha"] >= ahora]
+    jugados = [p for p in partidos if p["fecha"] < ahora]
+    proximo = proximos[0] if proximos else None
+    ultimo = jugados[-1] if jugados else None
+    destacado = proximo or ultimo
+    if not destacado:
+        return ""
+    etiqueta = u["proximoPartido"] if proximo else u["ultimoPartido"]
+    local = nombre_corto(destacado["local"], clubes)
+    visitante = nombre_corto(destacado["visitante"], clubes)
+    marcador = ""
+    if destacado["estado"] == "jugado":
+        marcador = f' <strong>{destacado["goles_local"]}-{destacado["goles_visitante"]}</strong>'
+    estadio = f' · {esc(destacado["estadio"])}' if destacado.get("estadio") else ""
+    attrs = (f'data-mf-directo data-codigo="{esc(equipo["codigo"])}" '
+             f'data-espn-id="{esc(equipo["espn_id"])}" data-idioma="{idioma}" '
+             f'data-local="{esc(local)}" data-visitante="{esc(visitante)}"')
+    # Cada candidato lleva sus propios nombres: directo.js elige el que
+    # esté en ventana (próximo desde -90 min; último hasta +5 h del saque).
+    if proximo:
+        attrs += (f' data-evento="{esc(proximo["id"])}" '
+                  f'data-fecha-evento="{esc(proximo["fecha"])}"')
+    if ultimo:
+        attrs += (f' data-evento-anterior="{esc(ultimo["id"])}" '
+                  f'data-fecha-anterior="{esc(ultimo["fecha"])}" '
+                  f'data-local-anterior="{esc(nombre_corto(ultimo["local"], clubes))}" '
+                  f'data-visitante-anterior="{esc(nombre_corto(ultimo["visitante"], clubes))}"')
+    return (f'<section class="club-seccion seccion-directo" {attrs}>'
+            f'<h2>{esc(u["directoTitulo"])}</h2>'
+            f'<div data-directo-cuerpo>'
+            f'<p class="directo-proximo"><strong>{esc(etiqueta)}:</strong> '
+            f'{esc(local)} - {esc(visitante)}{marcador} · '
+            f'{esc(fecha_hora_partido(destacado["fecha"], idioma))}{estadio}</p>'
+            f'<p class="club-vacio">{esc(u["directoNota"])}</p>'
+            f'</div></section>')
+
+
+def seccion_calendario(slug_club, idioma, clubes):
+    u = UI[idioma]
+    partidos = partidos_de(slug_club)
+    if not partidos:
+        return ""
+    from datetime import datetime, timezone
+    ahora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    filas = []
+    proximo_marcado = False
+    for partido in partidos:
+        local = nombre_corto(partido["local"], clubes)
+        visitante = nombre_corto(partido["visitante"], clubes)
+        rival = partido["visitante"] if partido["local"] == slug_club else partido["local"]
+        nombre_rival = visitante if partido["local"] == slug_club else local
+        enlace_rival = (f'<a href="/{prefijo(idioma)}club/{rival}.html">'
+                        f'{esc(nombre_rival)}</a>')
+        texto_local = enlace_rival if partido["local"] == rival else esc(local)
+        texto_visitante = enlace_rival if partido["visitante"] == rival else esc(visitante)
+        if partido["estado"] == "jugado":
+            gl, gv = partido["goles_local"], partido["goles_visitante"]
+            propios = gl if partido["local"] == slug_club else gv
+            ajenos = gv if partido["local"] == slug_club else gl
+            clase = ("cal-ganado" if propios > ajenos else
+                     "cal-perdido" if propios < ajenos else "cal-empatado")
+            centro = f'<b class="cal-marcador">{gl}-{gv}</b>'
+        elif partido["estado"] in ("aplazado", "suspendido"):
+            clase = "cal-aplazado"
+            centro = f'<span class="cal-estado">{esc(u[partido["estado"]])}</span>'
+        else:
+            clase = "cal-proximo" if not proximo_marcado and partido["fecha"] >= ahora else ""
+            if clase:
+                proximo_marcado = True
+            centro = '<span class="cal-vs">-</span>'
+        filas.append(
+            f'<li class="cal-partido {clase}">'
+            f'<time datetime="{esc(partido["fecha"])}">'
+            f'{esc(fecha_hora_partido(partido["fecha"], idioma))}</time>'
+            f'<span class="cal-equipos">{texto_local} {centro} {texto_visitante}</span></li>')
+    return (f'<section class="club-seccion"><h2>{esc(u["calendario"])}</h2>'
+            f'<ol class="calendario-lista">{"".join(filas)}</ol>'
+            f'<p class="club-fuente">{esc(u["calendarioNota"])}</p></section>')
+
+
+def seccion_historial(slug_club, idioma, movimientos):
+    u = UI[idioma]
+    entradas = [e for e in HISTORIAL.get("entradas") or []
+                if slug_club in (e.get("equipos") or [])]
+    if not entradas:
+        return (f'<section class="club-seccion"><h2>{esc(u["historial"])}</h2>'
+                f'<p class="club-vacio">{esc(u["sinHistorial"])}</p></section>')
+    ids_vivos = {m["id"] for m in movimientos}
+    items = []
+    for e in entradas:
+        titular = (e.get("titular") or {}).get(idioma) or \
+            (e.get("titular") or {}).get("es") or e["jugador"]
+        if e["id"] in ids_vivos:
+            cabecera = (f'<a href="/{prefijo(idioma)}noticia/{e["id"]}.html">'
+                        f'{esc(titular)}</a>')
+        else:
+            cabecera = f'<span>{esc(titular)}</span>'
+        items.append(
+            f'<li>{cabecera}<span class="club-lista-meta">'
+            f'<span class="etiqueta {clase_estado(e["estado"])}">'
+            f'{esc(u["estados"].get(e["estado"], e["estado"]))}</span> '
+            f'{esc(u["deA"].format(a=e["desde"], b=e["hacia"]))} · '
+            f'<time datetime="{esc(e["fecha"])}">'
+            f'{esc(fecha_larga(e["fecha"], idioma))}</time></span></li>')
+    return (f'<section class="club-seccion"><h2>{esc(u["historial"])}</h2>'
+            f'<ul class="club-lista">{"".join(items)}</ul></section>')
+
+
 def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
     u = UI[idioma]
     urls = {i: url_club(i, slug_club) for i in IDIOMAS}
@@ -1093,18 +1314,22 @@ def pagina_club(slug_club, ficha, idioma, movimientos, clubes):
 <p class="club-intro">{esc(intro)}</p>
 <dl class="club-datos">{datos_html}</dl>
 {f'<p class="club-fuente"><a href="{esc(ficha["fuente"])}" target="_blank" rel="noopener noreferrer">{esc(u["datosFuente"])}</a></p>' if ficha.get("fuente") else ""}
+{seccion_directo(slug_club, idioma, clubes)}
 {seccion_equipaciones(slug_club, idioma)}
 {seccion_lesionados(slug_club, idioma)}
 {seccion_clasificacion_club(slug_club, ficha, idioma)}
+{seccion_calendario(slug_club, idioma, clubes)}
 {seccion(u["noticiasClub"], noticias)}
 {hueco_nativo(idioma)}
+{seccion_historial(slug_club, idioma, movimientos)}
 {seccion(u["altas"], altas)}
 {seccion(u["bajas"], bajas)}
 </article>
 {hueco_banner(idioma, "slot-pie")}"""
     return documento(idioma, titulo, descripcion, urls[idioma], urls, cuerpo,
                      og_tipo="website", imagen=imagen, imagen_alt=ficha["nombre"],
-                     extra_head=extra)
+                     extra_head=extra,
+                     scripts_extra='<script src="/directo.js" defer></script>\n')
 
 
 LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
@@ -1127,9 +1352,11 @@ def main():
     datos = json.loads((RAIZ / "data" / "movimientos.json").read_text(encoding="utf-8"))
     movimientos = sorted(datos["movimientos"], key=lambda m: m["fecha"], reverse=True)
     clubes = Clubes(cargar_js_json("clubes.js"), cargar_js_json("escudos.js"))
-    global EQUIPOS, CLASIFICACIONES
+    global EQUIPOS, CLASIFICACIONES, CALENDARIOS, HISTORIAL
     EQUIPOS = cargar_json_datos("equipos.json")
     CLASIFICACIONES = cargar_json_datos("clasificaciones.json")
+    CALENDARIOS = cargar_json_datos("calendarios.json")
+    HISTORIAL = cargar_json_datos("historial-equipos.json")
     actualizado = str(datos.get("actualizado", ""))[:10] or FECHA_FICHAS
 
     generados = set()

@@ -270,6 +270,74 @@ def main() -> int:
                     errores.append(f"Clasificación {liga} {f.get('nombre')}: DG != GF-GC")
                 if f.get("zona") is not None and f.get("zona") not in ZONAS:
                     errores.append(f"Clasificación {liga} {f.get('nombre')}: zona no válida")
+
+    # Calendarios (2026-12-30): mapeo ESPN de los 96 equipos y calendario
+    # completo por liga; jugados con marcador, próximos sin marcador.
+    ruta_cal = RUTA.parent / "calendarios.json"
+    partidos_cal = []
+    if not ruta_cal.exists():
+        errores.append("Falta data/calendarios.json (calendario y resultados)")
+    else:
+        calendarios = json.loads(ruta_cal.read_text(encoding="utf-8"))
+        equipos_cal = calendarios.get("equipos") or {}
+        partidos_cal = calendarios.get("partidos") or []
+        if set(equipos_cal) != set(slugs_club):
+            errores.append("data/calendarios.json: el mapeo no cubre los 96 equipos")
+        ids_espn = [(e.get("codigo"), e.get("espn_id")) for e in equipos_cal.values()]
+        if len(set(ids_espn)) != len(ids_espn) or any(not i[1] for i in ids_espn):
+            errores.append("data/calendarios.json: ids ESPN duplicados o vacíos")
+        ids_partido = [p.get("id") for p in partidos_cal]
+        if len(set(ids_partido)) != len(ids_partido):
+            errores.append("data/calendarios.json: ids de partido duplicados")
+        por_equipo_cal = {slug_club: 0 for slug_club in slugs_club}
+        for partido in partidos_cal:
+            if partido.get("liga") not in LIGAS:
+                errores.append(f"Calendario: liga no válida {partido.get('liga')}")
+            for lado in ("local", "visitante"):
+                if partido.get(lado) not in por_equipo_cal:
+                    errores.append(f"Calendario: slug desconocido {partido.get(lado)}")
+                else:
+                    por_equipo_cal[partido[lado]] += 1
+            if partido.get("local") == partido.get("visitante"):
+                errores.append(f"Calendario: equipo contra sí mismo {partido.get('id')}")
+            if partido.get("estado") == "jugado" and (
+                    not isinstance(partido.get("goles_local"), int)
+                    or not isinstance(partido.get("goles_visitante"), int)):
+                errores.append(f"Calendario: jugado sin marcador {partido.get('id')}")
+            if partido.get("estado") == "programado" and (
+                    partido.get("goles_local") is not None
+                    or partido.get("goles_visitante") is not None):
+                errores.append(f"Calendario: programado con marcador {partido.get('id')}")
+            if not re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", str(partido.get("fecha", ""))):
+                errores.append(f"Calendario: fecha no ISO {partido.get('id')}")
+        for slug_club, n_partidos in por_equipo_cal.items():
+            liga_club = (equipos_cal.get(slug_club) or {}).get("liga")
+            esperados = 2 * (EQUIPOS_POR_LIGA.get(liga_club, 0) - 1)
+            if esperados and n_partidos != esperados:
+                errores.append(f"Calendario {slug_club}: {n_partidos} partidos, "
+                               f"deben ser {esperados}")
+    # Historial de noticias por equipo: acumulado, sin claves duplicadas.
+    ruta_hist = RUTA.parent / "historial-equipos.json"
+    entradas_hist = []
+    if not ruta_hist.exists():
+        errores.append("Falta data/historial-equipos.json (historial por equipo)")
+    else:
+        historial = json.loads(ruta_hist.read_text(encoding="utf-8"))
+        entradas_hist = historial.get("entradas") or []
+        claves_hist = [(e.get("id"), e.get("fecha"), e.get("estado"))
+                       for e in entradas_hist]
+        if len(set(claves_hist)) != len(claves_hist):
+            errores.append("data/historial-equipos.json: entradas duplicadas "
+                           "(id, fecha, estado)")
+        for e in entradas_hist:
+            if e.get("estado") not in ESTADOS or not FECHA.match(str(e.get("fecha", ""))):
+                errores.append(f"Historial: entrada no válida {e.get('id')}")
+            if not e.get("equipos") or any(slug_e not in slugs_club
+                                           for slug_e in e["equipos"]):
+                errores.append(f"Historial {e.get('id')}: equipos no válidos")
+            titular = e.get("titular") or {}
+            if not titular.get("es"):
+                errores.append(f"Historial {e.get('id')}: sin titular")
     # Páginas estáticas SEO: una por noticia y club en los 7 idiomas, todas
     # en el sitemap, y robots.txt apuntando al sitemap. Si falta alguna,
     # casi seguro que no se ejecutó generar_paginas.py tras tocar los datos.
@@ -285,7 +353,7 @@ def main() -> int:
                 not in robots.read_text(encoding="utf-8"):
             errores.append("robots.txt debe permitir el rastreo y apuntar al sitemap "
                            "(lo genera generar_paginas.py)")
-        for nombre in ("generar_paginas.py", "estatico.js", "logo.svg"):
+        for nombre in ("generar_paginas.py", "estatico.js", "logo.svg", "directo.js"):
             if not (raiz / nombre).exists():
                 errores.append(f"Falta {nombre} (SEO estático)")
         faltan = []
@@ -319,6 +387,17 @@ def main() -> int:
         if faltan:
             errores.append(f"Faltan {len(faltan)} páginas estáticas (p. ej. {faltan[0]}): "
                            "ejecutar python3 generar_paginas.py antes de publicar")
+        # Fichas con directo/calendario/historial (muestra: español).
+        for slug_club in slugs_club:
+            ruta = raiz / "club" / f"{slug_club}.html"
+            if ruta.exists():
+                texto_ficha = ruta.read_text(encoding="utf-8")
+                for marcador in ("data-mf-directo", "calendario-lista",
+                                 "Historial de noticias"):
+                    if marcador not in texto_ficha:
+                        errores.append(f"Ficha {slug_club}: falta {marcador} "
+                                       "(regenerar páginas)")
+                        break
     if errores:
         print("JSON NO válido:")
         print("\n".join("- " + e for e in errores))
@@ -329,7 +408,9 @@ def main() -> int:
           f"actualizado {datos['actualizado']}; "
           f"{len(equipos)} equipos con equipaciones, "
           f"{sum(len(e.get('lesionados') or []) for e in equipos.values())} lesionados, "
-          f"clasificaciones de {len(LIGAS)} ligas")
+          f"clasificaciones de {len(LIGAS)} ligas, "
+          f"{len(partidos_cal)} partidos en calendarios, "
+          f"{len(entradas_hist)} entradas de historial")
     return 0
 
 

@@ -430,6 +430,96 @@ const I18N = {
                morado: "紫色", marron: "棕色", crema: "米白色" },
   },
 };
+/* Calendario, directo e historial (2026-12-30): mismas etiquetas que
+   las fichas estáticas de generar_paginas.py. */
+const I18N_EXTRA = {
+  "es": {
+    "directoTitulo": "Partido en directo",
+    "proximoPartido": "Próximo partido",
+    "ultimoPartido": "Último partido",
+    "directoNota": "Aquí aparecerán el marcador en directo (desde 0-0), la retransmisión minuto a minuto y las alineaciones con suplentes cuando se publiquen, normalmente una hora antes.",
+    "calendario": "Calendario y resultados 2026-27",
+    "calendarioNota": "Resultados y próximos partidos de liga. Horas en horario peninsular español. Datos: ESPN.",
+    "historial": "Historial de noticias del equipo",
+    "sinHistorial": "Todavía no hay noticias registradas de este equipo en el historial.",
+    "aplazado": "Aplazado",
+    "suspendido": "Suspendido"
+  },
+  "en": {
+    "directoTitulo": "Live match",
+    "proximoPartido": "Next match",
+    "ultimoPartido": "Last match",
+    "directoNota": "The live score (from 0-0), minute-by-minute commentary and line-ups with substitutes will appear here when published, usually an hour before kick-off.",
+    "calendario": "Fixtures and results 2026-27",
+    "calendarioNota": "League results and upcoming fixtures. Times in Spanish mainland time. Data: ESPN.",
+    "historial": "Team news history",
+    "sinHistorial": "No news recorded for this team in the history yet.",
+    "aplazado": "Postponed",
+    "suspendido": "Cancelled"
+  },
+  "fr": {
+    "directoTitulo": "Match en direct",
+    "proximoPartido": "Prochain match",
+    "ultimoPartido": "Dernier match",
+    "directoNota": "Le score en direct (dès 0-0), le commentaire minute par minute et les compositions avec remplaçants apparaîtront ici dès leur publication, en général une heure avant le match.",
+    "calendario": "Calendrier et résultats 2026-27",
+    "calendarioNota": "Résultats et prochains matchs de championnat. Heures de l'Espagne péninsulaire. Données : ESPN.",
+    "historial": "Historique des nouvelles du club",
+    "sinHistorial": "Aucune nouvelle enregistrée pour ce club dans l'historique pour le moment.",
+    "aplazado": "Reporté",
+    "suspendido": "Annulé"
+  },
+  "de": {
+    "directoTitulo": "Live-Spiel",
+    "proximoPartido": "Nächstes Spiel",
+    "ultimoPartido": "Letztes Spiel",
+    "directoNota": "Hier erscheinen der Live-Spielstand (ab 0-0), der Ticker Minute für Minute und die Aufstellungen mit Ersatzspielern, sobald sie veröffentlicht sind, meist eine Stunde vor Anpfiff.",
+    "calendario": "Spielplan und Ergebnisse 2026-27",
+    "calendarioNota": "Liga-Ergebnisse und kommende Spiele. Zeiten in spanischer Festlandzeit. Daten: ESPN.",
+    "historial": "Nachrichtenverlauf des Teams",
+    "sinHistorial": "Noch keine Nachrichten zu diesem Team im Verlauf.",
+    "aplazado": "Verschoben",
+    "suspendido": "Abgesagt"
+  },
+  "ca": {
+    "directoTitulo": "Partit en directe",
+    "proximoPartido": "Proper partit",
+    "ultimoPartido": "Últim partit",
+    "directoNota": "Aquí apareixeran el marcador en directe (des de 0-0), la retransmissió minut a minut i les alineacions amb suplents quan es publiquin, normalment una hora abans.",
+    "calendario": "Calendari i resultats 2026-27",
+    "calendarioNota": "Resultats i propers partits de lliga. Hores en horari peninsular espanyol. Dades: ESPN.",
+    "historial": "Historial de notícies de l'equip",
+    "sinHistorial": "Encara no hi ha notícies registrades d'aquest equip a l'historial.",
+    "aplazado": "Ajornat",
+    "suspendido": "Suspes"
+  },
+  "it": {
+    "directoTitulo": "Partita in diretta",
+    "proximoPartido": "Prossima partita",
+    "ultimoPartido": "Ultima partita",
+    "directoNota": "Qui appariranno il punteggio in diretta (da 0-0), la diretta minuto per minuto e le formazioni con la panchina appena pubblicate, di solito un'ora prima.",
+    "calendario": "Calendario e risultati 2026-27",
+    "calendarioNota": "Risultati e prossime partite di campionato. Orari della Spagna peninsulare. Dati: ESPN.",
+    "historial": "Storico delle notizie della squadra",
+    "sinHistorial": "Nessuna notizia registrata per questa squadra nello storico, per ora.",
+    "aplazado": "Rinviata",
+    "suspendido": "Annullata"
+  },
+  "zh": {
+    "directoTitulo": "比赛直播",
+    "proximoPartido": "下一场比赛",
+    "ultimoPartido": "上一场比赛",
+    "directoNota": "实时比分（从0-0开始）、逐分钟文字直播以及含替补的阵容公布后会出现在这里，通常在开球前一小时。",
+    "calendario": "2026-27赛程与赛果",
+    "calendarioNota": "联赛赛果与 后续赛程，时间为西班牙本土时间。数据：ESPN。",
+    "historial": "球队新闻历史",
+    "sinHistorial": "该球队在历史记录中尚无新闻。",
+    "aplazado": "延期",
+    "suspendido": "取消"
+  }
+};
+for (const [codigo, textos] of Object.entries(I18N_EXTRA)) Object.assign(I18N[codigo], textos);
+
 function idiomaInicial() {
   try {
     const guardado = window.localStorage.getItem("mf-idioma");
@@ -446,6 +536,8 @@ let movimientos = [];
 let datosMercado = null;
 let datosEquipos = null;
 let datosClasificaciones = null;
+let datosCalendarios = null;
+let datosHistorial = null;
 const t = () => I18N[idioma];
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -1047,6 +1139,97 @@ function seccionClasificacionClub(ficha) {
     ${datos.fuente ? ` · ${esc(t().fuente)}: ${datos.url ? `<a href="${esc(datos.url)}" target="_blank" rel="noopener noreferrer">${esc(datos.fuente)}</a>` : esc(datos.fuente)}` : ""}
     ${datos.actualizado ? ` · ${esc(fechaLarga(datos.actualizado))}` : ""}</p></section>`;
 }
+/* --- Calendario, directo e historial (data/calendarios.json y
+   data/historial-equipos.json; directo.js consulta ESPN en ventana) --- */
+function partidosDe(slug) {
+  return ((datosCalendarios && datosCalendarios.partidos) || [])
+    .filter((p) => p.local === slug || p.visitante === slug);
+}
+function nombreCortoClub(slug) {
+  const f = fichaClub(slug);
+  return (f && (f.buscar || f.nombre)) || slug;
+}
+function fechaHoraPartido(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return iso;
+  return d.toLocaleString(LOCALES[idioma], { timeZone: "Europe/Madrid",
+    day: "numeric", month: "short", year: "numeric",
+    hour: "2-digit", minute: "2-digit" });
+}
+function seccionDirectoClub(ficha) {
+  const equipo = datosCalendarios && datosCalendarios.equipos &&
+    datosCalendarios.equipos[ficha.slug];
+  const partidos = partidosDe(ficha.slug);
+  if (!equipo || !partidos.length) return "";
+  const ahora = new Date().toISOString();
+  const proximo = partidos.find((p) => p.fecha >= ahora) || null;
+  const jugados = partidos.filter((p) => p.fecha < ahora);
+  const ultimo = jugados.length ? jugados[jugados.length - 1] : null;
+  const destacado = proximo || ultimo;
+  if (!destacado) return "";
+  const local = nombreCortoClub(destacado.local);
+  const visitante = nombreCortoClub(destacado.visitante);
+  const marcador = destacado.estado === "jugado"
+    ? ` <strong>${destacado.goles_local}-${destacado.goles_visitante}</strong>` : "";
+  let attrs = `data-mf-directo data-codigo="${esc(equipo.codigo)}" data-espn-id="${esc(equipo.espn_id)}" data-idioma="${idioma}" data-local="${esc(local)}" data-visitante="${esc(visitante)}"`;
+  if (proximo) attrs += ` data-evento="${esc(proximo.id)}" data-fecha-evento="${esc(proximo.fecha)}"`;
+  if (ultimo) attrs += ` data-evento-anterior="${esc(ultimo.id)}" data-fecha-anterior="${esc(ultimo.fecha)}" data-local-anterior="${esc(nombreCortoClub(ultimo.local))}" data-visitante-anterior="${esc(nombreCortoClub(ultimo.visitante))}"`;
+  return `<section class="club-seccion seccion-directo" ${attrs}>
+    <h3>${esc(t().directoTitulo)}</h3>
+    <div data-directo-cuerpo>
+      <p class="directo-proximo"><strong>${esc(proximo ? t().proximoPartido : t().ultimoPartido)}:</strong>
+      ${esc(local)} - ${esc(visitante)}${marcador} · ${esc(fechaHoraPartido(destacado.fecha))}${destacado.estadio ? " · " + esc(destacado.estadio) : ""}</p>
+      <p class="club-vacio">${esc(t().directoNota)}</p>
+    </div></section>`;
+}
+function seccionCalendarioClub(ficha) {
+  const partidos = partidosDe(ficha.slug);
+  if (!partidos.length) return "";
+  const ahora = new Date().toISOString();
+  let proximoMarcado = false;
+  const filas = partidos.map((partido) => {
+    const rival = partido.local === ficha.slug ? partido.visitante : partido.local;
+    const enlaceRival = `<a href="${esc(enlaceClub(rival))}">${esc(nombreCortoClub(rival))}</a>`;
+    const textoLocal = partido.local === rival ? enlaceRival : esc(nombreCortoClub(partido.local));
+    const textoVisitante = partido.visitante === rival ? enlaceRival : esc(nombreCortoClub(partido.visitante));
+    let clase = "", centro;
+    if (partido.estado === "jugado") {
+      const propios = partido.local === ficha.slug ? partido.goles_local : partido.goles_visitante;
+      const ajenos = partido.local === ficha.slug ? partido.goles_visitante : partido.goles_local;
+      clase = propios > ajenos ? "cal-ganado" : propios < ajenos ? "cal-perdido" : "cal-empatado";
+      centro = `<b class="cal-marcador">${partido.goles_local}-${partido.goles_visitante}</b>`;
+    } else if (partido.estado === "aplazado" || partido.estado === "suspendido") {
+      clase = "cal-aplazado";
+      centro = `<span class="cal-estado">${esc(t()[partido.estado])}</span>`;
+    } else {
+      if (!proximoMarcado && partido.fecha >= ahora) { clase = "cal-proximo"; proximoMarcado = true; }
+      centro = '<span class="cal-vs">-</span>';
+    }
+    return `<li class="cal-partido ${clase}"><time datetime="${esc(partido.fecha)}">${esc(fechaHoraPartido(partido.fecha))}</time><span class="cal-equipos">${textoLocal} ${centro} ${textoVisitante}</span></li>`;
+  }).join("");
+  return `<section class="club-seccion"><h3>${esc(t().calendario)}</h3>
+    <ol class="calendario-lista">${filas}</ol>
+    <p class="club-fuente">${esc(t().calendarioNota)}</p></section>`;
+}
+function seccionHistorialClub(ficha) {
+  const entradas = ((datosHistorial && datosHistorial.entradas) || [])
+    .filter((e) => (e.equipos || []).includes(ficha.slug));
+  if (!entradas.length) {
+    return `<section class="club-seccion"><h3>${esc(t().historial)}</h3>
+      <p class="club-vacio">${esc(t().sinHistorial)}</p></section>`;
+  }
+  const idsVivos = new Set(movimientos.map((m) => idMovimiento(m)));
+  const items = entradas.map((e) => {
+    const titular = (e.titular && (e.titular[idioma] || e.titular.es)) || e.jugador;
+    const cabecera = idsVivos.has(e.id)
+      ? `<a href="${esc((idioma === "es" ? "noticia/" : idioma + "/noticia/") + encodeURIComponent(e.id) + ".html")}">${esc(titular)}</a>`
+      : `<span>${esc(titular)}</span>`;
+    return `<li>${cabecera}<span class="club-lista-meta"><span class="etiqueta ${claseEstado(e.estado)}">${esc(t().estados[e.estado] || e.estado)}</span> ${esc(t().deA(e.desde, e.hacia))} · ${esc(fechaBonita(e.fecha))}</span></li>`;
+  }).join("");
+  return `<section class="club-seccion"><h3>${esc(t().historial)}</h3>
+    <ul class="club-lista">${items}</ul></section>`;
+}
+
 function vistaClub(ficha) {
   const terminos = terminosClub(ficha);
   const desde = movimientos.filter((m) => mencionaClub(m.desde, terminos));
@@ -1086,10 +1269,13 @@ function vistaClub(ficha) {
     </header>
     ${datos ? `<dl class="club-datos">${datos}</dl>` : ""}
     ${ficha.fuente ? `<p class="club-fuente"><a href="${esc(ficha.fuente)}" target="_blank" rel="noopener noreferrer">${esc(t().datosFuente)}</a></p>` : ""}
+    ${seccionDirectoClub(ficha)}
     ${seccionEquipaciones(ficha)}
     ${seccionLesionados(ficha)}
     ${seccionClasificacionClub(ficha)}
+    ${seccionCalendarioClub(ficha)}
     ${seccion(t().noticiasClub, noticias)}
+    ${seccionHistorialClub(ficha)}
     ${seccion(t().altas, hacia)}
     ${seccion(t().bajas, desde)}
   </article>`;
@@ -1122,6 +1308,7 @@ function pintarVista(subir) {
   } else if (ruta.tipo === "club") {
     const ficha = fichaClub(ruta.slug);
     detalle.innerHTML = ficha ? vistaClub(ficha) : vistaNoEncontrada();
+    if (window.MFDirecto) window.MFDirecto.iniciar(detalle);
     if (ficha) document.title = `${ficha.nombre} — Mundo Fichaje`;
   } else {
     detalle.innerHTML = vistaNoEncontrada();
@@ -1225,8 +1412,9 @@ async function cargar() {
         return rx.ok ? await rx.json() : null;
       } catch (e) { return null; }
     };
-    [datosEquipos, datosClasificaciones] = await Promise.all([
-      cargarExtra("data/equipos.json"), cargarExtra("data/clasificaciones.json")]);
+    [datosEquipos, datosClasificaciones, datosCalendarios, datosHistorial] = await Promise.all([
+      cargarExtra("data/equipos.json"), cargarExtra("data/clasificaciones.json"),
+      cargarExtra("data/calendarios.json"), cargarExtra("data/historial-equipos.json")]);
     movimientos = (datosMercado.movimientos || []).slice().sort((a, b) => b.fecha.localeCompare(a.fecha));
     rellenarFiltro("filtroEstado", movimientos.map((m) => m.estado));
     rellenarFiltro("filtroLiga", movimientos.map((m) => m.liga));

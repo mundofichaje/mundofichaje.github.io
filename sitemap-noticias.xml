@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/jj-gabriel-real-madrid.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:title>JJ Gabriel ya es del Real Madrid: quinta academia con 16 años y contrato hasta 2029</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/andoni-gorosabel-sevilla.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:title>Gorosabel, la vía rápida que estudia el Sevilla para tapar el agujero del lateral derecho</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/rio-ngumoha-bayern.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:title>El Bayern mueve ficha por Rio Ngumoha y abre contacto directo con el Liverpool</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/marcos-senesi-salida-tottenham.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:title>Senesi, seis meses después: el fichaje gratis que ya escucha ofertas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/endrick-milan.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:title>Una fractura en el pie cierra la salida de Endrick en enero y deja al Milan esperando al verano</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/andre-napoli.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -398,14 +438,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T20:58:00+01:00</news:publication_date>
       <news:title>Oficial: Akhomach ya es del Valencia, primer refuerzo de invierno</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/kevin-danois-dinamo-moscu.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:42:00+01:00</news:publication_date>
-      <news:title>Danois y Moscú: más de 20 millones por el mediocentro del Auxerre</news:title>
     </news:news>
   </url>
 </urlset>

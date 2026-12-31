@@ -7,6 +7,51 @@
     <description>Rumors, oficials i última hora del mercat</description>
     <language>ca</language>
     <item>
+      <title>Oficial: Max Dowman firma el seu primer contracte professional amb l&#x27;Arsenal fins al 2029</title>
+      <link>https://mundofichaje.github.io/ca/noticia/max-dowman-renovacion-arsenal.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/max-dowman-renovacion-arsenal.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>Max Dowman ha firmat el seu primer contracte professional amb l&#x27;Arsenal el dia que compleix 17 anys, fins al juny del 2029 amb opció de dues temporades més fins al 2031. L&#x27;acord, pactat el gener del 2026, lliga a casa el debutant a la Premier amb 15 anys. Mikel Arteta descarta cedir-lo malgrat la…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1_max_dowman_2026b.jpg/1280px-1_max_dowman_2026b.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Acord verbal Roma-València per Dovbyk: cessió de mig milió i opció de 17 milions</title>
+      <link>https://mundofichaje.github.io/ca/noticia/artem-dovbyk-valencia.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/artem-dovbyk-valencia.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:09:00 +0100</pubDate>
+      <category>LaLiga</category>
+      <description>Roma i València han arribat a un acord verbal per a la cessió d&#x27;Artem Dovbyk fins al juny: una mica més de 500.000 euros pel préstec, salari íntegre d&#x27;uns 2,7 milions bruts a càrrec valencianista i opció de compra no obligatòria d&#x27;entre 17 i 18 milions. Queden la signatura, formalitzar la…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Artem_Dovbyk_2025_%28cropped%29.jpeg/960px-Artem_Dovbyk_2025_%28cropped%29.jpeg" medium="image"/>
+    </item>
+    <item>
+      <title>Lukaku accepta baixar-se el sou i ja té acord amb el Celta: falta rescindir amb el Fenerbahçe</title>
+      <link>https://mundofichaje.github.io/ca/noticia/romelu-lukaku-celta.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/romelu-lukaku-celta.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:09:00 +0100</pubDate>
+      <category>LaLiga</category>
+      <description>Lukaku ja té acord econòmic amb el Celta i accepta una rebaixa salarial molt important. Només falta rescindir amb el Fenerbahçe per arribar lliure, sense traspàs.</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Antonee_Robinson_Romelu_Lukaku_Belgium_v_USA_6_July_2026-220.jpg/1280px-Antonee_Robinson_Romelu_Lukaku_Belgium_v_USA_6_July_2026-220.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>La Juventus contacta amb el City per Aït-Nouri: vol cessió i el City prefereix vendre</title>
+      <link>https://mundofichaje.github.io/ca/noticia/rayan-ait-nouri-juventus.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/rayan-ait-nouri-juventus.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:09:00 +0100</pubDate>
+      <category>Serie A</category>
+      <description>La Juventus ha iniciat contactes amb el Manchester City per Aït-Nouri i el té com a objectiu número u per al lateral esquerre. A Torí volen una cessió, amb possible dret de compra, i el City prefereix una venda definitiva, tot i que no descarta cedir l&#x27;algerià. Encara no hi ha oferta formal de cap…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg/1280px-Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>De Bruyne només vol el PSV i el club neerlandès puja fins a la xifra del Napoli</title>
+      <link>https://mundofichaje.github.io/ca/noticia/kevin-de-bruyne-psv.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/kevin-de-bruyne-psv.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:09:00 +0100</pubDate>
+      <category>Serie A</category>
+      <description>El PSV ha rellançat la seva oferta per De Bruyne fins a rondar els 7 milions entre fixos i bonus, la xifra que demanava el Napoli. El Paris FC es refreda i el belga només vol Eindhoven. Encara falta l&#x27;acord entre clubs.</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg/1280px-Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Sergi Canós, rescissió acordada amb el València per a fer lloc al davanter</title>
       <link>https://mundofichaje.github.io/ca/noticia/sergi-canos-salida-valencia.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/sergi-canos-salida-valencia.html</guid>
@@ -167,15 +212,6 @@
       <category>Serie A</category>
       <description>Contracte ja definit i signatura esperada demà, 31 de desembre, després de superar avui el reconeixement a Villa Stuart (Roma). Cinc anys i mig, 1,3 milions nets per temporada de base i dues opcions unilaterals del Napoli que elevarien el fix a 3 milions nets més bonus. Traspàs d&#x27;11 milions fixos…</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Andre-entrevista-2025.png/1280px-Andre-entrevista-2025.png" medium="image"/>
-    </item>
-    <item>
-      <title>El València ja paga per la cessió de Dovbyk i espera el sí de la Roma</title>
-      <link>https://mundofichaje.github.io/ca/noticia/artem-dovbyk-valencia.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/artem-dovbyk-valencia.html</guid>
-      <pubDate>Wed, 30 Dec 2026 23:09:00 +0100</pubDate>
-      <category>LaLiga</category>
-      <description>El València ja accepta pagar per la cessió de Dovbyk: ofereix més de 500.000 euros a la Roma i assumeix 2,7 milions bruts de salari fins al juny, amb opció de compra d&#x27;uns 17 milions. Amb el jugador tot està acordat i falta el sí romà, a més de resoldre la seua cessió actual al Bolonya. Entrena al…</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Artem_Dovbyk_2025_%28cropped%29.jpeg/960px-Artem_Dovbyk_2025_%28cropped%29.jpeg" medium="image"/>
     </item>
     <item>
       <title>El Fenerbahçe truca al Mònaco per Balogun: el relleu de Lukaku costa de 45 a 50 milions</title>
@@ -376,15 +412,6 @@
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lens_-_Nice_%2823-01-2021%29_22.jpg/1280px-Lens_-_Nice_%2823-01-2021%29_22.jpg" medium="image"/>
     </item>
     <item>
-      <title>De Bruyne fa un tomb: el Paris FC entra i el PSV ja no corre sol</title>
-      <link>https://mundofichaje.github.io/ca/noticia/kevin-de-bruyne-psv.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/kevin-de-bruyne-psv.html</guid>
-      <pubDate>Tue, 29 Dec 2026 21:41:00 +0100</pubDate>
-      <category>Ligue 1</category>
-      <description>Tomb: segons Foot Mercato, el Paris FC pugna per De Bruyne i el belga està obert a París. El PSV va oferir uns 5 milions; el club parisenc, tercer a la Ligue 1, ho pot igualar.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg/1280px-Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Oficial: Akhomach ja és del València, primer reforç d&#x27;hivern</title>
       <link>https://mundofichaje.github.io/ca/noticia/ilias-akhomach-valencia.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/ilias-akhomach-valencia.html</guid>
@@ -428,33 +455,6 @@
       <category>Premier League</category>
       <description>Podria sortir del City per la falta de minuts amb Maresca, segons Flashscore. Va brillar el curs passat i aquest amb prou feines compta.</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rayan_Cherki_France_v_Senegal_16_June_2026-497.jpg/1280px-Rayan_Cherki_France_v_Senegal_16_June_2026-497.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Biereth, 57 minuts i tres clubs alemanys trucant a Mònaco</title>
-      <link>https://mundofichaje.github.io/ca/noticia/mika-biereth-bundesliga.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/mika-biereth-bundesliga.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:39:00 +0100</pubDate>
-      <category>Bundesliga</category>
-      <description>Hamburg, Schalke i Colònia el segueixen segons Sky. Al Mònaco amb prou feines ha jugat 57 minuts de lliga a la primera volta.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Monaco_-_Lens_%2826-03-2014%29_19.JPG/1280px-Monaco_-_Lens_%2826-03-2014%29_19.JPG" medium="image"/>
-    </item>
-    <item>
-      <title>Cullen i la trucada de casa: el West Ham aposta pel capità del Burnley</title>
-      <link>https://mundofichaje.github.io/ca/noticia/josh-cullen-west-ham.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/josh-cullen-west-ham.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:06:00 +0100</pubDate>
-      <category>Premier League</category>
-      <description>El West Ham va presentar una oferta formal per recuperar el capità del Burnley al gener, segons Ekrem Konur. Encara falta la resposta del Burnley.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Brentford_v_Burnley_29112025_%2810%29.jpg/1280px-Brentford_v_Burnley_29112025_%2810%29.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Lukébakio vol sortir del Benfica i la Lliga torna a aparèixer</title>
-      <link>https://mundofichaje.github.io/ca/noticia/dodi-lukebakio-laliga.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/dodi-lukebakio-laliga.html</guid>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0100</pubDate>
-      <category>LaLiga</category>
-      <description>Apunta a deixar el Benfica a l&#x27;hivern i podria tornar a LaLiga. Flashscore el va incloure al directe d&#x27;aquest matí sense anomenar cap club concret.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dodi_Luk%C3%A9bakio_USMNT_v_Belgium_Mar_28_2026-212.jpg/1280px-Dodi_Luk%C3%A9bakio_USMNT_v_Belgium_Mar_28_2026-212.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

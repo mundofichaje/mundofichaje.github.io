@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "temporada": "2026-27",
  "ligas": {
   "LaLiga": {
@@ -292,7 +292,7 @@
   "Premier League": {
    "fuente": "Wikipedia · tabla 2026–27 Premier League (fuente: Premier League)",
    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
-   "actualizado": "2026-12-30",
+   "actualizado": "2026-12-31",
    "filas": [
     {
      "posicion": 1,
@@ -339,6 +339,20 @@
     {
      "posicion": 4,
      "pj": 18,
+     "g": 9,
+     "e": 6,
+     "p": 3,
+     "gf": 29,
+     "gc": 19,
+     "dg": 10,
+     "puntos": 33,
+     "slug": "liverpool",
+     "nombre": "Liverpool",
+     "zona": "champions"
+    },
+    {
+     "posicion": 5,
+     "pj": 18,
      "g": 8,
      "e": 6,
      "p": 4,
@@ -348,20 +362,6 @@
      "puntos": 30,
      "slug": "leeds-united",
      "nombre": "Leeds United",
-     "zona": "champions"
-    },
-    {
-     "posicion": 5,
-     "pj": 17,
-     "g": 8,
-     "e": 6,
-     "p": 3,
-     "gf": 24,
-     "gc": 17,
-     "dg": 7,
-     "puntos": 30,
-     "slug": "liverpool",
-     "nombre": "Liverpool",
      "zona": "europa"
     },
     {
@@ -380,30 +380,30 @@
     },
     {
      "posicion": 7,
-     "pj": 17,
-     "g": 7,
-     "e": 7,
-     "p": 3,
-     "gf": 31,
-     "gc": 23,
-     "dg": 8,
-     "puntos": 28,
-     "slug": "aston-villa",
-     "nombre": "Aston Villa",
+     "pj": 18,
+     "g": 9,
+     "e": 2,
+     "p": 7,
+     "gf": 37,
+     "gc": 30,
+     "dg": 7,
+     "puntos": 29,
+     "slug": "chelsea",
+     "nombre": "Chelsea",
      "zona": null
     },
     {
      "posicion": 8,
-     "pj": 17,
-     "g": 8,
-     "e": 2,
-     "p": 7,
+     "pj": 18,
+     "g": 7,
+     "e": 7,
+     "p": 4,
      "gf": 33,
-     "gc": 30,
-     "dg": 3,
-     "puntos": 26,
-     "slug": "chelsea",
-     "nombre": "Chelsea",
+     "gc": 28,
+     "dg": 5,
+     "puntos": 28,
+     "slug": "aston-villa",
+     "nombre": "Aston Villa",
      "zona": null
     },
     {
@@ -548,20 +548,6 @@
     },
     {
      "posicion": 19,
-     "pj": 17,
-     "g": 3,
-     "e": 4,
-     "p": 10,
-     "gf": 18,
-     "gc": 35,
-     "dg": -17,
-     "puntos": 13,
-     "slug": "ipswich-town",
-     "nombre": "Ipswich Town",
-     "zona": "descenso"
-    },
-    {
-     "posicion": 20,
      "pj": 18,
      "g": 3,
      "e": 4,
@@ -572,6 +558,20 @@
      "puntos": 13,
      "slug": "crystal-palace",
      "nombre": "Crystal Palace",
+     "zona": "descenso"
+    },
+    {
+     "posicion": 20,
+     "pj": 18,
+     "g": 3,
+     "e": 4,
+     "p": 11,
+     "gf": 18,
+     "gc": 39,
+     "dg": -21,
+     "puntos": 13,
+     "slug": "ipswich-town",
+     "nombre": "Ipswich Town",
      "zona": "descenso"
     }
    ]

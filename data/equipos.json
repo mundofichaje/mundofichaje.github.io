@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "temporada": "2026-27",
  "fuente_equipaciones": "Wikipedia (ficha de cada club, patrones de equipación 2026-27)",
  "fuentes_lesionados": {
@@ -3208,6 +3208,14 @@
      "vuelta_estimada": "principios de enero de 2027",
      "fuente": "Auditoría 2026-12-30",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Bradley Barcola",
+     "lesion": "se retiró lesionado ante el Aston Villa; sin diagnóstico publicado",
+     "desde": "2026-12-30",
+     "vuelta_estimada": "sin plazo, parte del club pendiente",
+     "fuente": "This Is Anfield",
+     "url": "https://www.thisisanfield.com/2026/12/aston-villa-2-5-liverpool-reds-come-back-to-finish-2026-in-style/"
     }
    ]
   },
@@ -5204,6 +5212,14 @@
      "vuelta_estimada": "fuera el resto de la temporada (mínimo unos 9 meses desde agosto)",
      "fuente": "Auditoría 2026-12-30",
      "url": "https://romapress.net/bah-undergoes-successful-acl-surgery/"
+    },
+    {
+     "jugador": "Mario Hermoso",
+     "lesion": "inflamación muscular recurrente",
+     "desde": "2026-12-31",
+     "vuelta_estimada": "objetivo: Milan, 9 de enero de 2027",
+     "fuente": "Romagiallorossa",
+     "url": "https://www.romagiallorossa.it/notizie-as-roma/roma-rinnovo-hermoso-ma-festa-rinviata-salta-il-frosinone-per-infiammazione-muscolare-obiettivo-milan-sorriso-wesley.html"
     }
    ]
   },

@@ -1,6 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/faitout-maouassa-angers.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Maouassa convence a prueba en Angers y Boissier ya lo da por fichado</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/vinicius-junior-arsenal.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Vinícius Júnior, entre el Manchester United y el Arsenal: rumor de verano con enero frenado</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/franco-mastantuono-napoli.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Mastantuono, entre Nápoles y Como: dos italianos pelean por su cesión</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/gleison-bremer-liverpool.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Liverpool y Tottenham preguntan por Bremer y la Juventus cierra la puerta para enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/igor-matanovic-bayern.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Bayern y United se fijan en Matanović, el goleador que el Friburgo no quiere soltar en enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/marcus-rashford-bayern-munich.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Pochettino frena el Bayern-Rashford: «Es nuestro jugador»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/jeremie-frimpong-borussia-dortmund.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Frimpong se enfría para el Dortmund: su plan pasa por seguir en el Liverpool</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/federico-chiesa-roma.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
+      <news:title>Chiesa marca con el Liverpool y la Roma se enfría: ofrecido, pero fuera de su lista</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/martin-vitik-gladbach.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -185,14 +249,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/federico-chiesa-roma.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
-      <news:title>Chiesa quiere volver a Italia: la Roma de Gasperini espera el sí del Liverpool</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/wesley-fofana-salida-chelsea.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -302,78 +358,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T09:00:00+01:00</news:publication_date>
       <news:title>Lukébakio quiere salir del Benfica y LaLiga vuelve a aparecer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/jeremie-frimpong-borussia-dortmund.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Frimpong vuelve a sonar en Alemania: el Dortmund estudia una cesión de seis meses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/thiago-pitarch-racing-de-santander.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Oficial: Pitarch jugará cedido en el Racing hasta junio</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/german-valera-atletico-de-madrid.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Germán Valera, de no contar en Valencia a sonar para el Atlético</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/ollie-watkins-manchester-united.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Watkins, goles en Arabia y miradas en Manchester: el United sigue atento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/alvaro-carreras-chelsea.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Chelsea, Liverpool y Roma miran a Carreras; el Madrid cierra la puerta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/eliesse-ben-seghir-rennes.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Ben Seghir y Regragui: el Rennes reactiva la cesión que el Marsella mira</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/max-moerstedt-hertha.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Moerstedt cambia el banquillo de Hoffenheim por la pelea del Hertha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/phil-foden-salida-manchester-city.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Foden valora salir del City y Arsenal y Chelsea ya miran su situación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/victor-boniface-salida-leverkusen.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T00:00:00+00:00</news:publication_date>
-      <news:title>Boniface busca puerta en enero y el Leverkusen choca con tres candados</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1278,6 +1278,27 @@ window.ESCUDOS = {
    "color1": "#f7c600",
    "color2": "#111111",
    "liga": ""
+  },
+  {
+   "nombre": "Oxford United",
+   "buscar": "Oxford United",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3e/Oxford_United_FC_logo.svg/250px-Oxford_United_FC_logo.svg.png",
+   "iniciales": "OXF",
+   "color1": "#f5d90a",
+   "color2": "#002147",
+   "liga": ""
+  },
+  {
+   "nombre": "Hammarby",
+   "buscar": "Hammarby",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0a/Hammarby_IF_logo.svg/250px-Hammarby_IF_logo.svg.png",
+   "iniciales": "HAM",
+   "color1": "#007a3d",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "Hammarby IF"
+   ]
   }
  ]
 };

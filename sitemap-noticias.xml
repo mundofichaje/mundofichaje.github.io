@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/andre-napoli.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
+      <news:title>Oficial: André ya es del Napoli, dorsal 39 y contrato hasta 2032</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/marcus-thuram-tottenham.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
+      <news:title>El Tottenham mira a Marcus Thuram y el puente tiene nombre propio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/nick-woltemade-juventus.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
+      <news:title>Woltemade se planta: quiere quedarse en la Juventus y Turín ya hace cuentas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/mo-missanga-chelsea.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
+      <news:title>El Chelsea insiste por Mo Missanga y el Oxford le cierra la puerta una y otra vez</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/max-dowman-renovacion-arsenal.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -174,14 +206,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
       <news:title>Freno a la renovación de Çalhanoğlu: su agente niega el acuerdo con el Inter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/andre-napoli.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>André firma mañana: contrato definido y reconocimiento superado en Roma</news:title>
     </news:news>
   </url>
   <url>
@@ -361,6 +385,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mundofichaje.github.io/noticia/paulos-abraham-frosinone.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
+      <news:title>Abraham abre el mercado de la Serie A: el Frosinone paga 4 millones por el goleador de Suecia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/ilias-akhomach-valencia.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -374,14 +406,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T17:42:00+01:00</news:publication_date>
       <news:title>Danois y Moscú: más de 20 millones por el mediocentro del Auxerre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/wataru-endo-gladbach.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T16:26:00+01:00</news:publication_date>
-      <news:title>Endo y el Gladbach: el colista busca un jefe para enero</news:title>
     </news:news>
   </url>
 </urlset>

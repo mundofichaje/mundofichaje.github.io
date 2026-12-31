@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/sergi-canos-salida-valencia.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
+      <news:title>Sergi Canós, rescisión acordada con el Valencia para hacer sitio al nueve</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/kenan-yildiz-arsenal.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
+      <news:title>Yıldız y el PSG: contacto abierto y todavía ninguna oferta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/alejandro-garnacho-roma.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
+      <news:title>La Roma vuelve a por Garnacho y el extremo abre la puerta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/jean-philippe-mateta-manchester-united.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
+      <news:title>Mateta mira a Old Trafford y el Palace cierra la puerta con llave</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/nico-schlotterbeck-manchester-united.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
+      <news:title>Schlotterbeck tiene precio de portazo: más de 80 millones o nada en enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/ludovic-ajorque-olympique-lyon.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
+      <news:title>El Lyon busca un nueve y pone los ojos en Ajorque, el gigante del Brest</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/vitinha-cagliari.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
+      <news:title>Vitinha entra en la recta final hacia el Cagliari: cesión con obligación de compra de 5 millones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/faitout-maouassa-angers.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -185,14 +241,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/vitinha-cagliari.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
-      <news:title>Vitinha, a un paso del Cagliari: cesión de seis meses con compra de 5-6 millones</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/jude-bellingham-renovacion.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -238,14 +286,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
       <news:title>Sato cambia Mestalla por Elda: el Valencia cede a su joya japonesa al Eldense de Messi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/kenan-yildiz-arsenal.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
-      <news:title>El PSG, dispuesto a llegar a 110 millones por Yıldız</news:title>
     </news:news>
   </url>
   <url>
@@ -334,30 +374,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T11:58:00+01:00</news:publication_date>
       <news:title>Cherki, del brillo al banquillo: el City escucha el ruido de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/mika-biereth-bundesliga.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T09:39:00+01:00</news:publication_date>
-      <news:title>Biereth, 57 minutos y tres clubes alemanes llamando a Mónaco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/josh-cullen-west-ham.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T09:06:00+01:00</news:publication_date>
-      <news:title>Cullen y la llamada de casa: el West Ham puja por el capitán del Burnley</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/dodi-lukebakio-laliga.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T09:00:00+01:00</news:publication_date>
-      <news:title>Lukébakio quiere salir del Benfica y LaLiga vuelve a aparecer</news:title>
     </news:news>
   </url>
 </urlset>

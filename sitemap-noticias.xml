@@ -4,7 +4,7 @@
     <loc>https://mundofichaje.github.io/noticia/jj-gabriel-real-madrid.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
       <news:title>JJ Gabriel ya es del Real Madrid: quinta academia con 16 años y contrato hasta 2029</news:title>
     </news:news>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://mundofichaje.github.io/noticia/andoni-gorosabel-sevilla.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
       <news:title>Gorosabel, la vía rápida que estudia el Sevilla para tapar el agujero del lateral derecho</news:title>
     </news:news>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://mundofichaje.github.io/noticia/rio-ngumoha-bayern.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
       <news:title>El Bayern mueve ficha por Rio Ngumoha y abre contacto directo con el Liverpool</news:title>
     </news:news>
   </url>
@@ -28,7 +28,7 @@
     <loc>https://mundofichaje.github.io/noticia/marcos-senesi-salida-tottenham.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
       <news:title>Senesi, seis meses después: el fichaje gratis que ya escucha ofertas</news:title>
     </news:news>
   </url>
@@ -36,7 +36,7 @@
     <loc>https://mundofichaje.github.io/noticia/endrick-milan.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T20:09:00+01:00</news:publication_date>
+      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
       <news:title>Una fractura en el pie cierra la salida de Endrick en enero y deja al Milan esperando al verano</news:title>
     </news:news>
   </url>
@@ -233,6 +233,22 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mundofichaje.github.io/noticia/omar-ouhdadi-mallorca.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:09:00+01:00</news:publication_date>
+      <news:title>Omar Ouhdadi ya es del Mallorca: oficial hasta 2030 tras pagar la cláusula</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/roberto-fernandez-everton.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:09:00+01:00</news:publication_date>
+      <news:title>El Everton pone los 35 millones de la cláusula de Roberto Fernández y el Espanyol le abre la puerta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/martin-vitik-gladbach.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -321,14 +337,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/omar-ouhdadi-mallorca.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T20:09:00+01:00</news:publication_date>
-      <news:title>Omar Ouhdadi, a un paso del Mallorca: cláusula lista y Castellón en fuera de juego</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/josip-juranovic-salida-union.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -366,14 +374,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
       <news:title>Le Normand, primer nombre del Inter para su defensa: contactos abiertos y pulso con el Atlético</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/roberto-fernandez-everton.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
-      <news:title>Roberto Fernández dice no al Newcastle y el Everton espera: primero, el derbi</news:title>
     </news:news>
   </url>
   <url>
@@ -430,14 +430,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
       <news:title>Abraham abre el mercado de la Serie A: el Frosinone paga 4 millones por el goleador de Suecia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/ilias-akhomach-valencia.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T20:58:00+01:00</news:publication_date>
-      <news:title>Oficial: Akhomach ya es del Valencia, primer refuerzo de invierno</news:title>
     </news:news>
   </url>
 </urlset>

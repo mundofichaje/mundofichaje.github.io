@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/max-dowman-renovacion-arsenal.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
+      <news:title>Oficial: Max Dowman firma su primer contrato profesional con el Arsenal hasta 2029</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/artem-dovbyk-valencia.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
+      <news:title>Acuerdo verbal Roma-Valencia por Dovbyk: cesión de medio millón y opción de 17 millones</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/romelu-lukaku-celta.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
+      <news:title>Lukaku acepta bajarse el sueldo y ya tiene acuerdo con el Celta: falta rescindir con el Fenerbahçe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/rayan-ait-nouri-juventus.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
+      <news:title>La Juventus contacta con el City por Aït-Nouri: quiere cesión y el City prefiere vender</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/kevin-de-bruyne-psv.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
+      <news:title>De Bruyne solo quiere el PSV y el club neerlandés sube hasta la cifra del Napoli</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/sergi-canos-salida-valencia.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -142,14 +182,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
       <news:title>André firma mañana: contrato definido y reconocimiento superado en Roma</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/artem-dovbyk-valencia.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>El Valencia ya paga por la cesión de Dovbyk y espera el sí de la Roma</news:title>
     </news:news>
   </url>
   <url>
@@ -329,14 +361,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/kevin-de-bruyne-psv.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T21:41:00+01:00</news:publication_date>
-      <news:title>De Bruyne da un vuelco: el Paris FC entra y el PSV ya no corre solo</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/ilias-akhomach-valencia.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -358,22 +382,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T16:26:00+01:00</news:publication_date>
       <news:title>Endo y el Gladbach: el colista busca un jefe para enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/lisandro-martinez-barcelona.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T12:35:00+01:00</news:publication_date>
-      <news:title>Lisandro Martínez, el central que el Barcelona mira de reojo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/rayan-cherki-manchester-city.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T11:58:00+01:00</news:publication_date>
-      <news:title>Cherki, del brillo al banquillo: el City escucha el ruido de enero</news:title>
     </news:news>
   </url>
 </urlset>

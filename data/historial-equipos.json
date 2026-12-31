@@ -2,109 +2,2467 @@
  "actualizado": "2026-12-31",
  "nota": "Historial acumulado de noticias por equipo: una entrada por historia, fecha y estado; lo alimenta actualizar_historial.py en cada ronda sin duplicar.",
  "entradas": [
-  {"fecha": "2026-12-31", "id": "vitinha-cagliari", "jugador": "Vitinha", "tipo": "Cesión", "estado": "Muy cerca", "desde": "Genoa", "hacia": "Cagliari", "equipos": ["cagliari", "genoa"], "titular": {"es": "Vitinha entra en la recta final hacia el Cagliari: cesión con obligación de compra de 5 millones", "en": "Vitinha enters the final stretch towards Cagliari: loan with 5 million purchase obligation", "fr": "Vitinha entre dans la dernière ligne droite vers Cagliari : prêt avec obligation d'achat de 5 millions", "de": "Vitinha im Endspurt Richtung Cagliari: Leihe mit Kaufpflicht über 5 Millionen", "ca": "Vitinha entra en la recta final cap al Cagliari: cessió amb obligació de compra de 5 milions", "it": "Vitinha entra nelle battute finali verso il Cagliari: prestito con obbligo di riscatto da 5 milioni", "zh": "维蒂尼亚转会卡利亚里进入最后阶段：租借附带五百万欧元强制买断"}},
-  {"fecha": "2026-12-31", "id": "vinicius-junior-arsenal", "jugador": "Vinícius Júnior", "tipo": "Salida", "estado": "Rumor", "desde": "Real Madrid", "hacia": "Manchester United o Arsenal", "equipos": ["arsenal", "manchester-united", "real-madrid"], "titular": {"es": "Vinícius Júnior, entre el Manchester United y el Arsenal: rumor de verano con enero frenado", "en": "Vinícius Júnior between Manchester United and Arsenal: summer rumour with January ruled out", "fr": "Vinícius Júnior entre Manchester United et Arsenal: rumeur d'été, janvier écarté", "de": "Vinícius Júnior zwischen Manchester United und Arsenal: Sommergerücht, Januar vom Tisch", "ca": "Vinícius Júnior, entre el Manchester United i l'Arsenal: rumor d'estiu amb el gener frenat", "it": "Vinícius Júnior tra Manchester United e Arsenal: rumor estivo con gennaio frenato", "zh": "维尼修斯在曼联与阿森纳之间：夏季传闻，1月已被球员踩下刹车"}},
-  {"fecha": "2026-12-31", "id": "sergi-canos-salida-valencia", "jugador": "Sergi Canós", "tipo": "Salida", "estado": "Muy cerca", "desde": "Valencia", "hacia": "Agente libre", "equipos": ["roma", "valencia-cf"], "titular": {"es": "Sergi Canós, rescisión acordada con el Valencia para hacer sitio al nueve", "en": "Sergi Canós agrees Valencia exit to make room for a striker", "fr": "Sergi Canós, résiliation actée avec Valence pour faire place au buteur", "de": "Sergi Canós, Vertragsauflösung mit Valencia vereinbart, Platz für den Stürmer", "ca": "Sergi Canós, rescissió acordada amb el València per a fer lloc al davanter", "it": "Sergi Canós, risoluzione concordata con il Valencia per fare spazio alla punta", "zh": "塞尔吉·卡诺斯与瓦伦西亚达成解约，为新中锋腾出名额"}},
-  {"fecha": "2026-12-31", "id": "romelu-lukaku-celta", "jugador": "Romelu Lukaku", "tipo": "Fichaje", "estado": "Muy cerca", "desde": "Fenerbahçe", "hacia": "Celta de Vigo", "equipos": ["celta-de-vigo"], "titular": {"es": "Lukaku acepta bajarse el sueldo y ya tiene acuerdo con el Celta: falta rescindir con el Fenerbahçe", "ca": "Lukaku accepta baixar-se el sou i ja té acord amb el Celta: falta rescindir amb el Fenerbahçe", "de": "Lukaku akzeptiert eine Gehaltssenkung und hat bereits eine Einigung mit Celta: die Auflösung bei Fenerbahçe fehlt noch", "en": "Lukaku accepts a pay cut and already has an agreement with Celta: his Fenerbahçe release is still missing", "fr": "Lukaku accepte de baisser son salaire et a déjà un accord avec le Celta: il manque la résiliation avec Fenerbahçe", "it": "Lukaku accetta di abbassarsi lo stipendio e ha già un accordo con il Celta: manca la rescissione con il Fenerbahçe", "zh": "卢卡库接受降薪并已与塞尔塔达成协议：还差与费内巴切解约"}},
-  {"fecha": "2026-12-31", "id": "rayan-ait-nouri-juventus", "jugador": "Rayan Aït-Nouri", "tipo": "Cesión", "estado": "Rumor", "desde": "Manchester City", "hacia": "Juventus (Roma y Atlético atentos)", "equipos": ["juventus", "manchester-city", "roma"], "titular": {"es": "La Juventus contacta con el City por Aït-Nouri: quiere cesión y el City prefiere vender", "en": "Juventus contact City over Aït-Nouri: they want a loan and City prefer to sell", "fr": "La Juventus contacte City pour Aït-Nouri : prêt souhaité, City préfère vendre", "de": "Juventus kontaktiert City wegen Aït-Nouri: Leihe gewünscht, City will verkaufen", "ca": "La Juventus contacta amb el City per Aït-Nouri: vol cessió i el City prefereix vendre", "it": "La Juventus contatta il City per Aït-Nouri: vuole il prestito, il City preferisce vendere", "zh": "尤文图斯就艾特-努里联系曼城：希望租借，曼城更想出售"}},
-  {"fecha": "2026-12-31", "id": "nico-schlotterbeck-manchester-united", "jugador": "Nico Schlotterbeck", "tipo": "Fichaje", "estado": "Rumor", "desde": "Borussia Dortmund", "hacia": "Manchester United", "equipos": ["borussia-dortmund", "manchester-united"], "titular": {"es": "Schlotterbeck tiene precio de portazo: más de 80 millones o nada en enero", "en": "Schlotterbeck carries a door-slamming price: over 80 million in January or nothing", "fr": "Schlotterbeck a un prix de porte claquée : plus de 80 millions en janvier, sinon rien", "de": "Schlotterbeck hat einen Türknall-Preis: über 80 Millionen im Januar oder gar nichts", "ca": "Schlotterbeck té preu de cop de porta: més de 80 milions al gener o res", "it": "Schlotterbeck ha un prezzo da porta sbattuta: oltre 80 milioni a gennaio o niente", "zh": "施洛特贝克的标价像一扇摔上的门：1月超过8000万，否则免谈"}},
-  {"fecha": "2026-12-31", "id": "max-dowman-renovacion-arsenal", "jugador": "Max Dowman", "tipo": "Renovación", "estado": "Oficial", "desde": "Arsenal", "hacia": "Arsenal", "equipos": ["arsenal"], "titular": {"es": "Oficial: Max Dowman firma su primer contrato profesional con el Arsenal hasta 2029", "en": "Official: Max Dowman signs first professional contract with Arsenal until 2029", "fr": "Officiel : Max Dowman signe son premier contrat professionnel avec Arsenal jusqu'en 2029", "de": "Offiziell: Max Dowman unterschreibt ersten Profivertrag bei Arsenal bis 2029", "ca": "Oficial: Max Dowman firma el seu primer contracte professional amb l'Arsenal fins al 2029", "it": "Ufficiale: Max Dowman firma il primo contratto professionistico con l'Arsenal fino al 2029", "zh": "官方：马克斯·道曼与阿森纳签下首份职业合同，至2029年"}},
-  {"fecha": "2026-12-31", "id": "mario-hermoso-baja-roma-frosinone", "jugador": "Mario Hermoso", "tipo": "Plantilla", "estado": "Oficial", "desde": "Roma", "hacia": "Roma", "equipos": ["roma"], "url": "https://www.romagiallorossa.it/notizie-as-roma/roma-rinnovo-hermoso-ma-festa-rinviata-salta-il-frosinone-per-infiammazione-muscolare-obiettivo-milan-sorriso-wesley.html", "titular": {"es": "Hermoso se pierde el Roma-Frosinone tras renovar y apunta al Milan", "en": "Hermoso to miss Roma-Frosinone after renewing, targeting Milan return", "fr": "Hermoso absent contre Frosinone après sa prolongation, vise Milan", "de": "Hermoso verpasst Roma-Frosinone nach Verlängerung, Ziel Milan", "ca": "Hermoso es perd el Roma-Frosinone després de renovar i apunta al Milan", "it": "Hermoso salta Roma-Frosinone dopo il rinnovo, obiettivo Milan", "zh": "埃尔莫索续约后缺席罗马对弗罗西诺内，目标米兰复出"}},
-  {"fecha": "2026-12-31", "id": "marcus-rashford-bayern-munich", "jugador": "Marcus Rashford", "tipo": "Fichaje", "estado": "Rumor", "desde": "Manchester United", "hacia": "Bayern Múnich", "equipos": ["bayern-munich", "manchester-united", "sunderland"], "titular": {"es": "Pochettino frena el Bayern-Rashford: «Es nuestro jugador»", "en": "Pochettino halts Bayern-Rashford: 'He is our player'", "fr": "Pochettino freine Bayern-Rashford: «C'est notre joueur»", "de": "Pochettino bremst Bayern-Rashford: „Er ist unser Spieler“", "ca": "Pochettino frena el Bayern-Rashford: «És el nostre jugador»", "it": "Pochettino frena Bayern-Rashford: «È un nostro giocatore»", "zh": "波切蒂诺叫停拜仁与拉什福德：“他是我们的球员”"}},
-  {"fecha": "2026-12-31", "id": "ludovic-ajorque-olympique-lyon", "jugador": "Ludovic Ajorque", "tipo": "Fichaje", "estado": "Rumor", "desde": "Stade Brestois 29", "hacia": "Olympique Lyon", "equipos": ["olympique-lyonnais", "rc-lens", "stade-brestois", "stade-rennais"], "titular": {"es": "El Lyon busca un nueve y pone los ojos en Ajorque, el gigante del Brest", "en": "Lyon need a striker and have their eye on Ajorque, Brest's giant", "fr": "Lyon cherche un neuf et regarde vers Ajorque, le géant de Brest", "de": "Lyon sucht einen Neuner und schaut auf Ajorque, den Riesen aus Brest", "ca": "El Lió busca un nou i posa els ulls en Ajorque, el gegant del Brest", "it": "Il Lione cerca un nove e guarda ad Ajorque, il gigante del Brest", "zh": "里昂寻找中锋，目光投向布雷斯特巨人阿约克"}},
-  {"fecha": "2026-12-31", "id": "kevin-de-bruyne-psv", "jugador": "Kevin De Bruyne", "tipo": "Fichaje", "estado": "Rumor", "desde": "Napoli", "hacia": "PSV Eindhoven (Paris FC atrás)", "equipos": ["napoli", "paris-fc"], "titular": {"es": "De Bruyne solo quiere el PSV y el club neerlandés sube hasta la cifra del Napoli", "ca": "De Bruyne només vol el PSV i el club neerlandès puja fins a la xifra del Napoli", "de": "De Bruyne will nur PSV, und der niederländische Klub steigt auf Napolis Summe", "en": "De Bruyne only wants PSV and the Dutch club rise to Napoli's figure", "fr": "De Bruyne ne veut que le PSV et le club néerlandais monte au prix de Naples", "it": "De Bruyne vuole solo il PSV e il club olandese sale fino alla cifra del Napoli", "zh": "德布劳内只想去埃因霍温，荷兰俱乐部涨价至那不勒斯要价"}},
-  {"fecha": "2026-12-31", "id": "kenan-yildiz-arsenal", "jugador": "Kenan Yıldız", "tipo": "Fichaje", "estado": "Rumor", "desde": "Juventus", "hacia": "Paris Saint-Germain (Arsenal atento)", "equipos": ["arsenal", "juventus", "paris-saint-germain"], "titular": {"es": "Yıldız y el PSG: contacto abierto y todavía ninguna oferta", "en": "Yıldız and PSG: contact open, still no offer on the table", "fr": "Yıldız et le PSG : contact ouvert, toujours aucune offre", "de": "Yıldız und PSG: Kontakt offen, noch immer kein Angebot", "ca": "Yıldız i el PSG: contacte obert i encara cap oferta", "it": "Yıldız e PSG: contatto aperto e ancora nessuna offerta", "zh": "伊尔迪兹与巴黎圣日耳曼：已有接触，正式报价仍未到来"}},
-  {"fecha": "2026-12-31", "id": "jeremie-frimpong-borussia-dortmund", "jugador": "Jeremie Frimpong", "tipo": "Cesión", "estado": "Rumor", "desde": "Liverpool", "hacia": "Borussia Dortmund", "equipos": ["borussia-dortmund", "liverpool"], "titular": {"es": "Frimpong se enfría para el Dortmund: su plan pasa por seguir en el Liverpool", "en": "Frimpong move cools for Dortmund as he plans to stay at Liverpool", "fr": "Frimpong se refroidit pour Dortmund: son plan passe par Liverpool", "de": "Frimpong kühlt für den BVB ab: Sein Plan heißt Liverpool", "ca": "Frimpong es refreda per al Dortmund: el seu pla passa per seguir al Liverpool", "it": "Frimpong si raffredda per il Dortmund: il suo piano passa dal Liverpool", "zh": "弗林蓬转会多特蒙德降温：他的计划是留在利物浦"}},
-  {"fecha": "2026-12-31", "id": "jean-philippe-mateta-manchester-united", "jugador": "Jean-Philippe Mateta", "tipo": "Fichaje", "estado": "Rumor", "desde": "Crystal Palace", "hacia": "Manchester United", "equipos": ["crystal-palace", "manchester-united"], "titular": {"es": "Mateta mira a Old Trafford y el Palace cierra la puerta con llave", "en": "Mateta eyes Old Trafford and Palace slam the door shut", "fr": "Mateta regarde vers Old Trafford et le Palace verrouille la porte", "de": "Mateta schielt nach Old Trafford und Palace verriegelt die Tür", "ca": "Mateta mira cap a Old Trafford i el Palace tanca la porta amb clau", "it": "Mateta guarda a Old Trafford e il Palace chiude la porta a chiave", "zh": "马特塔心向老特拉福德，水晶宫把大门锁死"}},
-  {"fecha": "2026-12-31", "id": "igor-matanovic-bayern", "jugador": "Igor Matanović", "tipo": "Fichaje", "estado": "Rumor", "desde": "SC Freiburg", "hacia": "Bayern Múnich o Manchester United", "equipos": ["bayern-munich", "manchester-united", "sc-freiburg"], "titular": {"es": "Bayern y United se fijan en Matanović, el goleador que el Friburgo no quiere soltar en enero", "ca": "El Bayern i el United es fixen en Matanović, el golejador que el Friburg no vol deixar anar al gener", "de": "Bayern und United wollen Matanović, den Torjäger, den Freiburg im Januar nicht gehen lässt", "en": "Bayern and United eye Matanović, the goalscorer Freiburg refuse to release in January", "fr": "Le Bayern et United visent Matanović, le buteur que Fribourg refuse de lâcher en janvier", "it": "Bayern e United puntano Matanović, il bomber che il Friburgo non vuole lasciare a gennaio", "zh": "拜仁与曼联盯上马塔诺维奇，弗赖堡一月不愿放走这位射手"}},
-  {"fecha": "2026-12-31", "id": "gleison-bremer-liverpool", "jugador": "Gleison Bremer", "tipo": "Fichaje", "estado": "Rumor", "desde": "Juventus", "hacia": "Liverpool o Tottenham Hotspur", "equipos": ["juventus", "liverpool", "manchester-united", "tottenham-hotspur"], "titular": {"es": "Liverpool y Tottenham preguntan por Bremer y la Juventus cierra la puerta para enero", "en": "Liverpool and Tottenham ask about Bremer as Juventus shut the January door", "fr": "Liverpool et Tottenham se renseignent sur Bremer, la Juventus ferme la porte pour janvier", "de": "Liverpool und Tottenham fragen bei Bremer an, Juventus schließt die Tür für Januar", "ca": "Liverpool i Tottenham pregunten per Bremer i la Juventus tanca la porta al gener", "it": "Liverpool e Tottenham chiedono di Bremer e la Juventus chiude la porta a gennaio", "zh": "利物浦与热刺询问布雷默，尤文图斯关上冬窗大门"}},
-  {"fecha": "2026-12-31", "id": "giovanni-leoni-debut-premier-liverpool", "jugador": "Giovanni Leoni", "tipo": "Plantilla", "estado": "Oficial", "desde": "Liverpool", "hacia": "Liverpool", "equipos": ["liverpool"], "url": "https://www.koptalk.com/liverpool-fc-news/liverpool-fc-morning-briefing-31-december-2026/", "titular": {"es": "Leoni debuta en Premier tras más de 15 meses fuera por el cruzado", "en": "Leoni makes Premier League debut after more than 15 months out with ACL injury", "fr": "Leoni débute en Premier League après plus de 15 mois d'absence", "de": "Leoni feiert Premier-League-Debüt nach über 15 Monaten Kreuzbandpause", "ca": "Leoni debuta a la Premier després de més de 15 mesos fora pel creuat", "it": "Leoni esordisce in Premier dopo oltre 15 mesi fuori per il crociato", "zh": "莱奥尼十字韧带伤停逾15个月后完成英超首秀"}},
-  {"fecha": "2026-12-31", "id": "franco-mastantuono-napoli", "jugador": "Franco Mastantuono", "tipo": "Cesión", "estado": "Rumor", "desde": "Real Madrid", "hacia": "Napoli o Como (cesión)", "equipos": ["como", "fiorentina", "napoli", "real-madrid"], "titular": {"es": "Mastantuono, entre Nápoles y Como: dos italianos pelean por su cesión", "ca": "Mastantuono, entre Nàpols i Como: dos italians lluiten per la seva cessió", "de": "Mastantuono zwischen Neapel und Como: Zwei italienische Klubs kämpfen um seine Leihe", "en": "Mastantuono, between Naples and Como: two Italian clubs fight for his loan", "fr": "Mastantuono, entre Naples et Côme : deux clubs italiens se disputent son prêt", "it": "Mastantuono, tra Napoli e Como: due italiane si contendono il suo prestito", "zh": "马斯坦托诺在那不勒斯与科莫之间：两家意大利俱乐部争夺他的租借"}},
-  {"fecha": "2026-12-31", "id": "florian-thauvin-rechaza-besiktas-lens", "jugador": "Florian Thauvin", "tipo": "Plantilla", "estado": "Rumor", "desde": "RC Lens", "hacia": "RC Lens", "equipos": ["rc-lens"], "url": "https://www.lefigaro.fr/sports/football/transferts/mercato-la-folle-rumeur-de-bruyne-au-paris-fc-bellingham-prolonge-au-real-les-infos-a-retenir-mercredi-20261230", "titular": {"es": "Thauvin rechaza al Besiktas y se queda como capitán del Lens este invierno", "en": "Thauvin turns down Besiktas and stays as Lens captain this winter", "fr": "Thauvin refuse Besiktas et reste capitaine de Lens cet hiver", "de": "Thauvin lehnt Besiktas ab und bleibt im Winter Kapitän von Lens", "ca": "Thauvin rebutja el Besiktas i es queda com a capità del Lens aquest hivern", "it": "Thauvin rifiuta il Besiktas e resta capitano del Lens quest'inverno", "zh": "托万拒绝贝西克塔斯，今冬继续担任朗斯队长"}},
-  {"fecha": "2026-12-31", "id": "federico-chiesa-roma", "jugador": "Federico Chiesa", "tipo": "Cesión", "estado": "Rumor", "desde": "Liverpool", "hacia": "AS Roma", "equipos": ["liverpool", "roma"], "titular": {"es": "Chiesa marca con el Liverpool y la Roma se enfría: ofrecido, pero fuera de su lista", "en": "Chiesa scores for Liverpool as Roma cool: offered, but off their list", "fr": "Chiesa marque avec Liverpool et la Roma refroidit : proposé, mais hors de sa liste", "de": "Chiesa trifft für Liverpool, die Roma kühlt ab: angeboten, aber nicht auf ihrer Liste", "ca": "Chiesa marca amb el Liverpool i la Roma es refreda: ofert, però fora de la seva llista", "it": "Chiesa segna con il Liverpool e la Roma si raffredda: proposto, ma fuori dalla sua lista", "zh": "基耶萨为利物浦进球，罗马却降温：已被推荐，却不在名单上"}},
-  {"fecha": "2026-12-31", "id": "faitout-maouassa-angers", "jugador": "Faitout Maouassa", "tipo": "Fichaje", "estado": "Muy cerca", "desde": "Agente libre", "hacia": "Angers SCO", "equipos": ["angers-sco"], "titular": {"es": "Maouassa convence a prueba en Angers y Boissier ya lo da por fichado", "ca": "Maouassa convenç a prova a l'Angers i Boissier ja el dona per fitxat", "de": "Maouassa überzeugt im Probetraining in Angers und Boissier zählt ihn schon dazu", "en": "Maouassa convinces on trial at Angers and Boissier already counts him in", "fr": "Maouassa convainc à l'essai à Angers et Boissier le compte déjà dans l'équipe", "it": "Maouassa convince in prova all'Angers e Boissier lo considera già dei loro", "zh": "马乌萨试训打动昂热，布瓦西耶已把他视为队中一员"}},
-  {"fecha": "2026-12-31", "id": "bradley-barcola-retirado-lesionado-liverpool", "jugador": "Bradley Barcola", "tipo": "Plantilla", "estado": "Oficial", "desde": "Liverpool", "hacia": "Liverpool", "equipos": ["liverpool"], "url": "https://www.thisisanfield.com/2026/12/aston-villa-2-5-liverpool-reds-come-back-to-finish-2026-in-style/", "titular": {"es": "Barcola se retira lesionado en la goleada del Liverpool al Aston Villa", "en": "Barcola forced off injured in Liverpool rout at Aston Villa", "fr": "Barcola sort blessé lors du festival de Liverpool à Aston Villa", "de": "Barcola verletzt ausgewechselt beim Liverpool-Kantersieg bei Aston Villa", "ca": "Barcola es retira lesionat en la golejada del Liverpool a l'Aston Villa", "it": "Barcola fuori per infortunio nella goleada del Liverpool ad Aston Villa", "zh": "巴尔科拉在利物浦大胜阿斯顿维拉一战伤退"}},
-  {"fecha": "2026-12-31", "id": "artem-dovbyk-valencia", "jugador": "Artem Dovbyk", "tipo": "Cesión", "estado": "Muy cerca", "desde": "Roma (cedido en el Bolonia)", "hacia": "Valencia", "equipos": ["bologna", "levante-ud", "roma", "valencia-cf"], "titular": {"es": "Acuerdo verbal Roma-Valencia por Dovbyk: cesión de medio millón y opción de 17 millones", "en": "Verbal Roma-Valencia agreement for Dovbyk: half-million loan and 17 million option", "fr": "Accord verbal Roma-Valence pour Dovbyk : prêt d'un demi-million et option à 17 millions", "de": "Mündliche Einigung Roma-Valencia über Dovbyk: halbe Million Leihe und 17-Millionen-Option", "ca": "Acord verbal Roma-València per Dovbyk: cessió de mig milió i opció de 17 milions", "it": "Accordo verbale Roma-Valencia per Dovbyk: prestito da mezzo milione e opzione da 17 milioni", "zh": "罗马与瓦伦西亚就多夫比克达成口头协议：50万租借费加1700万选项"}},
-  {"fecha": "2026-12-31", "id": "alejandro-garnacho-roma", "jugador": "Alejandro Garnacho", "tipo": "Cesión", "estado": "Rumor", "desde": "Chelsea (cedido en el Aston Villa)", "hacia": "Roma", "equipos": ["aston-villa", "chelsea", "roma"], "titular": {"es": "La Roma vuelve a por Garnacho y el extremo abre la puerta", "en": "Roma come back for Garnacho and the winger opens the door", "fr": "La Roma revient pour Garnacho et l'ailier ouvre la porte", "de": "Die Roma kommt wieder für Garnacho und der Flügelspieler öffnet die Tür", "ca": "La Roma torna a per Garnacho i l'extrem obre la porta", "it": "La Roma torna per Garnacho e l'esterno apre la porta", "zh": "罗马再次追求加纳乔，这位边锋打开了大门"}},
-  {"fecha": "2026-12-30", "id": "wesley-vuelta-grupo-roma", "jugador": "Wesley", "tipo": "Plantilla", "estado": "Oficial", "desde": "Roma", "hacia": "Roma", "equipos": ["roma"], "url": "https://laroma24.it/campionato-campionato/roma-frosinone-mancini-e-hermoso-non-saranno-convocati-pronto-il-ritorno-da-titolare-per-wesley", "titular": {"es": "Wesley vuelve al grupo y Mancini y Hermoso se quedan fuera en la Roma", "en": "Wesley returns to Roma training as Mancini and Hermoso miss out", "fr": "Wesley de retour avec la Roma, Mancini et Hermoso absents", "de": "Wesley zurück im Roma-Training, Mancini und Hermoso fehlen", "ca": "Wesley torna al grup i Mancini i Hermoso queden fora a la Roma", "it": "Wesley torna in gruppo, Mancini e Hermoso fuori nella Roma", "zh": "韦斯利回归罗马合练，曼奇尼与埃尔莫索缺席"}},
-  {"fecha": "2026-12-30", "id": "wesley-fofana-salida-chelsea", "jugador": "Wesley Fofana", "tipo": "Salida", "estado": "Rumor", "desde": "Chelsea", "hacia": "Destino por concretar (venta)", "equipos": ["ac-milan", "chelsea"], "titular": {"es": "El Chelsea abre la puerta a Fofana: venta en enero si llega la cifra", "en": "Chelsea open the door to Fofana: a January sale if the money is right", "fr": "Chelsea ouvre la porte à Fofana : vente en janvier si le prix convient", "de": "Chelsea öffnet Fofana die Tür: Verkauf im Januar, wenn die Summe stimmt", "ca": "El Chelsea obre la porta a Fofana: venda al gener si arriba la xifra", "it": "Il Chelsea apre la porta a Fofana: cessione a gennaio se arriva la cifra", "zh": "切尔西为福法纳打开大门：1月出价合适就卖"}},
-  {"fecha": "2026-12-30", "id": "vitinha-cagliari", "jugador": "Vitinha", "tipo": "Cesión", "estado": "Muy cerca", "desde": "Genoa", "hacia": "Cagliari", "equipos": ["cagliari", "genoa", "parma"], "titular": {"es": "Vitinha, a un paso del Cagliari: cesión de seis meses con compra de 5-6 millones", "en": "Vitinha close to Cagliari: six-month loan with 5-6 million purchase option", "fr": "Vitinha tout proche de Cagliari : prêt de six mois avec option de 5 à 6 millions", "de": "Vitinha kurz vor Cagliari: Sechs Monate Leihe mit Kaufoption von 5 bis 6 Millionen", "ca": "Vitinha, a un pas del Cagliari: cessió de sis mesos amb compra de 5-6 milions", "it": "Vitinha a un passo dal Cagliari: prestito semestrale con riscatto da 5-6 milioni", "zh": "维蒂尼亚接近加盟卡利亚里：租借六个月，买断价五百万至六百万欧元"}},
-  {"fecha": "2026-12-30", "id": "sidny-lopes-cabral-sevilla", "jugador": "Sidny Lopes Cabral", "tipo": "Cesión", "estado": "Rumor", "desde": "Trabzonspor", "hacia": "Sevilla", "equipos": ["sevilla-fc"], "titular": {"es": "El Sevilla pide la cesión de Lopes Cabral, el lateral del gol del Mundial que cubre tres huecos", "en": "Sevilla ask for Lopes Cabral on loan, the World Cup goal full-back who covers three gaps", "fr": "Séville demande le prêt de Lopes Cabral, le latéral du but du Mondial qui couvre trois postes", "de": "Sevilla fragt Leihe von Lopes Cabral an, dem WM-Tor-Außenverteidiger für drei Lücken", "ca": "El Sevilla demana la cessió de Lopes Cabral, el lateral del gol del Mundial que cobreix tres forats", "it": "Il Siviglia chiede il prestito di Lopes Cabral, il terzino del gol mondiale che copre tre vuoti", "zh": "塞维利亚求租洛佩斯·卡布拉尔：世界杯最佳进球边卫一人补三处缺口"}},
-  {"fecha": "2026-12-30", "id": "ryunosuke-sato-eldense", "jugador": "Ryunosuke Sato", "tipo": "Cesión", "estado": "Oficial", "desde": "Valencia", "hacia": "CD Eldense", "equipos": ["valencia-cf"], "titular": {"es": "Sato cambia Mestalla por Elda: el Valencia cede a su joya japonesa al Eldense de Messi", "en": "Sato swaps Mestalla for Elda: Valencia loan their Japanese gem to Messi's Eldense", "fr": "Sato quitte Mestalla pour Elda : Valence prête sa pépite japonaise à l'Eldense de Messi", "de": "Sato tauscht Mestalla gegen Elda: Valencia verleiht sein japanisches Juwel an Messis Eldense", "ca": "Sato canvia Mestalla per Elda: el València cedeix la seua joia japonesa a l'Eldense de Messi", "it": "Sato lascia Mestalla per Elda: il Valencia presta il suo gioiello giapponese all'Eldense di Messi", "zh": "佐藤离开梅斯塔利亚前往埃尔达：瓦伦西亚将日本新星租借给梅西的埃尔登塞"}},
-  {"fecha": "2026-12-30", "id": "rodrygo-vuelta-grupo-real-madrid", "jugador": "Rodrygo", "tipo": "Plantilla", "estado": "Oficial", "desde": "Real Madrid", "hacia": "Real Madrid", "equipos": ["real-madrid"], "url": "https://www.soyfutbol.com/ligas/rodrygo-ya-entrena-con-el-grupo-en-el-real-madrid-le-quitara-el-lugar-a-vinicius-20261230-0030.html", "titular": {"es": "Rodrygo completa la sesión con el grupo y apunta a volver con el Madrid", "en": "Rodrygo completes full session with Real Madrid group", "fr": "Rodrygo termine la séance avec le groupe du Real Madrid", "de": "Rodrygo absolviert Einheit mit der Real-Madrid-Mannschaft", "ca": "Rodrygo completa la sessió amb el grup del Real Madrid", "it": "Rodrygo completa la seduta con il gruppo del Real Madrid", "zh": "罗德里戈完成皇马全队合练"}},
-  {"fecha": "2026-12-30", "id": "robin-le-normand-inter", "jugador": "Robin Le Normand", "tipo": "Fichaje", "estado": "Rumor", "desde": "Atlético de Madrid", "hacia": "Inter", "equipos": ["ac-milan", "atletico-de-madrid", "inter"], "titular": {"es": "Le Normand, primer nombre del Inter para su defensa: contactos abiertos y pulso con el Atlético", "en": "Le Normand, Inter's first name for their defence: contacts open and a standoff with Atlético", "fr": "Le Normand, premier nom de l'Inter pour sa défense : contacts ouverts et bras de fer avec l'Atlético", "de": "Le Normand, Inters erster Name für die Abwehr: Kontakte offen und Tauziehen mit Atlético", "ca": "Le Normand, primer nom de l'Inter per a la seva defensa: contactes oberts i pols amb l'Atlético", "it": "Le Normand, primo nome dell'Inter per la difesa: contatti aperti e braccio di ferro con l'Atlético", "zh": "勒诺尔芒成国米防线第一选择：已展开接触，与马竞僵持"}},
-  {"fecha": "2026-12-30", "id": "roberto-fernandez-everton", "jugador": "Roberto Fernández", "tipo": "Fichaje", "estado": "Rumor", "desde": "Espanyol", "hacia": "Everton", "equipos": ["everton", "newcastle-united", "rcd-espanyol"], "titular": {"es": "Roberto Fernández dice no al Newcastle y el Everton espera: primero, el derbi", "ca": "Roberto Fernández diu no al Newcastle i l'Everton espera: primer, el derbi", "de": "Roberto Fernandez sagt Nein zu Newcastle und Everton wartet: erst das Derby", "en": "Roberto Fernandez says no to Newcastle and Everton wait: the derby first", "fr": "Roberto Fernandez dit non à Newcastle et Everton attend : le derby d'abord", "it": "Roberto Fernandez dice no al Newcastle e l'Everton aspetta: prima il derby", "zh": "罗伯托·费尔南德斯拒绝纽卡斯尔，埃弗顿等待：先踢德比"}},
-  {"fecha": "2026-12-30", "id": "raum-no-sale-leipzig", "jugador": "David Raum", "tipo": "Plantilla", "estado": "Oficial", "desde": "RB Leipzig", "hacia": "RB Leipzig", "equipos": ["rb-leipzig"], "url": "https://leipzigrbnews.de/en/news/schaefer-leipzig-kein-interesse-bayern-lennart-karl", "titular": {"es": "Leipzig cierra la puerta a la salida de Raum y descarta a Karl", "en": "Leipzig rule out Raum winter exit and drop Karl interest", "fr": "Leipzig ferme la porte à un départ de Raum et écarte Karl", "de": "Leipzig schließt Raum-Abgang im Winter aus und sagt Karl ab", "ca": "Leipzig tanca la porta a la sortida de Raum i descarta Karl", "it": "Il Lipsia chiude alla cessione di Raum e scarta Karl", "zh": "莱比锡拒绝冬季出售劳姆，并放弃卡尔"}},
-  {"fecha": "2026-12-30", "id": "michael-olise-renovacion-bayern", "jugador": "Michael Olise", "tipo": "Renovación", "estado": "Rumor", "desde": "Bayern Múnich", "hacia": "Bayern Múnich", "equipos": ["bayern-munich", "real-madrid"], "titular": {"es": "El Bayern prepara un sueldo de galáctico para blindar a Olise hasta 2032", "en": "Bayern prepare a galáctico salary to tie Olise down until 2032", "fr": "Le Bayern prépare un salaire de galactique pour blinder Olise jusqu'en 2032", "de": "Bayern bereitet Galáctico-Gehalt vor, um Olise bis 2032 zu binden", "ca": "El Bayern prepara un sou de galàctic per blindar Olise fins al 2032", "it": "Il Bayern prepara uno stipendio da galáctico per blindare Olise fino al 2032", "zh": "拜仁准备开出巨星级薪水，将奥利塞锁定至2032年"}},
-  {"fecha": "2026-12-30", "id": "maxi-araujo-nottingham-forest", "jugador": "Maxi Araújo", "tipo": "Fichaje", "estado": "Rumor", "desde": "Sporting CP", "hacia": "Nottingham Forest", "equipos": ["manchester-united", "nottingham-forest"], "titular": {"es": "El Forest va a por Maxi Araújo y el United se aparta de la puja", "en": "Forest move for Maxi Araújo as United step back from the race", "fr": "Forest passe à l'action pour Maxi Araújo, United s'écarte de la course", "de": "Forest geht auf Maxi Araújo los, United steigt aus dem Rennen aus", "ca": "El Forest va a per Maxi Araújo i el United s'aparta de la pugna", "it": "Il Forest va su Maxi Araújo e lo United si tira fuori dalla corsa", "zh": "森林队出手求购马克西·阿劳霍，曼联退出竞争"}},
-  {"fecha": "2026-12-30", "id": "martin-vitik-gladbach", "jugador": "Martin Vitík", "tipo": "Cesión", "estado": "Muy cerca", "desde": "Bologna", "hacia": "Borussia Mönchengladbach", "equipos": ["bologna", "borussia-monchengladbach"], "titular": {"es": "Acuerdo total por Vitík: cesión al Gladbach sin opción de compra y reconocimiento el 2 de enero", "en": "Full agreement for Vitík: Gladbach loan with no purchase option and medical on 2 January", "fr": "Accord total pour Vitík : prêt à Gladbach sans option d'achat, visite médicale le 2 janvier", "de": "Vollständige Einigung bei Vitík: Leihe nach Gladbach ohne Kaufoption, Medizincheck am 2. Januar", "ca": "Acord total per Vitík: cessió al Gladbach sense opció de compra i revisió mèdica el 2 de gener", "it": "Accordo totale per Vitík: prestito al Gladbach senza opzione di acquisto, visite il 2 gennaio", "zh": "维蒂克交易达成全面协议：租借门兴无买断选项，1月2日体检"}},
-  {"fecha": "2026-12-30", "id": "mario-hermoso-roma-renovacion", "jugador": "Mario Hermoso", "tipo": "Renovación", "estado": "Oficial", "desde": "Roma", "hacia": "Roma", "equipos": ["roma"], "titular": {"es": "Oficial: Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más", "en": "Official: Mario Hermoso renews with Roma until 2028, with an option for one more year", "fr": "Officiel : Mario Hermoso prolonge avec la Roma jusqu'en 2028, avec une option pour un an de plus", "de": "Offiziell: Mario Hermoso verlängert bei der Roma bis 2028, mit Option auf ein weiteres Jahr", "ca": "Oficial: Mario Hermoso renova amb la Roma fins al 2028, amb opció a un any més", "it": "Ufficiale: Mario Hermoso rinnova con la Roma fino al 2028, con opzione per un altro anno", "zh": "官方：马里奥·埃尔莫索与罗马续约至2028年，并附带一年续约选项"}},
-  {"fecha": "2026-12-30", "id": "mac-allister-renovacion-liverpool", "jugador": "Alexis Mac Allister", "tipo": "Plantilla", "estado": "Oficial", "desde": "Liverpool", "hacia": "Liverpool", "equipos": ["liverpool"], "url": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest", "titular": {"es": "Mac Allister deja su renovación en manos del Liverpool", "en": "Mac Allister leaves Liverpool contract decision to the club", "fr": "Mac Allister laisse Liverpool décider de sa prolongation", "de": "Mac Allister überlässt Liverpool die Entscheidung über seine Verlängerung", "ca": "Mac Allister deixa la seva renovació en mans del Liverpool", "it": "Mac Allister lascia al Liverpool la decisione sul rinnovo", "zh": "麦卡利斯特将续约决定交给利物浦"}},
-  {"fecha": "2026-12-30", "id": "lorenzo-lucca-genoa", "jugador": "Lorenzo Lucca", "tipo": "Cesión", "estado": "Oficial", "desde": "Napoli", "hacia": "Genoa", "equipos": ["genoa", "napoli"], "titular": {"es": "Oficial: Lucca ya es del Genoa, cedido por el Napoli y con el 23 a la espalda", "en": "Official: Lucca joins Genoa on loan from Napoli, wearing number 23", "fr": "Officiel : Lucca rejoint le Genoa en prêt depuis Napoli, avec le numéro 23", "de": "Offiziell: Lucca wechselt per Leihe von Napoli zu Genoa, mit der Nummer 23", "ca": "Oficial: Lucca ja és del Genoa, cedit pel Napoli i amb el 23 a l'esquena", "it": "Ufficiale: Lucca è del Genoa, in prestito dal Napoli con il 23 sulle spalle", "zh": "官宣：卢卡租借加盟热那亚，身披23号球衣"}},
-  {"fecha": "2026-12-30", "id": "lamine-listo-derbi-barcelona", "jugador": "Lamine Yamal", "tipo": "Plantilla", "estado": "Oficial", "desde": "FC Barcelona", "hacia": "FC Barcelona", "equipos": ["fc-barcelona"], "url": "https://barcahoy.com/de-jong-christensen-bajas-derbi-espanyol-barca", "titular": {"es": "Lamine Yamal ya está para el derbi y Joan Garcia entrena con máscara", "en": "Lamine Yamal ready for the derby as Joan Garcia trains in a mask", "fr": "Lamine Yamal prêt pour le derby, Joan Garcia s'entraîne avec un masque", "de": "Lamine Yamal bereit fürs Derby, Joan Garcia trainiert mit Maske", "ca": "Lamine Yamal ja està per al derbi i Joan Garcia entrena amb màscara", "it": "Lamine Yamal pronto per il derby, Joan Garcia si allena con la maschera", "zh": "亚马尔已可出战德比，霍安·加西亚戴面具训练"}},
-  {"fecha": "2026-12-30", "id": "kvaratskhelia-rodilla-psg", "jugador": "Khvicha Kvaratskhelia", "tipo": "Plantilla", "estado": "Oficial", "desde": "Paris Saint-Germain", "hacia": "Paris Saint-Germain", "equipos": ["paris-saint-germain"], "url": "https://www.parisfans.fr/club/psg-kvaratskhelia-donne-des-nouvelles-de-sa-blessure-951741.html", "titular": {"es": "Kvaratskhelia tranquiliza sobre su rodilla, sin fecha de vuelta", "en": "Kvaratskhelia calm over knee, still no return date at PSG", "fr": "Kvaratskhelia rassure sur son genou, sans date de retour au PSG", "de": "Kvaratskhelia gibt Entwarnung beim Knie, Rückkehr offen bei PSG", "ca": "Kvaratskhelia tranquil·litza sobre el genoll, sense data de tornada", "it": "Kvaratskhelia rassicura sul ginocchio, rientro senza data nel PSG", "zh": "克瓦拉茨赫利亚称膝盖情况良好，回归日期未定"}},
-  {"fecha": "2026-12-30", "id": "kenan-yildiz-arsenal", "jugador": "Kenan Yıldız", "tipo": "Fichaje", "estado": "Rumor", "desde": "Juventus", "hacia": "Paris Saint-Germain (Arsenal atento)", "equipos": ["arsenal", "juventus", "paris-saint-germain"], "titular": {"es": "El PSG, dispuesto a llegar a 110 millones por Yıldız", "ca": "El PSG, disposat a arribar a 110 milions per Yıldız", "de": "PSG bereit, für Yıldız auf 110 Millionen zu gehen", "en": "PSG willing to reach 110 million for Yıldız, all indications are that s", "fr": "Le PSG prêt à monter à 110 millions pour Yıldız", "it": "Il PSG disposto a arrivare a 110 milioni per Yıldız", "zh": "巴黎圣日耳曼愿为伊尔迪兹出价1.1亿欧元"}},
-  {"fecha": "2026-12-30", "id": "jude-bellingham-renovacion", "jugador": "Jude Bellingham", "tipo": "Renovación", "estado": "Muy cerca", "desde": "Real Madrid", "hacia": "Real Madrid", "equipos": ["real-madrid"], "titular": {"es": "Bellingham firma hasta 2032: el Madrid blinda a su jefe del centro del campo", "en": "Bellingham signs until 2032: Madrid lock down their midfield boss", "fr": "Bellingham signe jusqu'en 2032 : Madrid verrouille son patron du milieu", "de": "Bellingham unterschreibt bis 2032: Madrid bindet seinen Mittelfeldchef", "ca": "Bellingham signa fins al 2032: el Madrid blinda el seu cap del mig del camp", "it": "Bellingham firma fino al 2032: il Madrid blinda il suo capo del centrocampo", "zh": "贝林厄姆签约至2032年：皇马锁定中场核心"}},
-  {"fecha": "2026-12-30", "id": "josip-juranovic-salida-union", "jugador": "Josip Juranović", "tipo": "Salida", "estado": "Oficial", "desde": "Union Berlin", "hacia": "Agente libre", "equipos": ["1-fc-union-berlin"], "titular": {"es": "Juranović queda libre: el Union rescinde y enero gana un lateral internacional", "en": "Juranović is a free agent: Union terminate his deal and January gains an international full-back", "fr": "Juranović est libre : l'Union résilie et janvier gagne un latéral international", "de": "Juranović ist vereinslos: Union löst auf und der Januar gewinnt einen Nationalspieler", "ca": "Juranović queda lliure: l'Union rescindeix i el gener guanya un lateral internacional", "it": "Juranović è svincolato: l'Union rescinde e gennaio guadagna un terzino nazionale", "zh": "尤拉诺维奇成为自由球员：柏林联合解约，一月市场多了一名国脚边后卫"}},
-  {"fecha": "2026-12-30", "id": "john-stones-everton", "jugador": "John Stones", "tipo": "Fichaje", "estado": "Rumor", "desde": "Inter", "hacia": "Everton", "equipos": ["crystal-palace", "everton", "inter", "manchester-united", "newcastle-united"], "titular": {"es": "El Everton se pone primero en la fila por John Stones", "ca": "L'Everton es posa primer a la fila per John Stones", "de": "Everton setzt sich an die Spitze der Schlange um John Stones", "en": "Everton move to the front of the queue for John Stones", "fr": "Everton passe en tête de la file pour John Stones", "it": "L'Everton si mette primo in fila per John Stones", "zh": "埃弗顿在约翰·斯通斯争夺战中排到最前面"}},
-  {"fecha": "2026-12-30", "id": "johan-manzambi-arsenal", "jugador": "Johan Manzambi", "tipo": "Fichaje", "estado": "Rumor", "desde": "Aston Villa", "hacia": "Arsenal", "equipos": ["arsenal", "aston-villa"], "titular": {"es": "El Arsenal pregunta por Manzambi, el suizo que reparte goles en el Villa", "en": "Arsenal ask about Manzambi, the Swiss creator handing out goals at Villa", "fr": "Arsenal se renseigne sur Manzambi, le Suisse qui distribue les buts à Villa", "de": "Arsenal fragt bei Manzambi an, dem Schweizer, der bei Villa die Tore auflegt", "ca": "L'Arsenal pregunta per Manzambi, el suís que reparteix gols al Villa", "it": "L'Arsenal chiede di Manzambi, lo svizzero che distribuisce gol al Villa", "zh": "阿森纳询问曼赞比，这位瑞士新星在维拉不断送出助攻"}},
-  {"fecha": "2026-12-30", "id": "james-hill-choque-cabezas-bournemouth", "jugador": "James Hill", "tipo": "Plantilla", "estado": "Oficial", "desde": "AFC Bournemouth", "hacia": "AFC Bournemouth", "equipos": ["afc-bournemouth"], "url": "https://www.skysports.com/football/news/13626747/crystal-palace-0-2-bournemouth-david-brooks-and-justin-kluivert-score-as-cherries-snap-winless-run-at-selhurst-park", "titular": {"es": "James Hill se retira por un choque de cabezas en la victoria del Bournemouth", "en": "James Hill forced off after head clash in Bournemouth win", "fr": "James Hill sort sur un choc de têtes lors de la victoire de Bournemouth", "de": "James Hill nach Kopfzusammenstoß beim Bournemouth-Sieg ausgewechselt", "ca": "James Hill es retira per un xoc de caps en la victòria del Bournemouth", "it": "James Hill fuori per uno scontro di testa nella vittoria del Bournemouth", "zh": "詹姆斯·希尔因头部相撞在伯恩茅斯获胜战中退场"}},
-  {"fecha": "2026-12-30", "id": "hicham-boudaoui-monaco", "jugador": "Hicham Boudaoui", "tipo": "Fichaje", "estado": "Rumor", "desde": "OGC Nice", "hacia": "AS Monaco", "equipos": ["as-monaco", "ogc-nice"], "titular": {"es": "Boudaoui puede cambiar de acera en la Costa Azul: Monaco aprieta y el Nice escucha", "en": "Boudaoui could cross the Côte d'Azur divide: Monaco push and Nice listen", "fr": "Boudaoui pourrait changer de camp sur la Côte d'Azur : Monaco pousse et Nice écoute", "de": "Boudaoui könnte an der Côte d'Azur die Seiten wechseln: Monaco drängt, Nizza hört zu", "ca": "Boudaoui pot canviar de vorera a la Costa Blava: Monaco apreta i el Nice escolta", "it": "Boudaoui potrebbe cambiare sponda in Costa Azzurra: il Monaco spinge e il Nizza ascolta", "zh": "布达维可能在蔚蓝海岸改换门庭：摩纳哥施压，尼斯愿意倾听"}},
-  {"fecha": "2026-12-30", "id": "hancko-vuelta-grupo-atletico", "jugador": "Dávid Hancko", "tipo": "Plantilla", "estado": "Oficial", "desde": "Atlético de Madrid", "hacia": "Atlético de Madrid", "equipos": ["atletico-de-madrid"], "url": "https://as.com/futbol/primera/hancko-vuelve-hjulmand-trota-y-simeone-tiene-claro-el-once-f202612-n/", "titular": {"es": "Hancko vuelve al grupo y Hjulmand ya toca balón en el Atlético", "en": "Hancko back with Atlético group as Hjulmand returns to ball work", "fr": "Hancko de retour avec le groupe de l'Atlético, Hjulmand retouche le ballon", "de": "Hancko zurück im Atlético-Team, Hjulmand wieder am Ball", "ca": "Hancko torna al grup i Hjulmand ja toca pilota a l'Atlètic", "it": "Hancko torna in gruppo e Hjulmand tocca già palla nell'Atlético", "zh": "汉茨科回归马竞合练，尤尔曼德已开始有球训练"}},
-  {"fecha": "2026-12-30", "id": "hakan-calhanoglu-renovacion-inter", "jugador": "Hakan Çalhanoğlu", "tipo": "Renovación", "estado": "Rumor", "desde": "Inter", "hacia": "Inter", "equipos": ["inter"], "titular": {"es": "Freno a la renovación de Çalhanoğlu: su agente niega el acuerdo con el Inter", "en": "Brake on Çalhanoğlu's renewal: his agent denies any agreement with Inter", "fr": "Frein sur la prolongation de Çalhanoğlu : son agent dément tout accord avec l'Inter", "de": "Bremse bei Çalhanoğlus Verlängerung: Sein Berater dementiert eine Einigung mit Inter", "ca": "Frenada a la renovació de Çalhanoğlu: el seu agent nega l'acord amb l'Inter", "it": "Freno sul rinnovo di Çalhanoğlu: il suo agente smentisce l'accordo con l'Inter", "zh": "恰尔汗奥卢续约被叫停：经纪人否认与国际米兰达成协议"}},
-  {"fecha": "2026-12-30", "id": "gustavo-varela-juventus", "jugador": "Gustavo Varela", "tipo": "Fichaje", "estado": "Rumor", "desde": "Monza", "hacia": "Tottenham Hotspur (Atlético de Madrid atento)", "equipos": ["atletico-de-madrid", "juventus", "monza", "tottenham-hotspur"], "titular": {"es": "El Tottenham abre conversaciones por Gustavo Varela y prepara su primera oferta al Monza", "en": "Tottenham open talks for Gustavo Varela and prepare their first offer to Monza", "fr": "Tottenham ouvre les discussions pour Gustavo Varela et prépare sa première offre à Monza", "de": "Tottenham nimmt Gespräche über Gustavo Varela auf und bereitet erstes Angebot an Monza vor", "ca": "El Tottenham obre converses per Gustavo Varela i prepara la seva primera oferta al Monza", "it": "Il Tottenham apre i colloqui per Gustavo Varela e prepara la prima offerta al Monza", "zh": "托特纳姆热刺就古斯塔沃·瓦雷拉展开谈判，准备向蒙扎提交首份报价"}},
-  {"fecha": "2026-12-30", "id": "frank-anguissa-marsella", "jugador": "Frank Zambo Anguissa", "tipo": "Fichaje", "estado": "Rumor", "desde": "Napoli", "hacia": "Olympique de Marsella", "equipos": ["napoli"], "titular": {"es": "Anguissa y el regreso a Marsella: dispuesto a rebajarse el sueldo, con el precio del Napoli como gran obstáculo", "en": "Anguissa and a Marseille homecoming: willing to cut his wages, with Napoli's price as the main obstacle", "fr": "Anguissa et le retour à Marseille : prêt à baisser son salaire, le prix de Naples comme grand obstacle", "de": "Anguissa und die Rückkehr nach Marseille: bereit zum Gehaltsverzicht, Neapels Preis als großes Hindernis", "ca": "Anguissa i el retorn a Marsella: disposat a rebaixar-se el sou, amb el preu del Napoli com a gran obstacle", "it": "Anguissa e il ritorno a Marsiglia: disposto a ridursi l'ingaggio, con il prezzo del Napoli come grande ostacolo", "zh": "安古伊萨与重返马赛：愿意降薪，那不勒斯的要价成为主要障碍"}},
-  {"fecha": "2026-12-30", "id": "fornals-vuelta-grupo-betis", "jugador": "Pablo Fornals", "tipo": "Plantilla", "estado": "Oficial", "desde": "Real Betis", "hacia": "Real Betis", "equipos": ["real-betis"], "url": "https://as.com/futbol/el-betis-vuelve-al-trabajo-sin-antony-ni-ceballos-f202612-n/", "titular": {"es": "Fornals y Valentín Gómez vuelven y Lo Celso ya pisa césped en el Betis", "en": "Fornals and Valentín Gómez return as Lo Celso rejoins Betis on the pitch", "fr": "Fornals et Valentín Gómez de retour, Lo Celso refoule la pelouse au Betis", "de": "Fornals und Valentín Gómez zurück, Lo Celso wieder auf dem Rasen bei Betis", "ca": "Fornals i Valentín Gómez tornen i Lo Celso ja trepitja gespa al Betis", "it": "Fornals e Valentín Gómez rientrano, Lo Celso torna in campo nel Betis", "zh": "福尔纳尔斯与巴伦廷·戈麦斯回归，洛塞尔索已回到贝蒂斯训练场"}},
-  {"fecha": "2026-12-30", "id": "folarin-balogun-fenerbahce", "jugador": "Folarin Balogun", "tipo": "Fichaje", "estado": "Rumor", "desde": "Mónaco", "hacia": "Fenerbahçe", "equipos": ["ac-milan", "as-monaco", "everton", "juventus", "manchester-united"], "titular": {"es": "El Fenerbahçe llama al Mónaco por Balogun: relevo de Lukaku con precio de 45 a 50 millones", "ca": "El Fenerbahçe truca al Mònaco per Balogun: el relleu de Lukaku costa de 45 a 50 milions", "de": "Fenerbahçe ruft wegen Balogun in Monaco an: Lukakus Nachfolger kostet 45 bis 50 Millionen", "en": "Fenerbahçe call Monaco over Balogun: Lukaku's replacement priced at 45 to 50 million", "fr": "Fenerbahçe appelle Monaco pour Balogun : le successeur de Lukaku coûte 45 à 50 millions", "it": "Il Fenerbahçe chiama il Monaco per Balogun: il sostituto di Lukaku costa da 45 a 50 milioni", "zh": "费内巴切致电摩纳哥求购巴洛贡：卢卡库替身标价4500万至5000万欧元"}},
-  {"fecha": "2026-12-30", "id": "federico-chiesa-roma", "jugador": "Federico Chiesa", "tipo": "Cesión", "estado": "Rumor", "desde": "Liverpool", "hacia": "AS Roma", "equipos": ["liverpool", "roma"], "titular": {"es": "Chiesa quiere volver a Italia: la Roma de Gasperini espera el sí del Liverpool", "en": "Chiesa wants to return to Italy: Gasperini's Roma await Liverpool's answer", "fr": "Chiesa veut rentrer en Italie : la Roma de Gasperini attend la réponse de Liverpool", "de": "Chiesa will zurück nach Italien: Gasperinis Roma wartet auf Liverpools Antwort", "ca": "Chiesa vol tornar a Itàlia: la Roma de Gasperini espera el sí del Liverpool", "it": "Chiesa vuole tornare in Italia: la Roma di Gasperini aspetta il sì del Liverpool", "zh": "基耶萨想回意大利：加斯佩里尼的罗马在等利物浦点头"}},
-  {"fecha": "2026-12-30", "id": "el-bilal-toure-parma-salida", "jugador": "El Bilal Touré", "tipo": "Cesión", "estado": "Rumor", "desde": "Parma (cedido por el Atalanta)", "hacia": "Atalanta / nueva cesión (Monza y Lecce atentos)", "equipos": ["atalanta", "lecce", "monza", "parma"], "titular": {"es": "El Bilal Touré deja el Parma en enero: vuelta al Atalanta y otra cesión en camino", "en": "El Bilal Touré leaves Parma in January: back to Atalanta, then another loan", "fr": "El Bilal Touré quitte Parme en janvier : retour à l'Atalanta puis nouveau prêt", "de": "El Bilal Touré verlässt Parma im Januar: zurück zu Atalanta, dann neue Leihe", "ca": "El Bilal Touré deixa el Parma al gener: tornada a l'Atalanta i una altra cessió", "it": "El Bilal Touré lascia il Parma a gennaio: rientro all'Atalanta e nuovo prestito", "zh": "埃尔·比拉勒·图雷一月离开帕尔马：回亚特兰大，再寻新租借"}},
-  {"fecha": "2026-12-30", "id": "djylian-nguessan-liverpool", "jugador": "Djylian N'Guessan", "tipo": "Fichaje", "estado": "Muy cerca", "desde": "Saint-Étienne (cedido en el Brest)", "hacia": "Liverpool", "equipos": ["liverpool", "stade-brestois"], "titular": {"es": "N'Guessan adelanta su llegada: el Liverpool recibe en enero al delantero que apenas jugó en Brest", "en": "N'Guessan brings his arrival forward: Liverpool receive in January the striker who barely played at Brest", "fr": "N'Guessan avance son arrivée : Liverpool reçoit en janvier l'attaquant qui a à peine joué à Brest", "de": "N'Guessan zieht seine Ankunft vor: Liverpool bekommt im Januar den Stürmer, der in Brest kaum spielte", "ca": "N'Guessan avança la seva arribada: el Liverpool rep al gener el davanter que amb prou feines va jugar al Brest", "it": "N'Guessan anticipa il suo arrivo: il Liverpool riceve a gennaio l'attaccante che a Brest ha giocato pochissimo", "zh": "恩盖桑提前加盟：利物浦一月迎来在布雷斯特几乎没踢上球的前锋"}},
-  {"fecha": "2026-12-30", "id": "david-otorbi-vuelta-entrenamiento-valencia", "jugador": "David Otorbi", "tipo": "Plantilla", "estado": "Oficial", "desde": "Valencia", "hacia": "Valencia", "equipos": ["valencia-cf"], "url": "https://lado.mx/noticia/22668054/", "titular": {"es": "Otorbi se incorpora al entrenamiento normal del Valencia y llega al derbi", "en": "Otorbi returns to full Valencia training and is fit for the derby", "fr": "Otorbi reprend l'entraînement normal avec Valence et sera là pour le derby", "de": "Otorbi trainiert wieder normal mit Valencia und ist fürs Derby fit", "ca": "Otorbi s'incorpora a l'entrenament normal del València i arriba al derbi", "it": "Otorbi torna ad allenarsi normalmente con il Valencia ed è pronto per il derby", "zh": "奥托尔比恢复瓦伦西亚正常训练，可出战德比"}},
-  {"fecha": "2026-12-30", "id": "asencio-huijsen-recuperacion-real-madrid", "jugador": "Raúl Asencio", "tipo": "Plantilla", "estado": "Oficial", "desde": "Real Madrid", "hacia": "Real Madrid", "equipos": ["real-madrid"], "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-30-12-2026", "titular": {"es": "Asencio y Huijsen siguen en recuperación en la vuelta del Madrid", "en": "Asencio and Huijsen still recovering as Real Madrid return to training", "fr": "Asencio et Huijsen toujours en récupération à la reprise du Real", "de": "Asencio und Huijsen weiter in Reha bei Reals Trainingsstart", "ca": "Asencio i Huijsen segueixen en recuperació en la tornada del Madrid", "it": "Asencio e Huijsen ancora in recupero alla ripresa del Real", "zh": "阿森西奥与赫伊森仍在恢复中，皇马恢复训练"}},
-  {"fecha": "2026-12-30", "id": "artem-dovbyk-valencia", "jugador": "Artem Dovbyk", "tipo": "Cesión", "estado": "Muy cerca", "desde": "Roma (cedido en el Bolonia)", "hacia": "Valencia", "equipos": ["bologna", "levante-ud", "roma", "valencia-cf"], "titular": {"es": "El Valencia ya paga por la cesión de Dovbyk y espera el sí de la Roma", "en": "Valencia now pay for Dovbyk's loan and wait for Roma's yes", "fr": "Valence paie désormais le prêt de Dovbyk et attend le oui de la Roma", "de": "Valencia zahlt jetzt für Dovbyks Leihe und wartet auf Romas Ja", "ca": "El València ja paga per la cessió de Dovbyk i espera el sí de la Roma", "it": "Il Valencia ora paga per il prestito di Dovbyk e aspetta il sì della Roma", "zh": "瓦伦西亚如今愿为多夫比克租借付费，等待罗马点头"}},
-  {"fecha": "2026-12-30", "id": "antonio-rudiger-manchester-united", "jugador": "Antonio Rüdiger", "tipo": "Fichaje", "estado": "Rumor", "desde": "Real Madrid", "hacia": "Manchester United", "equipos": ["manchester-united", "real-madrid"], "titular": {"es": "El United pregunta por Rüdiger y el Madrid cierra la puerta de enero", "en": "United ask about Rüdiger and Madrid shut the January door", "fr": "United se renseigne sur Rüdiger et Madrid ferme la porte de janvier", "de": "United fragt nach Rüdiger und Madrid schließt die Januar-Tür", "ca": "El United pregunta per Rüdiger i el Madrid tanca la porta de gener", "it": "Lo United chiede di Rüdiger e il Madrid chiude la porta di gennaio", "zh": "曼联询问吕迪格，皇马关上冬窗大门"}},
-  {"fecha": "2026-12-30", "id": "andre-napoli", "jugador": "André", "tipo": "Fichaje", "estado": "Muy cerca", "desde": "Corinthians", "hacia": "Napoli", "equipos": ["napoli", "roma"], "titular": {"es": "André firma mañana: contrato definido y reconocimiento superado en Roma", "en": "André signs tomorrow: contract defined and medical passed in Rome", "fr": "André signe demain : contrat défini et visite médicale réussie à Rome", "de": "André unterschreibt morgen: Vertrag definiert, Medizincheck in Rom bestanden", "ca": "André signa demà: contracte definit i reconeixement superat a Roma", "it": "André firma domani: contratto definito e visite superate a Roma", "zh": "安德烈明天签约：合同敲定，罗马体检通过"}},
-  {"fecha": "2026-12-30", "id": "amad-diallo-milan", "jugador": "Amad Diallo", "tipo": "Fichaje", "estado": "Rumor", "desde": "Manchester United", "hacia": "Milan o Paris Saint-Germain", "equipos": ["ac-milan", "manchester-united", "paris-saint-germain"], "titular": {"es": "Amad Diallo ya tiene precio: el United acepta venderlo en enero por 48 millones", "en": "Amad Diallo now has a price: United will sell in January for 48 million", "fr": "Amad Diallo a désormais un prix : United accepte de le vendre en janvier pour 48 millions", "de": "Amad Diallo hat jetzt einen Preis: United verkauft im Januar für 48 Millionen", "ca": "Amad Diallo ja té preu: el United accepta vendre'l al gener per 48 milions", "it": "Amad Diallo ora ha un prezzo: lo United accetta di venderlo a gennaio per 48 milioni", "zh": "阿马德·迪亚洛有了标价：曼联愿意1月以4800万欧元出售"}},
-  {"fecha": "2026-12-29", "id": "wataru-endo-gladbach", "jugador": "Wataru Endo", "tipo": "Fichaje", "estado": "Rumor", "desde": "Liverpool", "hacia": "Borussia Mönchengladbach", "equipos": ["borussia-monchengladbach", "liverpool"], "titular": {"es": "Endo y el Gladbach: el colista busca un jefe para enero", "en": "Endo and Gladbach: the bottom club hunt a leader for January", "fr": "Endo et Gladbach : le dernier cherche un patron pour janvier", "de": "Endo und Gladbach: Der Tabellenletzte sucht einen Chef für den Januar", "ca": "Endo i el Gladbach: el cuer busca un cap per al gener", "it": "Endo e il Gladbach: l'ultima cerca un capo per gennaio", "zh": "远藤航与门兴：垫底球队为一月寻找领袖"}},
-  {"fecha": "2026-12-29", "id": "victor-boniface-salida-leverkusen", "jugador": "Victor Boniface", "tipo": "Salida", "estado": "Rumor", "desde": "Bayer Leverkusen", "hacia": "Destino por concretar (cesión)", "equipos": ["bayer-leverkusen"], "titular": {"es": "Boniface busca puerta en enero y el Leverkusen choca con tres candados", "en": "Boniface looks for a January exit and Leverkusen hit three locks", "fr": "Boniface cherche une porte en janvier et Leverkusen bute sur trois verrous", "de": "Boniface sucht im Januar die Tür und Leverkusen stößt auf drei Schlösser", "ca": "Boniface busca porta al gener i el Leverkusen xoca amb tres cadenats", "it": "Boniface cerca una porta a gennaio e il Leverkusen sbatte contro tre lucchetti", "zh": "博尼法斯一月寻出路，勒沃库森撞上三把锁"}},
-  {"fecha": "2026-12-29", "id": "thiago-pitarch-racing-de-santander", "jugador": "Thiago Pitarch", "tipo": "Cesión", "estado": "Oficial", "desde": "Real Madrid", "hacia": "Racing de Santander", "equipos": ["racing-de-santander", "real-madrid"], "titular": {"es": "Oficial: Pitarch jugará cedido en el Racing hasta junio", "en": "Official: Pitarch will play on loan at Racing until June", "fr": "Officiel: Pitarch jouera en prêt au Racing jusqu'en juin", "de": "Offiziell: Pitarch spielt bis Juni per Leihe bei Racing", "ca": "Oficial: Pitarch jugarà cedit al Racing fins al juny", "it": "Ufficiale: Pitarch giocherà in prestito al Racing fino a giugno", "zh": "官方：皮塔奇将租借桑坦德竞技至六月"}},
-  {"fecha": "2026-12-29", "id": "rayan-cherki-manchester-city", "jugador": "Rayan Cherki", "tipo": "Salida", "estado": "Rumor", "desde": "Manchester City", "hacia": "Destino por concretar", "equipos": ["manchester-city"], "titular": {"es": "Cherki, del brillo al banquillo: el City escucha el ruido de enero", "ca": "Cherki, de la brillantor a la banqueta: el City escolta el soroll de gener", "de": "Cherki, vom Glanz auf die Bank: City hört den Januar-Lärm", "en": "Cherki, from brilliance to the bench: City hear the January noise", "fr": "Cherki, de l'éclat au banc : City entend le bruit de janvier", "it": "Cherki, dal brillare alla panchina: il City sente il rumore di gennaio", "zh": "谢尔基：从闪耀到替补席，曼城听见一月的风声"}},
-  {"fecha": "2026-12-29", "id": "phil-foden-salida-manchester-city", "jugador": "Phil Foden", "tipo": "Salida", "estado": "Rumor", "desde": "Manchester City", "hacia": "Arsenal, Chelsea o Bayern Múnich", "equipos": ["arsenal", "bayern-munich", "chelsea", "manchester-city"], "titular": {"es": "Foden valora salir del City y Arsenal y Chelsea ya miran su situación", "en": "Foden weighing up City exit as Arsenal and Chelsea watch closely", "fr": "Foden envisage de quitter City, Arsenal et Chelsea surveillent sa situation", "de": "Foden denkt über City-Abschied nach, Arsenal und Chelsea beobachten ihn", "ca": "Foden valora sortir del City i Arsenal i Chelsea ja miren la seva situació", "it": "Foden valuta l'addio al City, Arsenal e Chelsea osservano la sua situazione", "zh": "福登考虑离开曼城，阿森纳和切尔西密切关注他的处境"}},
-  {"fecha": "2026-12-29", "id": "ollie-watkins-manchester-united", "jugador": "Ollie Watkins", "tipo": "Fichaje", "estado": "Rumor", "desde": "Al Hilal", "hacia": "Manchester United", "equipos": ["aston-villa", "manchester-united"], "titular": {"es": "Watkins, goles en Arabia y miradas en Manchester: el United sigue atento", "ca": "Watkins, gols a Aràbia i mirades a Manchester: el United segueix atent", "de": "Watkins, Tore in Arabien und Blicke in Manchester: United bleibt dran", "en": "Watkins, goals in Arabia and eyes in Manchester: United keep watching", "fr": "Watkins, des buts en Arabie et des regards à Manchester: United reste attentif", "it": "Watkins, gol in Arabia e sguardi a Manchester: lo United resta vigile", "zh": "沃特金斯：在阿拉伯进球，在曼彻斯特被注视，曼联持续关注"}},
-  {"fecha": "2026-12-29", "id": "mika-biereth-bundesliga", "jugador": "Mika Biereth", "tipo": "Salida", "estado": "Rumor", "desde": "Mónaco", "hacia": "Hamburgo, Schalke o Colonia", "equipos": ["as-monaco", "fc-schalke-04"], "titular": {"es": "Biereth, 57 minutos y tres clubes alemanes llamando a Mónaco", "en": "Biereth, 57 minutes and three German clubs calling Monaco", "fr": "Biereth, 57 minutes et trois clubs allemands au téléphone de Monaco", "de": "Biereth, 57 Minuten und drei deutsche Klubs rufen in Monaco an", "ca": "Biereth, 57 minuts i tres clubs alemanys trucant a Mònaco", "it": "Biereth, 57 minuti e tre club tedeschi che chiamano Monaco", "zh": "比埃雷特，57分钟与三家德国俱乐部致电摩纳哥"}},
-  {"fecha": "2026-12-29", "id": "max-moerstedt-hertha", "jugador": "Max Moerstedt", "tipo": "Cesión", "estado": "Muy cerca", "desde": "Hoffenheim", "hacia": "Hertha BSC", "equipos": ["tsg-hoffenheim"], "titular": {"es": "Moerstedt cambia el banquillo de Hoffenheim por la pelea del Hertha", "en": "Moerstedt swaps the Hoffenheim bench for Hertha's promotion fight", "fr": "Moerstedt échange le banc d'Hoffenheim contre la lutte du Hertha", "de": "Moerstedt tauscht Hoffenheims Bank gegen Herthas Aufstiegskampf", "ca": "Moerstedt canvia la banqueta de Hoffenheim per la lluita del Hertha", "it": "Moerstedt cambia la panchina dell'Hoffenheim con la lotta dell'Hertha", "zh": "莫尔施泰特离开霍芬海姆替补席，加入柏林赫塔冲甲战"}},
-  {"fecha": "2026-12-29", "id": "mario-hermoso-roma-renovacion", "jugador": "Mario Hermoso", "tipo": "Renovación", "estado": "Muy cerca", "desde": "Roma", "hacia": "Roma", "equipos": ["roma"], "titular": {"es": "Hermoso y la Roma llegan a un acuerdo para seguir juntos hasta 2029", "en": "Hermoso and Roma reach an agreement to stay together until 2029", "fr": "Hermoso et la Roma trouvent un accord pour rester ensemble jusqu'en 2029", "de": "Hermoso und die Roma einigen sich auf einen Verbleib bis 2029", "ca": "Hermoso i la Roma arriben a un acord per seguir junts fins al 2029", "it": "Hermoso e la Roma raggiungono un accordo per restare insieme fino al 2029", "zh": "埃尔莫索与罗马达成协议，将共同走到2029年"}},
-  {"fecha": "2026-12-29", "id": "lorenzo-lucca-genoa", "jugador": "Lorenzo Lucca", "tipo": "Cesión", "estado": "Muy cerca", "desde": "Napoli", "hacia": "Genoa", "equipos": ["genoa", "napoli"], "titular": {"es": "Lucca, a un paso del Genoa: cesión con opción de 30 millones", "en": "Lucca close to Genoa: loan with a 30 million option", "fr": "Lucca tout proche du Genoa : prêt avec option de 30 millions", "de": "Lucca kurz vor Genoa: Leihe mit 30-Millionen-Option", "ca": "Lucca, a un pas del Genoa: cessió amb opció de 30 milions", "it": "Lucca a un passo dal Genoa: prestito con opzione da 30 milioni", "zh": "卢卡接近加盟热那亚：租借附带3000万买断选项"}},
-  {"fecha": "2026-12-29", "id": "lisandro-martinez-barcelona", "jugador": "Lisandro Martínez", "tipo": "Fichaje", "estado": "Rumor", "desde": "Manchester United", "hacia": "Barcelona", "equipos": ["fc-barcelona", "manchester-united"], "titular": {"es": "Lisandro Martínez, el central que el Barcelona mira de reojo", "en": "Lisandro Martínez, the centre-back Barcelona are watching closely", "fr": "Lisandro Martínez, le défenseur central que Barcelone surveille de près", "de": "Lisandro Martínez, der Innenverteidiger, den Barcelona genau beobachtet", "ca": "Lisandro Martínez, el central que el Barcelona mira de reüll", "it": "Lisandro Martínez, il centrale che il Barcellona osserva da vicino", "zh": "利桑德罗·马丁内斯，巴塞罗那密切关注的中后卫"}},
-  {"fecha": "2026-12-29", "id": "kevin-de-bruyne-psv", "jugador": "Kevin De Bruyne", "tipo": "Fichaje", "estado": "Rumor", "desde": "Napoli", "hacia": "Paris FC o PSV Eindhoven", "equipos": ["napoli", "paris-fc"], "titular": {"es": "De Bruyne da un vuelco: el Paris FC entra y el PSV ya no corre solo", "en": "De Bruyne twist: Paris FC join in and PSV no longer run alone", "fr": "De Bruyne, le retournement : le Paris FC entre et le PSV ne court plus seul", "de": "De Bruyne-Wende: Paris FC steigt ein, PSV läuft nicht mehr allein", "ca": "De Bruyne fa un tomb: el Paris FC entra i el PSV ja no corre sol", "it": "De Bruyne, la svolta: il Paris FC entra e il PSV non corre più da solo", "zh": "德布劳内反转：巴黎FC加入，埃因霍温不再独跑"}},
-  {"fecha": "2026-12-29", "id": "kevin-danois-dinamo-moscu", "jugador": "Kévin Danois", "tipo": "Salida", "estado": "Rumor", "desde": "Auxerre", "hacia": "Dinamo de Moscú", "equipos": ["aj-auxerre"], "titular": {"es": "Danois y Moscú: más de 20 millones por el mediocentro del Auxerre", "en": "Danois and Moscow: more than 20 million for Auxerre's midfielder", "fr": "Danois et Moscou : plus de 20 millions pour le milieu d'Auxerre", "de": "Danois und Moskau: Über 20 Millionen für Auxerres Mittelfeldspieler", "ca": "Danois i Moscou: més de 20 milions pel migcampista de l'Auxerre", "it": "Danois e Mosca: più di 20 milioni per il centrocampista dell'Auxerre", "zh": "达努瓦与莫斯科：超过2000万求购欧塞尔中场"}},
-  {"fecha": "2026-12-29", "id": "jeremie-frimpong-borussia-dortmund", "jugador": "Jeremie Frimpong", "tipo": "Cesión", "estado": "Rumor", "desde": "Liverpool", "hacia": "Borussia Dortmund", "equipos": ["borussia-dortmund", "liverpool"], "titular": {"es": "Frimpong vuelve a sonar en Alemania: el Dortmund estudia una cesión de seis meses", "en": "Frimpong linked with Germany return as Dortmund study six-month loan", "fr": "Frimpong de nouveau évoqué en Allemagne: Dortmund étudie un prêt de six mois", "de": "Frimpong wieder in Deutschland im Gespräch: BVB prüft Halbjahresleihe", "ca": "Frimpong torna a sonar a Alemanya: el Dortmund estudia una cessió de sis mesos", "it": "Frimpong torna a far parlare in Germania: il Dortmund studia un prestito di sei mesi", "zh": "弗林蓬再与德国传出联系：多特蒙德研究六个月租借方案"}},
-  {"fecha": "2026-12-29", "id": "ilias-akhomach-valencia", "jugador": "Ilias Akhomach", "tipo": "Cesión", "estado": "Oficial", "desde": "Villarreal", "hacia": "Valencia", "equipos": ["valencia-cf", "villarreal-cf"], "titular": {"es": "Oficial: Akhomach ya es del Valencia, primer refuerzo de invierno", "en": "Official: Akhomach is now a Valencia player, first winter signing", "fr": "Officiel : Akhomach est désormais valencian, première recrue de l'hiver", "de": "Offiziell: Akhomach ist jetzt Valencianer, erste Winterverpflichtung", "ca": "Oficial: Akhomach ja és del València, primer reforç d'hivern", "it": "Ufficiale: Akhomach è del Valencia, primo rinforzo invernale", "zh": "官方：阿霍马什已加盟瓦伦西亚，冬季首援"}},
-  {"fecha": "2026-12-29", "id": "gustavo-varela-juventus", "jugador": "Gustavo Varela", "tipo": "Fichaje", "estado": "Rumor", "desde": "Monza", "hacia": "Juventus", "equipos": ["atletico-de-madrid", "inter", "juventus", "monza"], "titular": {"es": "El Monza rechaza 25 millones de la Juventus por Gustavo Varela, el goleador que vale media Serie A", "en": "Monza reject 25 million from Juventus for Gustavo Varela, the goalscorer worth half a Serie A season", "fr": "Monza rejette 25 millions de la Juventus pour Gustavo Varela, le buteur qui vaut une demi-saison de Serie A", "de": "Monza lehnt 25 Millionen von Juventus für Gustavo Varela ab, den Torschützen einer halben Serie-A-Saison", "ca": "El Monza rebutja 25 milions de la Juventus per Gustavo Varela, el golejador que val mitja Serie A", "it": "Il Monza rifiuta 25 milioni della Juventus per Gustavo Varela, il bomber che vale mezza Serie A", "zh": "蒙扎拒绝尤文图斯2500万欧元报价，瓦雷拉成意甲冬窗最大竞价目标"}},
-  {"fecha": "2026-12-29", "id": "german-valera-atletico-de-madrid", "jugador": "Germán Valera", "tipo": "Fichaje", "estado": "Rumor", "desde": "Elche", "hacia": "Atlético de Madrid", "equipos": ["atletico-de-madrid", "elche-cf", "valencia-cf"], "titular": {"es": "Germán Valera, de no contar en Valencia a sonar para el Atlético", "en": "Germán Valera, from not counting in Valencia to being linked with Atlético", "fr": "Germán Valera, de ne pas compter à Valence à être cité pour l'Atlético", "de": "Germán Valera, von der Bedeutungslosigkeit in Valencia zum Gerücht bei Atlético", "ca": "Germán Valera, de no comptar al València a sonar per a l'Atlètic", "it": "Germán Valera, dal non contare a Valencia al suonare per l'Atlético", "zh": "赫尔曼·巴莱拉，从在瓦伦西亚无足轻重到与马竞传出联系"}},
-  {"fecha": "2026-12-29", "id": "eliesse-ben-seghir-rennes", "jugador": "Eliesse Ben Seghir", "tipo": "Cesión", "estado": "Rumor", "desde": "Bayer Leverkusen", "hacia": "Rennes", "equipos": ["bayer-leverkusen", "stade-rennais"], "titular": {"es": "Ben Seghir y Regragui: el Rennes reactiva la cesión que el Marsella mira", "en": "Ben Seghir and Regragui: Rennes revive the loan Marseille are watching", "fr": "Ben Seghir et Regragui: Rennes relance le prêt que Marseille regarde", "de": "Ben Seghir und Regragui: Rennes belebt die Leihe, die Marseille beobachtet", "ca": "Ben Seghir i Regragui: el Rennes reactiva la cessió que el Marsella mira", "it": "Ben Seghir e Regragui: il Rennes riattiva il prestito che il Marsiglia guarda", "zh": "本·塞吉尔与雷格拉吉：雷恩重启马赛盯着的租借"}},
-  {"fecha": "2026-12-29", "id": "alvaro-carreras-chelsea", "jugador": "Álvaro Carreras", "tipo": "Salida", "estado": "Rumor", "desde": "Real Madrid", "hacia": "Chelsea, Liverpool o Roma", "equipos": ["chelsea", "liverpool", "real-madrid", "roma"], "titular": {"es": "Chelsea, Liverpool y Roma miran a Carreras; el Madrid cierra la puerta", "en": "Chelsea, Liverpool and Roma watch Carreras; Madrid close the door", "fr": "Chelsea, Liverpool et la Roma regardent Carreras; Madrid ferme la porte", "de": "Chelsea, Liverpool und Roma beobachten Carreras; Madrid schließt die Tür", "ca": "Chelsea, Liverpool i Roma miren Carreras; el Madrid tanca la porta", "it": "Chelsea, Liverpool e Roma guardano Carreras; il Madrid chiude la porta", "zh": "切尔西、利物浦和罗马关注卡雷拉斯；皇马关门"}},
-  {"fecha": "2026-12-28", "id": "vinicius-junior-arsenal", "jugador": "Vinícius Júnior", "tipo": "Salida", "estado": "Rumor", "desde": "Real Madrid", "hacia": "Arsenal", "equipos": ["arsenal", "real-madrid"], "titular": {"es": "El entorno de Vinícius sondea al Arsenal y al PSG mientras el Madrid se planta: cuenta con él", "en": "Vinícius's camp sound out Arsenal and PSG while Madrid stand firm: they count on him", "fr": "L'entourage de Vinícius sonde Arsenal et le PSG pendant que Madrid campe: il compte sur lui", "de": "Vinícius' Umfeld sondiert Arsenal und PSG, Madrid bleibt hart: Man zählt auf ihn", "ca": "L'entorn de Vinícius sondeja l'Arsenal i el PSG mentre el Madrid es planta: hi compta", "it": "L'entourage di Vinícius sonda Arsenal e PSG mentre il Madrid resta fermo: conta su di lui", "zh": "维尼修斯团队试探阿森纳和巴黎，皇马态度强硬：球队倚重他"}},
-  {"fecha": "2026-12-28", "id": "samu-aghehowa-tottenham", "jugador": "Samu Aghehowa", "tipo": "Fichaje", "estado": "Rumor", "desde": "Oporto", "hacia": "Tottenham", "equipos": ["tottenham-hotspur"], "titular": {"es": "Samu Aghehowa y el muro de los 100 millones: el Tottenham choca con el Oporto", "ca": "Samu Aghehowa i el mur dels 100 milions: el Tottenham xoca amb l'Oporto", "de": "Samu Aghehowa und die 100-Millionen-Mauer: Tottenham prallt auf Porto", "en": "Samu Aghehowa and the 100 million wall: Tottenham hit Porto", "fr": "Samu Aghehowa et le mur des 100 millions: Tottenham bute sur Porto", "it": "Samu Aghehowa e il muro dei 100 milioni: il Tottenham sbatte sul Porto", "zh": "萨穆·阿格霍瓦与1亿之墙：热刺撞上波尔图"}},
-  {"fecha": "2026-12-28", "id": "romelu-lukaku-celta", "jugador": "Romelu Lukaku", "tipo": "Cesión", "estado": "Rumor", "desde": "Fenerbahçe", "hacia": "Celta", "equipos": ["celta-de-vigo"], "titular": {"es": "Lukaku quiere Vigo y el Celta solo pagaría el 30% del sueldo: falta el sí del Fenerbahçe", "en": "Lukaku wants Vigo and Celta would pay only 30% of his salary: Fenerbahçe's yes is missing", "fr": "Lukaku veut Vigo et le Celta ne paierait que 30 % du salaire: il manque le oui de Fenerbahçe", "de": "Lukaku will nach Vigo, Celta würde nur 30 % des Gehalts zahlen: Fenerbahçes Ja fehlt", "ca": "Lukaku vol Vigo i el Celta només pagaria el 30 % del sou: falta el sí del Fenerbahçe", "it": "Lukaku vuole Vigo e il Celta pagherebbe solo il 30% dello stipendio: manca il sì del Fenerbahçe", "zh": "卢卡库想去维戈，塞尔塔只付30%薪水：还差费内巴切点头"}},
-  {"fecha": "2026-12-28", "id": "roberto-fernandez-everton", "jugador": "Roberto Fernández", "tipo": "Fichaje", "estado": "Rumor", "desde": "Espanyol", "hacia": "Everton", "equipos": ["everton", "rcd-espanyol"], "titular": {"es": "Roberto Fernández y los 35 millones: el Everton llama, él quiere quedarse", "ca": "Roberto Fernández i els 35 milions: l'Everton truca, ell vol quedar-se", "de": "Roberto Fernandez und die 35 Millionen: Everton ruft, er will bleiben", "en": "Roberto Fernandez and the 35 million: Everton call, he wants to stay", "fr": "Roberto Fernandez et les 35 millions : Everton appelle, il veut rester", "it": "Roberto Fernandez e i 35 milioni: l'Everton chiama, lui vuole restare", "zh": "罗伯托·费尔南德斯与3500万：埃弗顿来电，他想留下"}},
-  {"fecha": "2026-12-28", "id": "marcus-rashford-bayern-munich", "jugador": "Marcus Rashford", "tipo": "Fichaje", "estado": "Rumor", "desde": "Manchester United", "hacia": "Bayern Múnich", "equipos": ["bayern-munich", "manchester-united"], "titular": {"es": "Rashford y el Bayern: Kane se rompe y Múnich mira a Old Trafford", "en": "Rashford and Bayern: Kane breaks down and Munich look to Old Trafford", "fr": "Rashford et le Bayern: Kane se blesse et Munich regarde Old Trafford", "de": "Rashford und Bayern: Kane fällt aus, München schaut nach Old Trafford", "ca": "Rashford i el Bayern: Kane es trenca i Munic mira a Old Trafford", "it": "Rashford e il Bayern: Kane si rompe e Monaco guarda Old Trafford", "zh": "拉什福德与拜仁：凯恩倒下，慕尼黑盯上老特拉福德"}},
-  {"fecha": "2026-12-28", "id": "jean-baptiste-bosey-le-havre", "jugador": "Jean-Baptiste Bosey", "tipo": "Cesión", "estado": "Oficial", "desde": "Estrasburgo", "hacia": "Le Havre", "equipos": ["le-havre-ac", "paris-fc"], "titular": {"es": "Bosey, dorsal 80 y misión permanencia: Le Havre pesca en la cantera del Estrasburgo", "en": "Bosey, number 80 and a survival mission: Le Havre fish in Strasbourg's academy", "fr": "Bosey, numéro 80 et mission maintien: Le Havre pioche dans l'académie de Strasbourg", "de": "Bosey, Nummer 80 und Mission Klassenerhalt: Le Havre angelt in Straßburgs Akademie", "ca": "Bosey, dorsal 80 i missió permanència: Le Havre pesca al planter de l'Estrasburg", "it": "Bosey, maglia 80 e missione salvezza: Le Havre pesca nel vivaio dello Strasburgo", "zh": "博塞身披80号肩负保级使命：勒阿弗尔从斯特拉斯堡青训淘人"}},
-  {"fecha": "2026-12-28", "id": "ilyes-hamache-villarreal", "jugador": "Ilyes Hamache", "tipo": "Fichaje", "estado": "Oficial", "desde": "Cambuur", "hacia": "Villarreal", "equipos": ["villarreal-cf"], "titular": {"es": "Hamache ya es groguet: el Villarreal firma hasta 2032 al extremo del Cambuur", "en": "Hamache is now a Yellow: Villarreal sign the Cambuur winger until 2032", "fr": "Hamache est déjà groguet: Villarreal signe l'ailier du Cambuur jusqu'en 2032", "de": "Hamache ist schon ein Gelber: Villarreal verpflichtet den Cambuur-Flügelspieler bis 2032", "ca": "Hamache ja és groguet: el Vila-real firma fins al 2032 l'extrem del Cambuur", "it": "Hamache è già groguet: il Villarreal firma fino al 2032 l'esterno del Cambuur", "zh": "哈马什已是黄色潜水艇一员：比利亚雷亚尔签下坎布尔边锋至2032年"}},
-  {"fecha": "2026-12-28", "id": "gianluigi-donnarumma-inter", "jugador": "Gianluigi Donnarumma", "tipo": "Fichaje", "estado": "Rumor", "desde": "Manchester City", "hacia": "Inter", "equipos": ["inter", "manchester-city"], "titular": {"es": "El Inter valora a Donnarumma: el capitán de Italia, en la lista nerazzurra", "en": "Inter weigh up Donnarumma: Italy's captain on the nerazzurri list", "fr": "L'Inter évalue Donnarumma: le capitaine de l'Italie sur la liste nerazzurra", "de": "Inter prüft Donnarumma: Italiens Kapitän auf der Nerazzurri-Liste", "ca": "L'Inter valora Donnarumma: el capità d'Itàlia, a la llista nerazzurra", "it": "L'Inter valuta Donnarumma: il capitano dell'Italia nella lista nerazzurra", "zh": "国际米兰评估唐纳鲁马：意大利队长进入蓝黑名单"}},
-  {"fecha": "2026-12-28", "id": "formose-mendy-angers", "jugador": "Formose Mendy", "tipo": "Cesión", "estado": "Oficial", "desde": "Lorient", "hacia": "Angers", "equipos": ["angers-sco", "fc-lorient"], "titular": {"es": "Mendy al Angers: un central sin minutos para una defensa que se hunde", "en": "Mendy to Angers: a centre-back without minutes for a sinking defence", "fr": "Mendy à Angers: un central sans minutes pour une défense qui coule", "de": "Mendy nach Angers: Ein Innenverteidiger ohne Minuten für eine sinkende Abwehr", "ca": "Mendy a l'Angers: un central sense minuts per a una defensa que s'enfonsa", "it": "Mendy all'Angers: un centrale senza minuti per una difesa che affonda", "zh": "门迪加盟昂热：为下沉防线找来一名没有出场时间的中卫"}},
-  {"fecha": "2026-12-28", "id": "endrick-milan", "jugador": "Endrick", "tipo": "Salida", "estado": "Rumor", "desde": "Real Madrid", "hacia": "Milan", "equipos": ["ac-milan", "real-madrid"], "titular": {"es": "El Milan insiste por Endrick y el Real Madrid cierra la puerta de enero", "en": "Milan keep pushing for Endrick and Real Madrid shut the January door", "fr": "Milan insiste pour Endrick et le Real Madrid ferme la porte de janvier", "de": "Milan drängt bei Endrick und Real Madrid schließt die Januar-Tür", "ca": "El Milan insisteix per Endrick i el Real Madrid tanca la porta de gener", "it": "Il Milan insiste per Endrick e il Real Madrid chiude la porta di gennaio", "zh": "米兰坚持追求恩德里克，皇家马德里关上1月的大门"}},
-  {"fecha": "2026-12-28", "id": "eder-garcia-athletic-club", "jugador": "Eder García", "tipo": "Cesión", "estado": "Oficial", "desde": "Córdoba", "hacia": "Athletic Club", "equipos": ["athletic-club"], "titular": {"es": "Eder García vuelve al Athletic: la cláusula que la lesión de Prados activó", "en": "Eder García returns to Athletic: the clause Prados's injury activated", "fr": "Eder García revient à l'Athletic: la clause que la blessure de Prados a activée", "de": "Eder García kehrt zu Athletic zurück: die Klausel, die Prados' Verletzung aktivierte", "ca": "Eder García torna a l'Athletic: la clàusula que la lesió de Prados va activar", "it": "Eder García torna all'Athletic: la clausola che l'infortunio di Prados ha attivato", "zh": "埃德尔·加西亚回归毕尔巴鄂竞技：普拉多斯受伤激活的条款"}},
-  {"fecha": "2026-12-28", "id": "cody-gakpo-tottenham", "jugador": "Cody Gakpo", "tipo": "Salida", "estado": "Rumor", "desde": "Liverpool", "hacia": "Tottenham", "equipos": ["liverpool", "tottenham-hotspur"], "titular": {"es": "Gakpo marcó dos al Tottenham y ahora suena para el Tottenham", "ca": "Gakpo va marcar dos al Tottenham i ara sona per al Tottenham", "de": "Gakpo traf zweimal gegen Tottenham und wird jetzt mit Tottenham in Verbindung gebracht", "en": "Gakpo scored twice against Tottenham and now is linked with Tottenham", "fr": "Gakpo a marqué deux fois contre Tottenham et maintenant il est annoncé à Tottenham", "it": "Gakpo ha segnato due gol al Tottenham e ora è accostato al Tottenham", "zh": "加克波对热刺打进两球，如今与热刺传出绯闻"}},
-  {"fecha": "2026-12-28", "id": "artem-dovbyk-valencia", "jugador": "Artem Dovbyk", "tipo": "Cesión", "estado": "Rumor", "desde": "Roma (cedido en el Bolonia)", "hacia": "Valencia", "equipos": ["bologna", "roma", "valencia-cf"], "titular": {"es": "El Valencia pone la primera oferta por Dovbyk y la Roma pide un peaje extra", "en": "Valencia make their first offer for Dovbyk and Roma ask for an extra fee", "fr": "Valence fait sa première offre pour Dovbyk et la Roma demande un péage supplémentaire", "de": "Valencia legt erstes Angebot für Dovbyk vor, Roma verlangt eine Extragebühr", "ca": "El València fa la primera oferta per Dovbyk i la Roma demana un peatge extra", "it": "Il Valencia presenta la prima offerta per Dovbyk e la Roma chiede un pedaggio extra", "zh": "瓦伦西亚为多夫比克送上首份报价，罗马要求额外费用"}},
-  {"fecha": "2026-12-28", "id": "amad-diallo-milan", "jugador": "Amad Diallo", "tipo": "Salida", "estado": "Rumor", "desde": "Manchester United", "hacia": "Milan o Atlético de Madrid", "equipos": ["ac-milan", "atletico-de-madrid", "manchester-united"], "titular": {"es": "Amad Diallo, talento en pausa: Milan y Atlético miran a Old Trafford", "ca": "Amad Diallo, talent en pausa: Milan i Atlético miren Old Trafford", "de": "Amad Diallo, Talent in Pause: Milan und Atletico schauen nach Old Trafford", "en": "Amad Diallo, talent on pause: Milan and Atletico look at Old Trafford", "fr": "Amad Diallo, talent en pause : Milan et l'Atlético regardent Old Trafford", "it": "Amad Diallo, talento in pausa: Milan e Atlético guardano Old Trafford", "zh": "阿马德·迪亚洛：天赋暂停，米兰和马竞注视老特拉福德"}},
-  {"fecha": "2026-12-28", "id": "alejandro-garnacho-roma", "jugador": "Alejandro Garnacho", "tipo": "Cesión", "estado": "Rumor", "desde": "Chelsea (cedido en el Aston Villa)", "hacia": "Roma", "equipos": ["aston-villa", "chelsea", "roma"], "titular": {"es": "Garnacho busca salida y la Roma vuelve a aparecer en su camino", "en": "Garnacho looks for a way out and Roma appear in his path again", "fr": "Garnacho cherche une sortie et la Roma réapparaît sur son chemin", "de": "Garnacho sucht einen Ausweg und die Roma taucht wieder in seinem Weg auf", "ca": "Garnacho busca sortida i la Roma torna a aparèixer en el seu camí", "it": "Garnacho cerca un'uscita e la Roma riappare sul suo cammino", "zh": "加纳乔寻找出路，罗马再次出现在他的道路上"}},
-  {"fecha": "2026-12-27", "id": "rayan-ait-nouri-juventus", "jugador": "Rayan Aït-Nouri", "tipo": "Cesión", "estado": "Rumor", "desde": "Manchester City", "hacia": "Juventus", "equipos": ["juventus", "manchester-city"], "titular": {"es": "La Juventus busca la cesión de Aït-Nouri, sin minutos en el City", "en": "Juventus chase a loan for Aït-Nouri, frozen out at City", "fr": "La Juventus cherche le prêt d'Aït-Nouri, sans minutes à City", "de": "Juventus sucht die Leihe von Aït-Nouri, ohne Minuten bei City", "ca": "La Juventus busca la cessió d'Aït-Nouri, sense minuts al City", "it": "La Juventus cerca il prestito di Aït-Nouri, senza minuti al City", "zh": "尤文图斯寻求租借艾特-努里，他在曼城没有出场时间"}},
-  {"fecha": "2026-12-27", "id": "juan-carlos-arana-oviedo", "jugador": "Juan Carlos Arana", "tipo": "Fichaje", "estado": "Oficial", "desde": "Racing de Santander", "hacia": "Real Oviedo", "equipos": ["racing-de-santander"], "titular": {"es": "Raúl ya tiene su nueve: Arana cambia Santander por Oviedo hasta 2029", "en": "Raúl has his number nine: Arana swaps Santander for Oviedo until 2029", "fr": "Raúl tient son numéro neuf: Arana quitte Santander pour Oviedo jusqu'en 2029", "de": "Raúl hat seine Nummer neun: Arana wechselt von Santander nach Oviedo bis 2029", "ca": "Raúl ja té el seu nou: Arana canvia Santander per Oviedo fins al 2029", "it": "Raúl ha il suo numero nove: Arana lascia Santander per Oviedo fino al 2029", "zh": "劳尔的中锋到了：阿拉纳离开桑坦德，加盟奥维耶多至2029年"}},
-  {"fecha": "2026-12-27", "id": "dominik-prpic-levante", "jugador": "Dominik Prpić", "tipo": "Cesión", "estado": "Oficial", "desde": "Oporto", "hacia": "Levante", "equipos": ["levante-ud"], "titular": {"es": "Oficial: Prpić refuerza la defensa del Levante cedido por el Oporto, con opción de 7 millones", "en": "Official: Prpić strengthens Levante's defence on loan from Porto, with a 7 million option", "fr": "Officiel: Prpić renforce la défense de Levante en prêt de Porto, option de 7 millions", "de": "Offiziell: Prpić verstärkt Levantes Abwehr leihweise von Porto, Option über 7 Millionen", "ca": "Oficial: Prpić reforça la defensa del Llevant cedit per l'Oporto, opció de 7 milions", "it": "Ufficiale: Prpić rafforza la difesa del Levante in prestito dal Porto, opzione da 7 milioni", "zh": "官方：普尔皮奇从波尔图租借加盟莱万特，附带700万欧元选项"}},
-  {"fecha": "2026-12-27", "id": "alexander-sorloth-fenerbahce", "jugador": "Alexander Sørloth", "tipo": "Salida", "estado": "Rumor", "desde": "Atlético de Madrid", "hacia": "Fenerbahçe o Juventus", "equipos": ["atletico-de-madrid", "juventus"], "titular": {"es": "El Fenerbahçe toma la delantera por Sørloth para tapar el hueco de Lukaku; la Juventus pregunta", "en": "Fenerbahçe move ahead for Sørloth to fill Lukaku's gap; Juventus ask", "fr": "Fenerbahçe prend l'avantage pour Sørloth afin de combler le vide de Lukaku; la Juventus se renseigne", "de": "Fenerbahçe prescht für Sørloth vor, um Lukakus Lücke zu füllen; Juventus fragt an", "ca": "El Fenerbahçe pren la davantera per Sørloth per tapar el forat de Lukaku; la Juventus pregunta", "it": "Il Fenerbahçe passa avanti per Sørloth per tappare il vuoto di Lukaku; la Juventus chiede", "zh": "费内巴切抢占先机追求瑟洛特填补卢卡库空缺；尤文图斯已询问"}},
-  {"fecha": "2026-12-26", "id": "mauro-arambarri-osasuna", "jugador": "Mauro Arambarri", "tipo": "Cesión", "estado": "Muy cerca", "desde": "River Plate", "hacia": "Osasuna", "equipos": ["ca-osasuna"], "titular": {"es": "Arambarri, muy cerca de Osasuna: principio de acuerdo con River y un fleco por cerrar", "en": "Arambarri very close to Osasuna: agreement in principle with River and one loose end", "fr": "Arambarri très proche d'Osasuna: accord de principe avec River et un détail à fermer", "de": "Arambarri ganz nah bei Osasuna: grundsätzliche Einigung mit River und ein loser Faden", "ca": "Arambarri, molt a prop de l'Osasuna: principi d'acord amb River i un serrell per tancar", "it": "Arambarri vicinissimo all'Osasuna: accordo di principio con il River e un dettaglio da chiudere", "zh": "阿拉姆巴里非常接近奥萨苏纳：与河床达成原则协议，还剩一个尾巴"}},
-  {"fecha": "2026-12-24", "id": "richarlison-trabzonspor", "jugador": "Richarlison", "tipo": "Fichaje", "estado": "Oficial", "desde": "Tottenham", "hacia": "Trabzonspor", "equipos": ["tottenham-hotspur"], "titular": {"es": "Oficial: Richarlison deja el Tottenham y el 1 de enero jugará en el Trabzonspor", "ca": "Oficial: Richarlison deixa el Tottenham i l'1 de gener jugarà al Trabzonspor", "de": "Offiziell: Richarlison verlässt Tottenham und spielt ab 1. Januar für Trabzonspor", "en": "Official: Richarlison leaves Tottenham and will play for Trabzonspor from 1 January", "fr": "Officiel: Richarlison quitte Tottenham et jouera à Trabzonspor dès le 1er janvier", "it": "Ufficiale: Richarlison lascia il Tottenham e il 1° gennaio giocherà nel Trabzonspor", "zh": "官方：理查利森离开热刺，1月1日起效力特拉布宗体育"}},
-  {"fecha": "2026-12-21", "id": "sergio-akieme-malaga", "jugador": "Sergio Akieme", "tipo": "Cesión", "estado": "Oficial", "desde": "Stade de Reims", "hacia": "Málaga", "equipos": ["malaga-cf"], "titular": {"es": "Oficial: Akieme refuerza al Málaga cedido por el Stade de Reims tras pasar el reconocimiento", "en": "Official: Akieme strengthens Málaga on loan from Stade de Reims after passing his medical", "fr": "Officiel: Akieme renforce Málaga en prêt du Stade de Reims après sa visite médicale", "de": "Offiziell: Akieme verstärkt Málaga leihweise von Stade de Reims nach Medizincheck", "ca": "Oficial: Akieme reforça el Màlaga cedit per l'Stade de Reims després del reconeixement", "it": "Ufficiale: Akieme rafforza il Málaga in prestito dallo Stade de Reims dopo le visite mediche", "zh": "官方：阿基耶梅从兰斯租借加盟马拉加，体检已通过"}}
+  {
+   "fecha": "2026-12-31",
+   "id": "courtois-esguince-tobillo-real-madrid",
+   "jugador": "Thibaut Courtois",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Real Madrid",
+   "hacia": "Real Madrid",
+   "equipos": [
+    "real-madrid"
+   ],
+   "url": "https://www.flashscore.es/noticias/futbol-real-madrid-courtois-lesion-ultimo-entrenamiento-2026/2icFgb1B/",
+   "titular": {
+    "es": "Courtois sufre un esguince de tobillo y Lunin apunta a titular ante el Getafe",
+    "en": "Courtois sprains ankle as Lunin lines up to start against Getafe",
+    "fr": "Courtois se tord la cheville, Lunin pressenti titulaire contre Getafe",
+    "de": "Courtois mit Bänderdehnung im Knöchel, Lunin wohl gegen Getafe im Tor",
+    "ca": "Courtois pateix un esquinç de turmell i Lunin apunta a titular davant el Getafe",
+    "it": "Courtois si distorce la caviglia, Lunin pronto a partire titolare col Getafe",
+    "zh": "库尔图瓦脚踝扭伤，卢宁有望对赫塔费首发"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "daniel-farke-renovacion-leeds",
+   "jugador": "Daniel Farke",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Leeds United",
+   "hacia": "Leeds United",
+   "equipos": [
+    "leeds-united"
+   ],
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-signs-new-contract-with-leeds-united",
+   "titular": {
+    "es": "Farke renueva con el Leeds hasta 2029 con el equipo quinto en Premier",
+    "en": "Farke signs new Leeds contract until 2029 with team fifth in Premier League",
+    "fr": "Farke prolonge à Leeds jusqu’en 2029, équipe cinquième de Premier League",
+    "de": "Farke verlängert bei Leeds bis 2029, Team Fünfter in der Premier League",
+    "ca": "Farke renova amb el Leeds fins al 2029 amb l’equip cinquè a la Premier",
+    "it": "Farke rinnova con il Leeds fino al 2029, squadra quinta in Premier League",
+    "zh": "法尔克与利兹联续约至2029年，球队位居英超第五"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "vitinha-cagliari",
+   "jugador": "Vitinha",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "Genoa",
+   "hacia": "Cagliari",
+   "equipos": [
+    "cagliari",
+    "genoa"
+   ],
+   "titular": {
+    "es": "Vitinha entra en la recta final hacia el Cagliari: cesión con obligación de compra de 5 millones",
+    "en": "Vitinha enters the final stretch towards Cagliari: loan with 5 million purchase obligation",
+    "fr": "Vitinha entre dans la dernière ligne droite vers Cagliari : prêt avec obligation d'achat de 5 millions",
+    "de": "Vitinha im Endspurt Richtung Cagliari: Leihe mit Kaufpflicht über 5 Millionen",
+    "ca": "Vitinha entra en la recta final cap al Cagliari: cessió amb obligació de compra de 5 milions",
+    "it": "Vitinha entra nelle battute finali verso il Cagliari: prestito con obbligo di riscatto da 5 milioni",
+    "zh": "维蒂尼亚转会卡利亚里进入最后阶段：租借附带五百万欧元强制买断"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "vinicius-junior-arsenal",
+   "jugador": "Vinícius Júnior",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Real Madrid",
+   "hacia": "Manchester United o Arsenal",
+   "equipos": [
+    "arsenal",
+    "manchester-united",
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "Vinícius Júnior, entre el Manchester United y el Arsenal: rumor de verano con enero frenado",
+    "en": "Vinícius Júnior between Manchester United and Arsenal: summer rumour with January ruled out",
+    "fr": "Vinícius Júnior entre Manchester United et Arsenal: rumeur d'été, janvier écarté",
+    "de": "Vinícius Júnior zwischen Manchester United und Arsenal: Sommergerücht, Januar vom Tisch",
+    "ca": "Vinícius Júnior, entre el Manchester United i l'Arsenal: rumor d'estiu amb el gener frenat",
+    "it": "Vinícius Júnior tra Manchester United e Arsenal: rumor estivo con gennaio frenato",
+    "zh": "维尼修斯在曼联与阿森纳之间：夏季传闻，1月已被球员踩下刹车"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "sergi-canos-salida-valencia",
+   "jugador": "Sergi Canós",
+   "tipo": "Salida",
+   "estado": "Muy cerca",
+   "desde": "Valencia",
+   "hacia": "Agente libre",
+   "equipos": [
+    "roma",
+    "valencia-cf"
+   ],
+   "titular": {
+    "es": "Sergi Canós, rescisión acordada con el Valencia para hacer sitio al nueve",
+    "en": "Sergi Canós agrees Valencia exit to make room for a striker",
+    "fr": "Sergi Canós, résiliation actée avec Valence pour faire place au buteur",
+    "de": "Sergi Canós, Vertragsauflösung mit Valencia vereinbart, Platz für den Stürmer",
+    "ca": "Sergi Canós, rescissió acordada amb el València per a fer lloc al davanter",
+    "it": "Sergi Canós, risoluzione concordata con il Valencia per fare spazio alla punta",
+    "zh": "塞尔吉·卡诺斯与瓦伦西亚达成解约，为新中锋腾出名额"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "romelu-lukaku-celta",
+   "jugador": "Romelu Lukaku",
+   "tipo": "Fichaje",
+   "estado": "Muy cerca",
+   "desde": "Fenerbahçe",
+   "hacia": "Celta de Vigo",
+   "equipos": [
+    "celta-de-vigo"
+   ],
+   "titular": {
+    "es": "Lukaku acepta bajarse el sueldo y ya tiene acuerdo con el Celta: falta rescindir con el Fenerbahçe",
+    "ca": "Lukaku accepta baixar-se el sou i ja té acord amb el Celta: falta rescindir amb el Fenerbahçe",
+    "de": "Lukaku akzeptiert eine Gehaltssenkung und hat bereits eine Einigung mit Celta: die Auflösung bei Fenerbahçe fehlt noch",
+    "en": "Lukaku accepts a pay cut and already has an agreement with Celta: his Fenerbahçe release is still missing",
+    "fr": "Lukaku accepte de baisser son salaire et a déjà un accord avec le Celta: il manque la résiliation avec Fenerbahçe",
+    "it": "Lukaku accetta di abbassarsi lo stipendio e ha già un accordo con il Celta: manca la rescissione con il Fenerbahçe",
+    "zh": "卢卡库接受降薪并已与塞尔塔达成协议：还差与费内巴切解约"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "rayan-ait-nouri-juventus",
+   "jugador": "Rayan Aït-Nouri",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Manchester City",
+   "hacia": "Juventus (Roma y Atlético atentos)",
+   "equipos": [
+    "juventus",
+    "manchester-city",
+    "roma"
+   ],
+   "titular": {
+    "es": "La Juventus contacta con el City por Aït-Nouri: quiere cesión y el City prefiere vender",
+    "en": "Juventus contact City over Aït-Nouri: they want a loan and City prefer to sell",
+    "fr": "La Juventus contacte City pour Aït-Nouri : prêt souhaité, City préfère vendre",
+    "de": "Juventus kontaktiert City wegen Aït-Nouri: Leihe gewünscht, City will verkaufen",
+    "ca": "La Juventus contacta amb el City per Aït-Nouri: vol cessió i el City prefereix vendre",
+    "it": "La Juventus contatta il City per Aït-Nouri: vuole il prestito, il City preferisce vendere",
+    "zh": "尤文图斯就艾特-努里联系曼城：希望租借，曼城更想出售"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "nico-schlotterbeck-manchester-united",
+   "jugador": "Nico Schlotterbeck",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Borussia Dortmund",
+   "hacia": "Manchester United",
+   "equipos": [
+    "borussia-dortmund",
+    "manchester-united"
+   ],
+   "titular": {
+    "es": "Schlotterbeck tiene precio de portazo: más de 80 millones o nada en enero",
+    "en": "Schlotterbeck carries a door-slamming price: over 80 million in January or nothing",
+    "fr": "Schlotterbeck a un prix de porte claquée : plus de 80 millions en janvier, sinon rien",
+    "de": "Schlotterbeck hat einen Türknall-Preis: über 80 Millionen im Januar oder gar nichts",
+    "ca": "Schlotterbeck té preu de cop de porta: més de 80 milions al gener o res",
+    "it": "Schlotterbeck ha un prezzo da porta sbattuta: oltre 80 milioni a gennaio o niente",
+    "zh": "施洛特贝克的标价像一扇摔上的门：1月超过8000万，否则免谈"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "nick-woltemade-juventus",
+   "jugador": "Nick Woltemade",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Newcastle United",
+   "hacia": "Juventus",
+   "equipos": [
+    "juventus",
+    "newcastle-united"
+   ],
+   "titular": {
+    "es": "Woltemade se planta: quiere quedarse en la Juventus y Turín ya hace cuentas",
+    "en": "Woltemade makes his stand: he wants to stay at Juventus and Turin is doing the maths",
+    "fr": "Woltemade se positionne : il veut rester à la Juventus et Turin fait déjà ses comptes",
+    "de": "Woltemade bezieht Stellung: Er will bei Juventus bleiben und Turin rechnet schon",
+    "ca": "Woltemade es planta: vol quedar-se a la Juventus i Torí ja fa comptes",
+    "it": "Woltemade si schiera: vuole restare alla Juventus e Torino fa già i conti",
+    "zh": "沃尔特马德亮明态度：想留在尤文图斯，都灵已经开始算账"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "mo-missanga-chelsea",
+   "jugador": "Mo Missanga",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Oxford United",
+   "hacia": "Chelsea",
+   "equipos": [
+    "arsenal",
+    "chelsea",
+    "leeds-united"
+   ],
+   "titular": {
+    "es": "El Chelsea insiste por Mo Missanga y el Oxford le cierra la puerta una y otra vez",
+    "en": "Chelsea keep pushing for Mo Missanga and Oxford keep slamming the door",
+    "fr": "Chelsea insiste pour Mo Missanga et Oxford lui ferme la porte encore et encore",
+    "de": "Chelsea drängt bei Mo Missanga weiter und Oxford schlägt die Tür immer wieder zu",
+    "ca": "El Chelsea insisteix per Mo Missanga i l'Oxford li tanca la porta una vegada i una altra",
+    "it": "Il Chelsea insiste per Mo Missanga e l'Oxford gli chiude la porta una volta dopo l'altra",
+    "zh": "切尔西紧追莫·米桑加，牛津联一次次把门关上"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "max-dowman-renovacion-arsenal",
+   "jugador": "Max Dowman",
+   "tipo": "Renovación",
+   "estado": "Oficial",
+   "desde": "Arsenal",
+   "hacia": "Arsenal",
+   "equipos": [
+    "arsenal"
+   ],
+   "titular": {
+    "es": "Oficial: Max Dowman firma su primer contrato profesional con el Arsenal hasta 2029",
+    "en": "Official: Max Dowman signs first professional contract with Arsenal until 2029",
+    "fr": "Officiel : Max Dowman signe son premier contrat professionnel avec Arsenal jusqu'en 2029",
+    "de": "Offiziell: Max Dowman unterschreibt ersten Profivertrag bei Arsenal bis 2029",
+    "ca": "Oficial: Max Dowman firma el seu primer contracte professional amb l'Arsenal fins al 2029",
+    "it": "Ufficiale: Max Dowman firma il primo contratto professionistico con l'Arsenal fino al 2029",
+    "zh": "官方：马克斯·道曼与阿森纳签下首份职业合同，至2029年"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "mario-hermoso-baja-roma-frosinone",
+   "jugador": "Mario Hermoso",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Roma",
+   "hacia": "Roma",
+   "equipos": [
+    "roma"
+   ],
+   "url": "https://www.romagiallorossa.it/notizie-as-roma/roma-rinnovo-hermoso-ma-festa-rinviata-salta-il-frosinone-per-infiammazione-muscolare-obiettivo-milan-sorriso-wesley.html",
+   "titular": {
+    "es": "Hermoso se pierde el Roma-Frosinone tras renovar y apunta al Milan",
+    "en": "Hermoso to miss Roma-Frosinone after renewing, targeting Milan return",
+    "fr": "Hermoso absent contre Frosinone après sa prolongation, vise Milan",
+    "de": "Hermoso verpasst Roma-Frosinone nach Verlängerung, Ziel Milan",
+    "ca": "Hermoso es perd el Roma-Frosinone després de renovar i apunta al Milan",
+    "it": "Hermoso salta Roma-Frosinone dopo il rinnovo, obiettivo Milan",
+    "zh": "埃尔莫索续约后缺席罗马对弗罗西诺内，目标米兰复出"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "marcus-thuram-tottenham",
+   "jugador": "Marcus Thuram",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Inter",
+   "hacia": "Tottenham",
+   "equipos": [
+    "ac-milan",
+    "arsenal",
+    "chelsea",
+    "inter",
+    "manchester-united",
+    "tottenham-hotspur"
+   ],
+   "titular": {
+    "es": "El Tottenham mira a Marcus Thuram y el puente tiene nombre propio",
+    "en": "Tottenham are watching Marcus Thuram and the bridge has a name",
+    "fr": "Tottenham surveille Marcus Thuram et le pont a un nom",
+    "de": "Tottenham beobachtet Marcus Thuram und die Brücke hat einen Namen",
+    "ca": "El Tottenham vigila Marcus Thuram i el pont té nom propi",
+    "it": "Il Tottenham osserva Marcus Thuram e il ponte ha un nome",
+    "zh": "热刺盯上马库斯·图拉姆，这座桥有名字"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "marcus-rashford-bayern-munich",
+   "jugador": "Marcus Rashford",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Manchester United",
+   "hacia": "Bayern Múnich",
+   "equipos": [
+    "bayern-munich",
+    "manchester-united",
+    "sunderland"
+   ],
+   "titular": {
+    "es": "Pochettino frena el Bayern-Rashford: «Es nuestro jugador»",
+    "en": "Pochettino halts Bayern-Rashford: 'He is our player'",
+    "fr": "Pochettino freine Bayern-Rashford: «C'est notre joueur»",
+    "de": "Pochettino bremst Bayern-Rashford: „Er ist unser Spieler“",
+    "ca": "Pochettino frena el Bayern-Rashford: «És el nostre jugador»",
+    "it": "Pochettino frena Bayern-Rashford: «È un nostro giocatore»",
+    "zh": "波切蒂诺叫停拜仁与拉什福德：“他是我们的球员”"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "ludovic-ajorque-olympique-lyon",
+   "jugador": "Ludovic Ajorque",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Stade Brestois 29",
+   "hacia": "Olympique Lyon",
+   "equipos": [
+    "olympique-lyonnais",
+    "rc-lens",
+    "stade-brestois",
+    "stade-rennais"
+   ],
+   "titular": {
+    "es": "El Lyon busca un nueve y pone los ojos en Ajorque, el gigante del Brest",
+    "en": "Lyon need a striker and have their eye on Ajorque, Brest's giant",
+    "fr": "Lyon cherche un neuf et regarde vers Ajorque, le géant de Brest",
+    "de": "Lyon sucht einen Neuner und schaut auf Ajorque, den Riesen aus Brest",
+    "ca": "El Lió busca un nou i posa els ulls en Ajorque, el gegant del Brest",
+    "it": "Il Lione cerca un nove e guarda ad Ajorque, il gigante del Brest",
+    "zh": "里昂寻找中锋，目光投向布雷斯特巨人阿约克"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "kevin-de-bruyne-psv",
+   "jugador": "Kevin De Bruyne",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Napoli",
+   "hacia": "PSV Eindhoven (Paris FC atrás)",
+   "equipos": [
+    "napoli",
+    "paris-fc"
+   ],
+   "titular": {
+    "es": "De Bruyne solo quiere el PSV y el club neerlandés sube hasta la cifra del Napoli",
+    "ca": "De Bruyne només vol el PSV i el club neerlandès puja fins a la xifra del Napoli",
+    "de": "De Bruyne will nur PSV, und der niederländische Klub steigt auf Napolis Summe",
+    "en": "De Bruyne only wants PSV and the Dutch club rise to Napoli's figure",
+    "fr": "De Bruyne ne veut que le PSV et le club néerlandais monte au prix de Naples",
+    "it": "De Bruyne vuole solo il PSV e il club olandese sale fino alla cifra del Napoli",
+    "zh": "德布劳内只想去埃因霍温，荷兰俱乐部涨价至那不勒斯要价"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "kenan-yildiz-arsenal",
+   "jugador": "Kenan Yıldız",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Juventus",
+   "hacia": "Paris Saint-Germain (Arsenal atento)",
+   "equipos": [
+    "arsenal",
+    "juventus",
+    "paris-saint-germain"
+   ],
+   "titular": {
+    "es": "Yıldız y el PSG: contacto abierto y todavía ninguna oferta",
+    "en": "Yıldız and PSG: contact open, still no offer on the table",
+    "fr": "Yıldız et le PSG : contact ouvert, toujours aucune offre",
+    "de": "Yıldız und PSG: Kontakt offen, noch immer kein Angebot",
+    "ca": "Yıldız i el PSG: contacte obert i encara cap oferta",
+    "it": "Yıldız e PSG: contatto aperto e ancora nessuna offerta",
+    "zh": "伊尔迪兹与巴黎圣日耳曼：已有接触，正式报价仍未到来"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "jeremie-frimpong-borussia-dortmund",
+   "jugador": "Jeremie Frimpong",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Liverpool",
+   "hacia": "Borussia Dortmund",
+   "equipos": [
+    "borussia-dortmund",
+    "liverpool"
+   ],
+   "titular": {
+    "es": "Frimpong se enfría para el Dortmund: su plan pasa por seguir en el Liverpool",
+    "en": "Frimpong move cools for Dortmund as he plans to stay at Liverpool",
+    "fr": "Frimpong se refroidit pour Dortmund: son plan passe par Liverpool",
+    "de": "Frimpong kühlt für den BVB ab: Sein Plan heißt Liverpool",
+    "ca": "Frimpong es refreda per al Dortmund: el seu pla passa per seguir al Liverpool",
+    "it": "Frimpong si raffredda per il Dortmund: il suo piano passa dal Liverpool",
+    "zh": "弗林蓬转会多特蒙德降温：他的计划是留在利物浦"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "jean-philippe-mateta-manchester-united",
+   "jugador": "Jean-Philippe Mateta",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Crystal Palace",
+   "hacia": "Manchester United",
+   "equipos": [
+    "crystal-palace",
+    "manchester-united"
+   ],
+   "titular": {
+    "es": "Mateta mira a Old Trafford y el Palace cierra la puerta con llave",
+    "en": "Mateta eyes Old Trafford and Palace slam the door shut",
+    "fr": "Mateta regarde vers Old Trafford et le Palace verrouille la porte",
+    "de": "Mateta schielt nach Old Trafford und Palace verriegelt die Tür",
+    "ca": "Mateta mira cap a Old Trafford i el Palace tanca la porta amb clau",
+    "it": "Mateta guarda a Old Trafford e il Palace chiude la porta a chiave",
+    "zh": "马特塔心向老特拉福德，水晶宫把大门锁死"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "igor-matanovic-bayern",
+   "jugador": "Igor Matanović",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "SC Freiburg",
+   "hacia": "Bayern Múnich o Manchester United",
+   "equipos": [
+    "bayern-munich",
+    "manchester-united",
+    "sc-freiburg"
+   ],
+   "titular": {
+    "es": "Bayern y United se fijan en Matanović, el goleador que el Friburgo no quiere soltar en enero",
+    "ca": "El Bayern i el United es fixen en Matanović, el golejador que el Friburg no vol deixar anar al gener",
+    "de": "Bayern und United wollen Matanović, den Torjäger, den Freiburg im Januar nicht gehen lässt",
+    "en": "Bayern and United eye Matanović, the goalscorer Freiburg refuse to release in January",
+    "fr": "Le Bayern et United visent Matanović, le buteur que Fribourg refuse de lâcher en janvier",
+    "it": "Bayern e United puntano Matanović, il bomber che il Friburgo non vuole lasciare a gennaio",
+    "zh": "拜仁与曼联盯上马塔诺维奇，弗赖堡一月不愿放走这位射手"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "gleison-bremer-liverpool",
+   "jugador": "Gleison Bremer",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Juventus",
+   "hacia": "Liverpool o Tottenham Hotspur",
+   "equipos": [
+    "juventus",
+    "liverpool",
+    "manchester-united",
+    "tottenham-hotspur"
+   ],
+   "titular": {
+    "es": "Liverpool y Tottenham preguntan por Bremer y la Juventus cierra la puerta para enero",
+    "en": "Liverpool and Tottenham ask about Bremer as Juventus shut the January door",
+    "fr": "Liverpool et Tottenham se renseignent sur Bremer, la Juventus ferme la porte pour janvier",
+    "de": "Liverpool und Tottenham fragen bei Bremer an, Juventus schließt die Tür für Januar",
+    "ca": "Liverpool i Tottenham pregunten per Bremer i la Juventus tanca la porta al gener",
+    "it": "Liverpool e Tottenham chiedono di Bremer e la Juventus chiude la porta a gennaio",
+    "zh": "利物浦与热刺询问布雷默，尤文图斯关上冬窗大门"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "giovanni-leoni-debut-premier-liverpool",
+   "jugador": "Giovanni Leoni",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Liverpool",
+   "hacia": "Liverpool",
+   "equipos": [
+    "liverpool"
+   ],
+   "url": "https://www.koptalk.com/liverpool-fc-news/liverpool-fc-morning-briefing-31-december-2026/",
+   "titular": {
+    "es": "Leoni debuta en Premier tras más de 15 meses fuera por el cruzado",
+    "en": "Leoni makes Premier League debut after more than 15 months out with ACL injury",
+    "fr": "Leoni débute en Premier League après plus de 15 mois d'absence",
+    "de": "Leoni feiert Premier-League-Debüt nach über 15 Monaten Kreuzbandpause",
+    "ca": "Leoni debuta a la Premier després de més de 15 mesos fora pel creuat",
+    "it": "Leoni esordisce in Premier dopo oltre 15 mesi fuori per il crociato",
+    "zh": "莱奥尼十字韧带伤停逾15个月后完成英超首秀"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "franco-mastantuono-napoli",
+   "jugador": "Franco Mastantuono",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Real Madrid",
+   "hacia": "Napoli o Como (cesión)",
+   "equipos": [
+    "como",
+    "fiorentina",
+    "napoli",
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "Mastantuono, entre Nápoles y Como: dos italianos pelean por su cesión",
+    "ca": "Mastantuono, entre Nàpols i Como: dos italians lluiten per la seva cessió",
+    "de": "Mastantuono zwischen Neapel und Como: Zwei italienische Klubs kämpfen um seine Leihe",
+    "en": "Mastantuono, between Naples and Como: two Italian clubs fight for his loan",
+    "fr": "Mastantuono, entre Naples et Côme : deux clubs italiens se disputent son prêt",
+    "it": "Mastantuono, tra Napoli e Como: due italiane si contendono il suo prestito",
+    "zh": "马斯坦托诺在那不勒斯与科莫之间：两家意大利俱乐部争夺他的租借"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "florian-thauvin-rechaza-besiktas-lens",
+   "jugador": "Florian Thauvin",
+   "tipo": "Plantilla",
+   "estado": "Rumor",
+   "desde": "RC Lens",
+   "hacia": "RC Lens",
+   "equipos": [
+    "rc-lens"
+   ],
+   "url": "https://www.lefigaro.fr/sports/football/transferts/mercato-la-folle-rumeur-de-bruyne-au-paris-fc-bellingham-prolonge-au-real-les-infos-a-retenir-mercredi-20261230",
+   "titular": {
+    "es": "Thauvin rechaza al Besiktas y se queda como capitán del Lens este invierno",
+    "en": "Thauvin turns down Besiktas and stays as Lens captain this winter",
+    "fr": "Thauvin refuse Besiktas et reste capitaine de Lens cet hiver",
+    "de": "Thauvin lehnt Besiktas ab und bleibt im Winter Kapitän von Lens",
+    "ca": "Thauvin rebutja el Besiktas i es queda com a capità del Lens aquest hivern",
+    "it": "Thauvin rifiuta il Besiktas e resta capitano del Lens quest'inverno",
+    "zh": "托万拒绝贝西克塔斯，今冬继续担任朗斯队长"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "federico-chiesa-roma",
+   "jugador": "Federico Chiesa",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Liverpool",
+   "hacia": "AS Roma",
+   "equipos": [
+    "liverpool",
+    "roma"
+   ],
+   "titular": {
+    "es": "Chiesa marca con el Liverpool y la Roma se enfría: ofrecido, pero fuera de su lista",
+    "en": "Chiesa scores for Liverpool as Roma cool: offered, but off their list",
+    "fr": "Chiesa marque avec Liverpool et la Roma refroidit : proposé, mais hors de sa liste",
+    "de": "Chiesa trifft für Liverpool, die Roma kühlt ab: angeboten, aber nicht auf ihrer Liste",
+    "ca": "Chiesa marca amb el Liverpool i la Roma es refreda: ofert, però fora de la seva llista",
+    "it": "Chiesa segna con il Liverpool e la Roma si raffredda: proposto, ma fuori dalla sua lista",
+    "zh": "基耶萨为利物浦进球，罗马却降温：已被推荐，却不在名单上"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "faitout-maouassa-angers",
+   "jugador": "Faitout Maouassa",
+   "tipo": "Fichaje",
+   "estado": "Muy cerca",
+   "desde": "Agente libre",
+   "hacia": "Angers SCO",
+   "equipos": [
+    "angers-sco"
+   ],
+   "titular": {
+    "es": "Maouassa convence a prueba en Angers y Boissier ya lo da por fichado",
+    "ca": "Maouassa convenç a prova a l'Angers i Boissier ja el dona per fitxat",
+    "de": "Maouassa überzeugt im Probetraining in Angers und Boissier zählt ihn schon dazu",
+    "en": "Maouassa convinces on trial at Angers and Boissier already counts him in",
+    "fr": "Maouassa convainc à l'essai à Angers et Boissier le compte déjà dans l'équipe",
+    "it": "Maouassa convince in prova all'Angers e Boissier lo considera già dei loro",
+    "zh": "马乌萨试训打动昂热，布瓦西耶已把他视为队中一员"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "bradley-barcola-retirado-lesionado-liverpool",
+   "jugador": "Bradley Barcola",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Liverpool",
+   "hacia": "Liverpool",
+   "equipos": [
+    "liverpool"
+   ],
+   "url": "https://www.thisisanfield.com/2026/12/aston-villa-2-5-liverpool-reds-come-back-to-finish-2026-in-style/",
+   "titular": {
+    "es": "Barcola se retira lesionado en la goleada del Liverpool al Aston Villa",
+    "en": "Barcola forced off injured in Liverpool rout at Aston Villa",
+    "fr": "Barcola sort blessé lors du festival de Liverpool à Aston Villa",
+    "de": "Barcola verletzt ausgewechselt beim Liverpool-Kantersieg bei Aston Villa",
+    "ca": "Barcola es retira lesionat en la golejada del Liverpool a l'Aston Villa",
+    "it": "Barcola fuori per infortunio nella goleada del Liverpool ad Aston Villa",
+    "zh": "巴尔科拉在利物浦大胜阿斯顿维拉一战伤退"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "artem-dovbyk-valencia",
+   "jugador": "Artem Dovbyk",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "Roma (cedido en el Bolonia)",
+   "hacia": "Valencia",
+   "equipos": [
+    "bologna",
+    "levante-ud",
+    "roma",
+    "valencia-cf"
+   ],
+   "titular": {
+    "es": "Acuerdo verbal Roma-Valencia por Dovbyk: cesión de medio millón y opción de 17 millones",
+    "en": "Verbal Roma-Valencia agreement for Dovbyk: half-million loan and 17 million option",
+    "fr": "Accord verbal Roma-Valence pour Dovbyk : prêt d'un demi-million et option à 17 millions",
+    "de": "Mündliche Einigung Roma-Valencia über Dovbyk: halbe Million Leihe und 17-Millionen-Option",
+    "ca": "Acord verbal Roma-València per Dovbyk: cessió de mig milió i opció de 17 milions",
+    "it": "Accordo verbale Roma-Valencia per Dovbyk: prestito da mezzo milione e opzione da 17 milioni",
+    "zh": "罗马与瓦伦西亚就多夫比克达成口头协议：50万租借费加1700万选项"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "andre-napoli",
+   "jugador": "André",
+   "tipo": "Fichaje",
+   "estado": "Oficial",
+   "desde": "Corinthians",
+   "hacia": "Napoli",
+   "equipos": [
+    "napoli"
+   ],
+   "titular": {
+    "es": "Oficial: André ya es del Napoli, dorsal 39 y contrato hasta 2032",
+    "en": "Official: André is a Napoli player, number 39 and a contract to 2032",
+    "fr": "Officiel : André est un joueur de Naples, numéro 39 et contrat jusqu'en 2032",
+    "de": "Offiziell: André ist Neapel-Spieler, Nummer 39 und Vertrag bis 2032",
+    "ca": "Oficial: André ja és del Napoli, dorsal 39 i contracte fins al 2032",
+    "it": "Ufficiale: André è un giocatore del Napoli, numero 39 e contratto fino al 2032",
+    "zh": "官方：安德烈加盟那不勒斯，身穿39号，合同至2032年"
+   }
+  },
+  {
+   "fecha": "2026-12-31",
+   "id": "alejandro-garnacho-roma",
+   "jugador": "Alejandro Garnacho",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Chelsea (cedido en el Aston Villa)",
+   "hacia": "Roma",
+   "equipos": [
+    "aston-villa",
+    "chelsea",
+    "roma"
+   ],
+   "titular": {
+    "es": "La Roma vuelve a por Garnacho y el extremo abre la puerta",
+    "en": "Roma come back for Garnacho and the winger opens the door",
+    "fr": "La Roma revient pour Garnacho et l'ailier ouvre la porte",
+    "de": "Die Roma kommt wieder für Garnacho und der Flügelspieler öffnet die Tür",
+    "ca": "La Roma torna a per Garnacho i l'extrem obre la porta",
+    "it": "La Roma torna per Garnacho e l'esterno apre la porta",
+    "zh": "罗马再次追求加纳乔，这位边锋打开了大门"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "wesley-vuelta-grupo-roma",
+   "jugador": "Wesley",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Roma",
+   "hacia": "Roma",
+   "equipos": [
+    "roma"
+   ],
+   "url": "https://laroma24.it/campionato-campionato/roma-frosinone-mancini-e-hermoso-non-saranno-convocati-pronto-il-ritorno-da-titolare-per-wesley",
+   "titular": {
+    "es": "Wesley vuelve al grupo y Mancini y Hermoso se quedan fuera en la Roma",
+    "en": "Wesley returns to Roma training as Mancini and Hermoso miss out",
+    "fr": "Wesley de retour avec la Roma, Mancini et Hermoso absents",
+    "de": "Wesley zurück im Roma-Training, Mancini und Hermoso fehlen",
+    "ca": "Wesley torna al grup i Mancini i Hermoso queden fora a la Roma",
+    "it": "Wesley torna in gruppo, Mancini e Hermoso fuori nella Roma",
+    "zh": "韦斯利回归罗马合练，曼奇尼与埃尔莫索缺席"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "wesley-fofana-salida-chelsea",
+   "jugador": "Wesley Fofana",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Chelsea",
+   "hacia": "Destino por concretar (venta)",
+   "equipos": [
+    "ac-milan",
+    "chelsea"
+   ],
+   "titular": {
+    "es": "El Chelsea abre la puerta a Fofana: venta en enero si llega la cifra",
+    "en": "Chelsea open the door to Fofana: a January sale if the money is right",
+    "fr": "Chelsea ouvre la porte à Fofana : vente en janvier si le prix convient",
+    "de": "Chelsea öffnet Fofana die Tür: Verkauf im Januar, wenn die Summe stimmt",
+    "ca": "El Chelsea obre la porta a Fofana: venda al gener si arriba la xifra",
+    "it": "Il Chelsea apre la porta a Fofana: cessione a gennaio se arriva la cifra",
+    "zh": "切尔西为福法纳打开大门：1月出价合适就卖"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "vitinha-cagliari",
+   "jugador": "Vitinha",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "Genoa",
+   "hacia": "Cagliari",
+   "equipos": [
+    "cagliari",
+    "genoa",
+    "parma"
+   ],
+   "titular": {
+    "es": "Vitinha, a un paso del Cagliari: cesión de seis meses con compra de 5-6 millones",
+    "en": "Vitinha close to Cagliari: six-month loan with 5-6 million purchase option",
+    "fr": "Vitinha tout proche de Cagliari : prêt de six mois avec option de 5 à 6 millions",
+    "de": "Vitinha kurz vor Cagliari: Sechs Monate Leihe mit Kaufoption von 5 bis 6 Millionen",
+    "ca": "Vitinha, a un pas del Cagliari: cessió de sis mesos amb compra de 5-6 milions",
+    "it": "Vitinha a un passo dal Cagliari: prestito semestrale con riscatto da 5-6 milioni",
+    "zh": "维蒂尼亚接近加盟卡利亚里：租借六个月，买断价五百万至六百万欧元"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "sidny-lopes-cabral-sevilla",
+   "jugador": "Sidny Lopes Cabral",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Trabzonspor",
+   "hacia": "Sevilla",
+   "equipos": [
+    "sevilla-fc"
+   ],
+   "titular": {
+    "es": "El Sevilla pide la cesión de Lopes Cabral, el lateral del gol del Mundial que cubre tres huecos",
+    "en": "Sevilla ask for Lopes Cabral on loan, the World Cup goal full-back who covers three gaps",
+    "fr": "Séville demande le prêt de Lopes Cabral, le latéral du but du Mondial qui couvre trois postes",
+    "de": "Sevilla fragt Leihe von Lopes Cabral an, dem WM-Tor-Außenverteidiger für drei Lücken",
+    "ca": "El Sevilla demana la cessió de Lopes Cabral, el lateral del gol del Mundial que cobreix tres forats",
+    "it": "Il Siviglia chiede il prestito di Lopes Cabral, il terzino del gol mondiale che copre tre vuoti",
+    "zh": "塞维利亚求租洛佩斯·卡布拉尔：世界杯最佳进球边卫一人补三处缺口"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "ryunosuke-sato-eldense",
+   "jugador": "Ryunosuke Sato",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Valencia",
+   "hacia": "CD Eldense",
+   "equipos": [
+    "valencia-cf"
+   ],
+   "titular": {
+    "es": "Sato cambia Mestalla por Elda: el Valencia cede a su joya japonesa al Eldense de Messi",
+    "en": "Sato swaps Mestalla for Elda: Valencia loan their Japanese gem to Messi's Eldense",
+    "fr": "Sato quitte Mestalla pour Elda : Valence prête sa pépite japonaise à l'Eldense de Messi",
+    "de": "Sato tauscht Mestalla gegen Elda: Valencia verleiht sein japanisches Juwel an Messis Eldense",
+    "ca": "Sato canvia Mestalla per Elda: el València cedeix la seua joia japonesa a l'Eldense de Messi",
+    "it": "Sato lascia Mestalla per Elda: il Valencia presta il suo gioiello giapponese all'Eldense di Messi",
+    "zh": "佐藤离开梅斯塔利亚前往埃尔达：瓦伦西亚将日本新星租借给梅西的埃尔登塞"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "rodrygo-vuelta-grupo-real-madrid",
+   "jugador": "Rodrygo",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Real Madrid",
+   "hacia": "Real Madrid",
+   "equipos": [
+    "real-madrid"
+   ],
+   "url": "https://www.soyfutbol.com/ligas/rodrygo-ya-entrena-con-el-grupo-en-el-real-madrid-le-quitara-el-lugar-a-vinicius-20261230-0030.html",
+   "titular": {
+    "es": "Rodrygo completa la sesión con el grupo y apunta a volver con el Madrid",
+    "en": "Rodrygo completes full session with Real Madrid group",
+    "fr": "Rodrygo termine la séance avec le groupe du Real Madrid",
+    "de": "Rodrygo absolviert Einheit mit der Real-Madrid-Mannschaft",
+    "ca": "Rodrygo completa la sessió amb el grup del Real Madrid",
+    "it": "Rodrygo completa la seduta con il gruppo del Real Madrid",
+    "zh": "罗德里戈完成皇马全队合练"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "robin-le-normand-inter",
+   "jugador": "Robin Le Normand",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Atlético de Madrid",
+   "hacia": "Inter",
+   "equipos": [
+    "ac-milan",
+    "atletico-de-madrid",
+    "inter"
+   ],
+   "titular": {
+    "es": "Le Normand, primer nombre del Inter para su defensa: contactos abiertos y pulso con el Atlético",
+    "en": "Le Normand, Inter's first name for their defence: contacts open and a standoff with Atlético",
+    "fr": "Le Normand, premier nom de l'Inter pour sa défense : contacts ouverts et bras de fer avec l'Atlético",
+    "de": "Le Normand, Inters erster Name für die Abwehr: Kontakte offen und Tauziehen mit Atlético",
+    "ca": "Le Normand, primer nom de l'Inter per a la seva defensa: contactes oberts i pols amb l'Atlético",
+    "it": "Le Normand, primo nome dell'Inter per la difesa: contatti aperti e braccio di ferro con l'Atlético",
+    "zh": "勒诺尔芒成国米防线第一选择：已展开接触，与马竞僵持"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "roberto-fernandez-everton",
+   "jugador": "Roberto Fernández",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Espanyol",
+   "hacia": "Everton",
+   "equipos": [
+    "everton",
+    "newcastle-united",
+    "rcd-espanyol"
+   ],
+   "titular": {
+    "es": "Roberto Fernández dice no al Newcastle y el Everton espera: primero, el derbi",
+    "ca": "Roberto Fernández diu no al Newcastle i l'Everton espera: primer, el derbi",
+    "de": "Roberto Fernandez sagt Nein zu Newcastle und Everton wartet: erst das Derby",
+    "en": "Roberto Fernandez says no to Newcastle and Everton wait: the derby first",
+    "fr": "Roberto Fernandez dit non à Newcastle et Everton attend : le derby d'abord",
+    "it": "Roberto Fernandez dice no al Newcastle e l'Everton aspetta: prima il derby",
+    "zh": "罗伯托·费尔南德斯拒绝纽卡斯尔，埃弗顿等待：先踢德比"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "raum-no-sale-leipzig",
+   "jugador": "David Raum",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "RB Leipzig",
+   "hacia": "RB Leipzig",
+   "equipos": [
+    "rb-leipzig"
+   ],
+   "url": "https://leipzigrbnews.de/en/news/schaefer-leipzig-kein-interesse-bayern-lennart-karl",
+   "titular": {
+    "es": "Leipzig cierra la puerta a la salida de Raum y descarta a Karl",
+    "en": "Leipzig rule out Raum winter exit and drop Karl interest",
+    "fr": "Leipzig ferme la porte à un départ de Raum et écarte Karl",
+    "de": "Leipzig schließt Raum-Abgang im Winter aus und sagt Karl ab",
+    "ca": "Leipzig tanca la porta a la sortida de Raum i descarta Karl",
+    "it": "Il Lipsia chiude alla cessione di Raum e scarta Karl",
+    "zh": "莱比锡拒绝冬季出售劳姆，并放弃卡尔"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "michael-olise-renovacion-bayern",
+   "jugador": "Michael Olise",
+   "tipo": "Renovación",
+   "estado": "Rumor",
+   "desde": "Bayern Múnich",
+   "hacia": "Bayern Múnich",
+   "equipos": [
+    "bayern-munich",
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "El Bayern prepara un sueldo de galáctico para blindar a Olise hasta 2032",
+    "en": "Bayern prepare a galáctico salary to tie Olise down until 2032",
+    "fr": "Le Bayern prépare un salaire de galactique pour blinder Olise jusqu'en 2032",
+    "de": "Bayern bereitet Galáctico-Gehalt vor, um Olise bis 2032 zu binden",
+    "ca": "El Bayern prepara un sou de galàctic per blindar Olise fins al 2032",
+    "it": "Il Bayern prepara uno stipendio da galáctico per blindare Olise fino al 2032",
+    "zh": "拜仁准备开出巨星级薪水，将奥利塞锁定至2032年"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "maxi-araujo-nottingham-forest",
+   "jugador": "Maxi Araújo",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Sporting CP",
+   "hacia": "Nottingham Forest",
+   "equipos": [
+    "manchester-united",
+    "nottingham-forest"
+   ],
+   "titular": {
+    "es": "El Forest va a por Maxi Araújo y el United se aparta de la puja",
+    "en": "Forest move for Maxi Araújo as United step back from the race",
+    "fr": "Forest passe à l'action pour Maxi Araújo, United s'écarte de la course",
+    "de": "Forest geht auf Maxi Araújo los, United steigt aus dem Rennen aus",
+    "ca": "El Forest va a per Maxi Araújo i el United s'aparta de la pugna",
+    "it": "Il Forest va su Maxi Araújo e lo United si tira fuori dalla corsa",
+    "zh": "森林队出手求购马克西·阿劳霍，曼联退出竞争"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "martin-vitik-gladbach",
+   "jugador": "Martin Vitík",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "Bologna",
+   "hacia": "Borussia Mönchengladbach",
+   "equipos": [
+    "bologna",
+    "borussia-monchengladbach"
+   ],
+   "titular": {
+    "es": "Acuerdo total por Vitík: cesión al Gladbach sin opción de compra y reconocimiento el 2 de enero",
+    "en": "Full agreement for Vitík: Gladbach loan with no purchase option and medical on 2 January",
+    "fr": "Accord total pour Vitík : prêt à Gladbach sans option d'achat, visite médicale le 2 janvier",
+    "de": "Vollständige Einigung bei Vitík: Leihe nach Gladbach ohne Kaufoption, Medizincheck am 2. Januar",
+    "ca": "Acord total per Vitík: cessió al Gladbach sense opció de compra i revisió mèdica el 2 de gener",
+    "it": "Accordo totale per Vitík: prestito al Gladbach senza opzione di acquisto, visite il 2 gennaio",
+    "zh": "维蒂克交易达成全面协议：租借门兴无买断选项，1月2日体检"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "mario-hermoso-roma-renovacion",
+   "jugador": "Mario Hermoso",
+   "tipo": "Renovación",
+   "estado": "Oficial",
+   "desde": "Roma",
+   "hacia": "Roma",
+   "equipos": [
+    "roma"
+   ],
+   "titular": {
+    "es": "Oficial: Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más",
+    "en": "Official: Mario Hermoso renews with Roma until 2028, with an option for one more year",
+    "fr": "Officiel : Mario Hermoso prolonge avec la Roma jusqu'en 2028, avec une option pour un an de plus",
+    "de": "Offiziell: Mario Hermoso verlängert bei der Roma bis 2028, mit Option auf ein weiteres Jahr",
+    "ca": "Oficial: Mario Hermoso renova amb la Roma fins al 2028, amb opció a un any més",
+    "it": "Ufficiale: Mario Hermoso rinnova con la Roma fino al 2028, con opzione per un altro anno",
+    "zh": "官方：马里奥·埃尔莫索与罗马续约至2028年，并附带一年续约选项"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "mac-allister-renovacion-liverpool",
+   "jugador": "Alexis Mac Allister",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Liverpool",
+   "hacia": "Liverpool",
+   "equipos": [
+    "liverpool"
+   ],
+   "url": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest",
+   "titular": {
+    "es": "Mac Allister deja su renovación en manos del Liverpool",
+    "en": "Mac Allister leaves Liverpool contract decision to the club",
+    "fr": "Mac Allister laisse Liverpool décider de sa prolongation",
+    "de": "Mac Allister überlässt Liverpool die Entscheidung über seine Verlängerung",
+    "ca": "Mac Allister deixa la seva renovació en mans del Liverpool",
+    "it": "Mac Allister lascia al Liverpool la decisione sul rinnovo",
+    "zh": "麦卡利斯特将续约决定交给利物浦"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "lorenzo-lucca-genoa",
+   "jugador": "Lorenzo Lucca",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Napoli",
+   "hacia": "Genoa",
+   "equipos": [
+    "genoa",
+    "napoli"
+   ],
+   "titular": {
+    "es": "Oficial: Lucca ya es del Genoa, cedido por el Napoli y con el 23 a la espalda",
+    "en": "Official: Lucca joins Genoa on loan from Napoli, wearing number 23",
+    "fr": "Officiel : Lucca rejoint le Genoa en prêt depuis Napoli, avec le numéro 23",
+    "de": "Offiziell: Lucca wechselt per Leihe von Napoli zu Genoa, mit der Nummer 23",
+    "ca": "Oficial: Lucca ja és del Genoa, cedit pel Napoli i amb el 23 a l'esquena",
+    "it": "Ufficiale: Lucca è del Genoa, in prestito dal Napoli con il 23 sulle spalle",
+    "zh": "官宣：卢卡租借加盟热那亚，身披23号球衣"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "lamine-listo-derbi-barcelona",
+   "jugador": "Lamine Yamal",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "FC Barcelona",
+   "hacia": "FC Barcelona",
+   "equipos": [
+    "fc-barcelona"
+   ],
+   "url": "https://barcahoy.com/de-jong-christensen-bajas-derbi-espanyol-barca",
+   "titular": {
+    "es": "Lamine Yamal ya está para el derbi y Joan Garcia entrena con máscara",
+    "en": "Lamine Yamal ready for the derby as Joan Garcia trains in a mask",
+    "fr": "Lamine Yamal prêt pour le derby, Joan Garcia s'entraîne avec un masque",
+    "de": "Lamine Yamal bereit fürs Derby, Joan Garcia trainiert mit Maske",
+    "ca": "Lamine Yamal ja està per al derbi i Joan Garcia entrena amb màscara",
+    "it": "Lamine Yamal pronto per il derby, Joan Garcia si allena con la maschera",
+    "zh": "亚马尔已可出战德比，霍安·加西亚戴面具训练"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "kvaratskhelia-rodilla-psg",
+   "jugador": "Khvicha Kvaratskhelia",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Paris Saint-Germain",
+   "hacia": "Paris Saint-Germain",
+   "equipos": [
+    "paris-saint-germain"
+   ],
+   "url": "https://www.parisfans.fr/club/psg-kvaratskhelia-donne-des-nouvelles-de-sa-blessure-951741.html",
+   "titular": {
+    "es": "Kvaratskhelia tranquiliza sobre su rodilla, sin fecha de vuelta",
+    "en": "Kvaratskhelia calm over knee, still no return date at PSG",
+    "fr": "Kvaratskhelia rassure sur son genou, sans date de retour au PSG",
+    "de": "Kvaratskhelia gibt Entwarnung beim Knie, Rückkehr offen bei PSG",
+    "ca": "Kvaratskhelia tranquil·litza sobre el genoll, sense data de tornada",
+    "it": "Kvaratskhelia rassicura sul ginocchio, rientro senza data nel PSG",
+    "zh": "克瓦拉茨赫利亚称膝盖情况良好，回归日期未定"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "kenan-yildiz-arsenal",
+   "jugador": "Kenan Yıldız",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Juventus",
+   "hacia": "Paris Saint-Germain (Arsenal atento)",
+   "equipos": [
+    "arsenal",
+    "juventus",
+    "paris-saint-germain"
+   ],
+   "titular": {
+    "es": "El PSG, dispuesto a llegar a 110 millones por Yıldız",
+    "ca": "El PSG, disposat a arribar a 110 milions per Yıldız",
+    "de": "PSG bereit, für Yıldız auf 110 Millionen zu gehen",
+    "en": "PSG willing to reach 110 million for Yıldız, all indications are that s",
+    "fr": "Le PSG prêt à monter à 110 millions pour Yıldız",
+    "it": "Il PSG disposto a arrivare a 110 milioni per Yıldız",
+    "zh": "巴黎圣日耳曼愿为伊尔迪兹出价1.1亿欧元"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "jude-bellingham-renovacion",
+   "jugador": "Jude Bellingham",
+   "tipo": "Renovación",
+   "estado": "Muy cerca",
+   "desde": "Real Madrid",
+   "hacia": "Real Madrid",
+   "equipos": [
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "Bellingham firma hasta 2032: el Madrid blinda a su jefe del centro del campo",
+    "en": "Bellingham signs until 2032: Madrid lock down their midfield boss",
+    "fr": "Bellingham signe jusqu'en 2032 : Madrid verrouille son patron du milieu",
+    "de": "Bellingham unterschreibt bis 2032: Madrid bindet seinen Mittelfeldchef",
+    "ca": "Bellingham signa fins al 2032: el Madrid blinda el seu cap del mig del camp",
+    "it": "Bellingham firma fino al 2032: il Madrid blinda il suo capo del centrocampo",
+    "zh": "贝林厄姆签约至2032年：皇马锁定中场核心"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "josip-juranovic-salida-union",
+   "jugador": "Josip Juranović",
+   "tipo": "Salida",
+   "estado": "Oficial",
+   "desde": "Union Berlin",
+   "hacia": "Agente libre",
+   "equipos": [
+    "1-fc-union-berlin"
+   ],
+   "titular": {
+    "es": "Juranović queda libre: el Union rescinde y enero gana un lateral internacional",
+    "en": "Juranović is a free agent: Union terminate his deal and January gains an international full-back",
+    "fr": "Juranović est libre : l'Union résilie et janvier gagne un latéral international",
+    "de": "Juranović ist vereinslos: Union löst auf und der Januar gewinnt einen Nationalspieler",
+    "ca": "Juranović queda lliure: l'Union rescindeix i el gener guanya un lateral internacional",
+    "it": "Juranović è svincolato: l'Union rescinde e gennaio guadagna un terzino nazionale",
+    "zh": "尤拉诺维奇成为自由球员：柏林联合解约，一月市场多了一名国脚边后卫"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "john-stones-everton",
+   "jugador": "John Stones",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Inter",
+   "hacia": "Everton",
+   "equipos": [
+    "crystal-palace",
+    "everton",
+    "inter",
+    "manchester-united",
+    "newcastle-united"
+   ],
+   "titular": {
+    "es": "El Everton se pone primero en la fila por John Stones",
+    "ca": "L'Everton es posa primer a la fila per John Stones",
+    "de": "Everton setzt sich an die Spitze der Schlange um John Stones",
+    "en": "Everton move to the front of the queue for John Stones",
+    "fr": "Everton passe en tête de la file pour John Stones",
+    "it": "L'Everton si mette primo in fila per John Stones",
+    "zh": "埃弗顿在约翰·斯通斯争夺战中排到最前面"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "johan-manzambi-arsenal",
+   "jugador": "Johan Manzambi",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Aston Villa",
+   "hacia": "Arsenal",
+   "equipos": [
+    "arsenal",
+    "aston-villa"
+   ],
+   "titular": {
+    "es": "El Arsenal pregunta por Manzambi, el suizo que reparte goles en el Villa",
+    "en": "Arsenal ask about Manzambi, the Swiss creator handing out goals at Villa",
+    "fr": "Arsenal se renseigne sur Manzambi, le Suisse qui distribue les buts à Villa",
+    "de": "Arsenal fragt bei Manzambi an, dem Schweizer, der bei Villa die Tore auflegt",
+    "ca": "L'Arsenal pregunta per Manzambi, el suís que reparteix gols al Villa",
+    "it": "L'Arsenal chiede di Manzambi, lo svizzero che distribuisce gol al Villa",
+    "zh": "阿森纳询问曼赞比，这位瑞士新星在维拉不断送出助攻"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "james-hill-choque-cabezas-bournemouth",
+   "jugador": "James Hill",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "AFC Bournemouth",
+   "hacia": "AFC Bournemouth",
+   "equipos": [
+    "afc-bournemouth"
+   ],
+   "url": "https://www.skysports.com/football/news/13626747/crystal-palace-0-2-bournemouth-david-brooks-and-justin-kluivert-score-as-cherries-snap-winless-run-at-selhurst-park",
+   "titular": {
+    "es": "James Hill se retira por un choque de cabezas en la victoria del Bournemouth",
+    "en": "James Hill forced off after head clash in Bournemouth win",
+    "fr": "James Hill sort sur un choc de têtes lors de la victoire de Bournemouth",
+    "de": "James Hill nach Kopfzusammenstoß beim Bournemouth-Sieg ausgewechselt",
+    "ca": "James Hill es retira per un xoc de caps en la victòria del Bournemouth",
+    "it": "James Hill fuori per uno scontro di testa nella vittoria del Bournemouth",
+    "zh": "詹姆斯·希尔因头部相撞在伯恩茅斯获胜战中退场"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "hicham-boudaoui-monaco",
+   "jugador": "Hicham Boudaoui",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "OGC Nice",
+   "hacia": "AS Monaco",
+   "equipos": [
+    "as-monaco",
+    "ogc-nice"
+   ],
+   "titular": {
+    "es": "Boudaoui puede cambiar de acera en la Costa Azul: Monaco aprieta y el Nice escucha",
+    "en": "Boudaoui could cross the Côte d'Azur divide: Monaco push and Nice listen",
+    "fr": "Boudaoui pourrait changer de camp sur la Côte d'Azur : Monaco pousse et Nice écoute",
+    "de": "Boudaoui könnte an der Côte d'Azur die Seiten wechseln: Monaco drängt, Nizza hört zu",
+    "ca": "Boudaoui pot canviar de vorera a la Costa Blava: Monaco apreta i el Nice escolta",
+    "it": "Boudaoui potrebbe cambiare sponda in Costa Azzurra: il Monaco spinge e il Nizza ascolta",
+    "zh": "布达维可能在蔚蓝海岸改换门庭：摩纳哥施压，尼斯愿意倾听"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "hancko-vuelta-grupo-atletico",
+   "jugador": "Dávid Hancko",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Atlético de Madrid",
+   "hacia": "Atlético de Madrid",
+   "equipos": [
+    "atletico-de-madrid"
+   ],
+   "url": "https://as.com/futbol/primera/hancko-vuelve-hjulmand-trota-y-simeone-tiene-claro-el-once-f202612-n/",
+   "titular": {
+    "es": "Hancko vuelve al grupo y Hjulmand ya toca balón en el Atlético",
+    "en": "Hancko back with Atlético group as Hjulmand returns to ball work",
+    "fr": "Hancko de retour avec le groupe de l'Atlético, Hjulmand retouche le ballon",
+    "de": "Hancko zurück im Atlético-Team, Hjulmand wieder am Ball",
+    "ca": "Hancko torna al grup i Hjulmand ja toca pilota a l'Atlètic",
+    "it": "Hancko torna in gruppo e Hjulmand tocca già palla nell'Atlético",
+    "zh": "汉茨科回归马竞合练，尤尔曼德已开始有球训练"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "hakan-calhanoglu-renovacion-inter",
+   "jugador": "Hakan Çalhanoğlu",
+   "tipo": "Renovación",
+   "estado": "Rumor",
+   "desde": "Inter",
+   "hacia": "Inter",
+   "equipos": [
+    "inter"
+   ],
+   "titular": {
+    "es": "Freno a la renovación de Çalhanoğlu: su agente niega el acuerdo con el Inter",
+    "en": "Brake on Çalhanoğlu's renewal: his agent denies any agreement with Inter",
+    "fr": "Frein sur la prolongation de Çalhanoğlu : son agent dément tout accord avec l'Inter",
+    "de": "Bremse bei Çalhanoğlus Verlängerung: Sein Berater dementiert eine Einigung mit Inter",
+    "ca": "Frenada a la renovació de Çalhanoğlu: el seu agent nega l'acord amb l'Inter",
+    "it": "Freno sul rinnovo di Çalhanoğlu: il suo agente smentisce l'accordo con l'Inter",
+    "zh": "恰尔汗奥卢续约被叫停：经纪人否认与国际米兰达成协议"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "gustavo-varela-juventus",
+   "jugador": "Gustavo Varela",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Monza",
+   "hacia": "Tottenham Hotspur (Atlético de Madrid atento)",
+   "equipos": [
+    "atletico-de-madrid",
+    "juventus",
+    "monza",
+    "tottenham-hotspur"
+   ],
+   "titular": {
+    "es": "El Tottenham abre conversaciones por Gustavo Varela y prepara su primera oferta al Monza",
+    "en": "Tottenham open talks for Gustavo Varela and prepare their first offer to Monza",
+    "fr": "Tottenham ouvre les discussions pour Gustavo Varela et prépare sa première offre à Monza",
+    "de": "Tottenham nimmt Gespräche über Gustavo Varela auf und bereitet erstes Angebot an Monza vor",
+    "ca": "El Tottenham obre converses per Gustavo Varela i prepara la seva primera oferta al Monza",
+    "it": "Il Tottenham apre i colloqui per Gustavo Varela e prepara la prima offerta al Monza",
+    "zh": "托特纳姆热刺就古斯塔沃·瓦雷拉展开谈判，准备向蒙扎提交首份报价"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "frank-anguissa-marsella",
+   "jugador": "Frank Zambo Anguissa",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Napoli",
+   "hacia": "Olympique de Marsella",
+   "equipos": [
+    "napoli"
+   ],
+   "titular": {
+    "es": "Anguissa y el regreso a Marsella: dispuesto a rebajarse el sueldo, con el precio del Napoli como gran obstáculo",
+    "en": "Anguissa and a Marseille homecoming: willing to cut his wages, with Napoli's price as the main obstacle",
+    "fr": "Anguissa et le retour à Marseille : prêt à baisser son salaire, le prix de Naples comme grand obstacle",
+    "de": "Anguissa und die Rückkehr nach Marseille: bereit zum Gehaltsverzicht, Neapels Preis als großes Hindernis",
+    "ca": "Anguissa i el retorn a Marsella: disposat a rebaixar-se el sou, amb el preu del Napoli com a gran obstacle",
+    "it": "Anguissa e il ritorno a Marsiglia: disposto a ridursi l'ingaggio, con il prezzo del Napoli come grande ostacolo",
+    "zh": "安古伊萨与重返马赛：愿意降薪，那不勒斯的要价成为主要障碍"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "fornals-vuelta-grupo-betis",
+   "jugador": "Pablo Fornals",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Real Betis",
+   "hacia": "Real Betis",
+   "equipos": [
+    "real-betis"
+   ],
+   "url": "https://as.com/futbol/el-betis-vuelve-al-trabajo-sin-antony-ni-ceballos-f202612-n/",
+   "titular": {
+    "es": "Fornals y Valentín Gómez vuelven y Lo Celso ya pisa césped en el Betis",
+    "en": "Fornals and Valentín Gómez return as Lo Celso rejoins Betis on the pitch",
+    "fr": "Fornals et Valentín Gómez de retour, Lo Celso refoule la pelouse au Betis",
+    "de": "Fornals und Valentín Gómez zurück, Lo Celso wieder auf dem Rasen bei Betis",
+    "ca": "Fornals i Valentín Gómez tornen i Lo Celso ja trepitja gespa al Betis",
+    "it": "Fornals e Valentín Gómez rientrano, Lo Celso torna in campo nel Betis",
+    "zh": "福尔纳尔斯与巴伦廷·戈麦斯回归，洛塞尔索已回到贝蒂斯训练场"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "folarin-balogun-fenerbahce",
+   "jugador": "Folarin Balogun",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Mónaco",
+   "hacia": "Fenerbahçe",
+   "equipos": [
+    "ac-milan",
+    "as-monaco",
+    "everton",
+    "juventus",
+    "manchester-united"
+   ],
+   "titular": {
+    "es": "El Fenerbahçe llama al Mónaco por Balogun: relevo de Lukaku con precio de 45 a 50 millones",
+    "ca": "El Fenerbahçe truca al Mònaco per Balogun: el relleu de Lukaku costa de 45 a 50 milions",
+    "de": "Fenerbahçe ruft wegen Balogun in Monaco an: Lukakus Nachfolger kostet 45 bis 50 Millionen",
+    "en": "Fenerbahçe call Monaco over Balogun: Lukaku's replacement priced at 45 to 50 million",
+    "fr": "Fenerbahçe appelle Monaco pour Balogun : le successeur de Lukaku coûte 45 à 50 millions",
+    "it": "Il Fenerbahçe chiama il Monaco per Balogun: il sostituto di Lukaku costa da 45 a 50 milioni",
+    "zh": "费内巴切致电摩纳哥求购巴洛贡：卢卡库替身标价4500万至5000万欧元"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federico-chiesa-roma",
+   "jugador": "Federico Chiesa",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Liverpool",
+   "hacia": "AS Roma",
+   "equipos": [
+    "liverpool",
+    "roma"
+   ],
+   "titular": {
+    "es": "Chiesa quiere volver a Italia: la Roma de Gasperini espera el sí del Liverpool",
+    "en": "Chiesa wants to return to Italy: Gasperini's Roma await Liverpool's answer",
+    "fr": "Chiesa veut rentrer en Italie : la Roma de Gasperini attend la réponse de Liverpool",
+    "de": "Chiesa will zurück nach Italien: Gasperinis Roma wartet auf Liverpools Antwort",
+    "ca": "Chiesa vol tornar a Itàlia: la Roma de Gasperini espera el sí del Liverpool",
+    "it": "Chiesa vuole tornare in Italia: la Roma di Gasperini aspetta il sì del Liverpool",
+    "zh": "基耶萨想回意大利：加斯佩里尼的罗马在等利物浦点头"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "el-bilal-toure-parma-salida",
+   "jugador": "El Bilal Touré",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Parma (cedido por el Atalanta)",
+   "hacia": "Atalanta / nueva cesión (Monza y Lecce atentos)",
+   "equipos": [
+    "atalanta",
+    "lecce",
+    "monza",
+    "parma"
+   ],
+   "titular": {
+    "es": "El Bilal Touré deja el Parma en enero: vuelta al Atalanta y otra cesión en camino",
+    "en": "El Bilal Touré leaves Parma in January: back to Atalanta, then another loan",
+    "fr": "El Bilal Touré quitte Parme en janvier : retour à l'Atalanta puis nouveau prêt",
+    "de": "El Bilal Touré verlässt Parma im Januar: zurück zu Atalanta, dann neue Leihe",
+    "ca": "El Bilal Touré deixa el Parma al gener: tornada a l'Atalanta i una altra cessió",
+    "it": "El Bilal Touré lascia il Parma a gennaio: rientro all'Atalanta e nuovo prestito",
+    "zh": "埃尔·比拉勒·图雷一月离开帕尔马：回亚特兰大，再寻新租借"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "djylian-nguessan-liverpool",
+   "jugador": "Djylian N'Guessan",
+   "tipo": "Fichaje",
+   "estado": "Muy cerca",
+   "desde": "Saint-Étienne (cedido en el Brest)",
+   "hacia": "Liverpool",
+   "equipos": [
+    "liverpool",
+    "stade-brestois"
+   ],
+   "titular": {
+    "es": "N'Guessan adelanta su llegada: el Liverpool recibe en enero al delantero que apenas jugó en Brest",
+    "en": "N'Guessan brings his arrival forward: Liverpool receive in January the striker who barely played at Brest",
+    "fr": "N'Guessan avance son arrivée : Liverpool reçoit en janvier l'attaquant qui a à peine joué à Brest",
+    "de": "N'Guessan zieht seine Ankunft vor: Liverpool bekommt im Januar den Stürmer, der in Brest kaum spielte",
+    "ca": "N'Guessan avança la seva arribada: el Liverpool rep al gener el davanter que amb prou feines va jugar al Brest",
+    "it": "N'Guessan anticipa il suo arrivo: il Liverpool riceve a gennaio l'attaccante che a Brest ha giocato pochissimo",
+    "zh": "恩盖桑提前加盟：利物浦一月迎来在布雷斯特几乎没踢上球的前锋"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "david-otorbi-vuelta-entrenamiento-valencia",
+   "jugador": "David Otorbi",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Valencia",
+   "hacia": "Valencia",
+   "equipos": [
+    "valencia-cf"
+   ],
+   "url": "https://lado.mx/noticia/22668054/",
+   "titular": {
+    "es": "Otorbi se incorpora al entrenamiento normal del Valencia y llega al derbi",
+    "en": "Otorbi returns to full Valencia training and is fit for the derby",
+    "fr": "Otorbi reprend l'entraînement normal avec Valence et sera là pour le derby",
+    "de": "Otorbi trainiert wieder normal mit Valencia und ist fürs Derby fit",
+    "ca": "Otorbi s'incorpora a l'entrenament normal del València i arriba al derbi",
+    "it": "Otorbi torna ad allenarsi normalmente con il Valencia ed è pronto per il derby",
+    "zh": "奥托尔比恢复瓦伦西亚正常训练，可出战德比"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "asencio-huijsen-recuperacion-real-madrid",
+   "jugador": "Raúl Asencio",
+   "tipo": "Plantilla",
+   "estado": "Oficial",
+   "desde": "Real Madrid",
+   "hacia": "Real Madrid",
+   "equipos": [
+    "real-madrid"
+   ],
+   "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-30-12-2026",
+   "titular": {
+    "es": "Asencio y Huijsen siguen en recuperación en la vuelta del Madrid",
+    "en": "Asencio and Huijsen still recovering as Real Madrid return to training",
+    "fr": "Asencio et Huijsen toujours en récupération à la reprise du Real",
+    "de": "Asencio und Huijsen weiter in Reha bei Reals Trainingsstart",
+    "ca": "Asencio i Huijsen segueixen en recuperació en la tornada del Madrid",
+    "it": "Asencio e Huijsen ancora in recupero alla ripresa del Real",
+    "zh": "阿森西奥与赫伊森仍在恢复中，皇马恢复训练"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "artem-dovbyk-valencia",
+   "jugador": "Artem Dovbyk",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "Roma (cedido en el Bolonia)",
+   "hacia": "Valencia",
+   "equipos": [
+    "bologna",
+    "levante-ud",
+    "roma",
+    "valencia-cf"
+   ],
+   "titular": {
+    "es": "El Valencia ya paga por la cesión de Dovbyk y espera el sí de la Roma",
+    "en": "Valencia now pay for Dovbyk's loan and wait for Roma's yes",
+    "fr": "Valence paie désormais le prêt de Dovbyk et attend le oui de la Roma",
+    "de": "Valencia zahlt jetzt für Dovbyks Leihe und wartet auf Romas Ja",
+    "ca": "El València ja paga per la cessió de Dovbyk i espera el sí de la Roma",
+    "it": "Il Valencia ora paga per il prestito di Dovbyk e aspetta il sì della Roma",
+    "zh": "瓦伦西亚如今愿为多夫比克租借付费，等待罗马点头"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "antonio-rudiger-manchester-united",
+   "jugador": "Antonio Rüdiger",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Real Madrid",
+   "hacia": "Manchester United",
+   "equipos": [
+    "manchester-united",
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "El United pregunta por Rüdiger y el Madrid cierra la puerta de enero",
+    "en": "United ask about Rüdiger and Madrid shut the January door",
+    "fr": "United se renseigne sur Rüdiger et Madrid ferme la porte de janvier",
+    "de": "United fragt nach Rüdiger und Madrid schließt die Januar-Tür",
+    "ca": "El United pregunta per Rüdiger i el Madrid tanca la porta de gener",
+    "it": "Lo United chiede di Rüdiger e il Madrid chiude la porta di gennaio",
+    "zh": "曼联询问吕迪格，皇马关上冬窗大门"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "andre-napoli",
+   "jugador": "André",
+   "tipo": "Fichaje",
+   "estado": "Muy cerca",
+   "desde": "Corinthians",
+   "hacia": "Napoli",
+   "equipos": [
+    "napoli",
+    "roma"
+   ],
+   "titular": {
+    "es": "André firma mañana: contrato definido y reconocimiento superado en Roma",
+    "en": "André signs tomorrow: contract defined and medical passed in Rome",
+    "fr": "André signe demain : contrat défini et visite médicale réussie à Rome",
+    "de": "André unterschreibt morgen: Vertrag definiert, Medizincheck in Rom bestanden",
+    "ca": "André signa demà: contracte definit i reconeixement superat a Roma",
+    "it": "André firma domani: contratto definito e visite superate a Roma",
+    "zh": "安德烈明天签约：合同敲定，罗马体检通过"
+   }
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "amad-diallo-milan",
+   "jugador": "Amad Diallo",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Manchester United",
+   "hacia": "Milan o Paris Saint-Germain",
+   "equipos": [
+    "ac-milan",
+    "manchester-united",
+    "paris-saint-germain"
+   ],
+   "titular": {
+    "es": "Amad Diallo ya tiene precio: el United acepta venderlo en enero por 48 millones",
+    "en": "Amad Diallo now has a price: United will sell in January for 48 million",
+    "fr": "Amad Diallo a désormais un prix : United accepte de le vendre en janvier pour 48 millions",
+    "de": "Amad Diallo hat jetzt einen Preis: United verkauft im Januar für 48 Millionen",
+    "ca": "Amad Diallo ja té preu: el United accepta vendre'l al gener per 48 milions",
+    "it": "Amad Diallo ora ha un prezzo: lo United accetta di venderlo a gennaio per 48 milioni",
+    "zh": "阿马德·迪亚洛有了标价：曼联愿意1月以4800万欧元出售"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "wataru-endo-gladbach",
+   "jugador": "Wataru Endo",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Liverpool",
+   "hacia": "Borussia Mönchengladbach",
+   "equipos": [
+    "borussia-monchengladbach",
+    "liverpool"
+   ],
+   "titular": {
+    "es": "Endo y el Gladbach: el colista busca un jefe para enero",
+    "en": "Endo and Gladbach: the bottom club hunt a leader for January",
+    "fr": "Endo et Gladbach : le dernier cherche un patron pour janvier",
+    "de": "Endo und Gladbach: Der Tabellenletzte sucht einen Chef für den Januar",
+    "ca": "Endo i el Gladbach: el cuer busca un cap per al gener",
+    "it": "Endo e il Gladbach: l'ultima cerca un capo per gennaio",
+    "zh": "远藤航与门兴：垫底球队为一月寻找领袖"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "victor-boniface-salida-leverkusen",
+   "jugador": "Victor Boniface",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Bayer Leverkusen",
+   "hacia": "Destino por concretar (cesión)",
+   "equipos": [
+    "bayer-leverkusen"
+   ],
+   "titular": {
+    "es": "Boniface busca puerta en enero y el Leverkusen choca con tres candados",
+    "en": "Boniface looks for a January exit and Leverkusen hit three locks",
+    "fr": "Boniface cherche une porte en janvier et Leverkusen bute sur trois verrous",
+    "de": "Boniface sucht im Januar die Tür und Leverkusen stößt auf drei Schlösser",
+    "ca": "Boniface busca porta al gener i el Leverkusen xoca amb tres cadenats",
+    "it": "Boniface cerca una porta a gennaio e il Leverkusen sbatte contro tre lucchetti",
+    "zh": "博尼法斯一月寻出路，勒沃库森撞上三把锁"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "thiago-pitarch-racing-de-santander",
+   "jugador": "Thiago Pitarch",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Real Madrid",
+   "hacia": "Racing de Santander",
+   "equipos": [
+    "racing-de-santander",
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "Oficial: Pitarch jugará cedido en el Racing hasta junio",
+    "en": "Official: Pitarch will play on loan at Racing until June",
+    "fr": "Officiel: Pitarch jouera en prêt au Racing jusqu'en juin",
+    "de": "Offiziell: Pitarch spielt bis Juni per Leihe bei Racing",
+    "ca": "Oficial: Pitarch jugarà cedit al Racing fins al juny",
+    "it": "Ufficiale: Pitarch giocherà in prestito al Racing fino a giugno",
+    "zh": "官方：皮塔奇将租借桑坦德竞技至六月"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "rayan-cherki-manchester-city",
+   "jugador": "Rayan Cherki",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Manchester City",
+   "hacia": "Destino por concretar",
+   "equipos": [
+    "manchester-city"
+   ],
+   "titular": {
+    "es": "Cherki, del brillo al banquillo: el City escucha el ruido de enero",
+    "ca": "Cherki, de la brillantor a la banqueta: el City escolta el soroll de gener",
+    "de": "Cherki, vom Glanz auf die Bank: City hört den Januar-Lärm",
+    "en": "Cherki, from brilliance to the bench: City hear the January noise",
+    "fr": "Cherki, de l'éclat au banc : City entend le bruit de janvier",
+    "it": "Cherki, dal brillare alla panchina: il City sente il rumore di gennaio",
+    "zh": "谢尔基：从闪耀到替补席，曼城听见一月的风声"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "phil-foden-salida-manchester-city",
+   "jugador": "Phil Foden",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Manchester City",
+   "hacia": "Arsenal, Chelsea o Bayern Múnich",
+   "equipos": [
+    "arsenal",
+    "bayern-munich",
+    "chelsea",
+    "manchester-city"
+   ],
+   "titular": {
+    "es": "Foden valora salir del City y Arsenal y Chelsea ya miran su situación",
+    "en": "Foden weighing up City exit as Arsenal and Chelsea watch closely",
+    "fr": "Foden envisage de quitter City, Arsenal et Chelsea surveillent sa situation",
+    "de": "Foden denkt über City-Abschied nach, Arsenal und Chelsea beobachten ihn",
+    "ca": "Foden valora sortir del City i Arsenal i Chelsea ja miren la seva situació",
+    "it": "Foden valuta l'addio al City, Arsenal e Chelsea osservano la sua situazione",
+    "zh": "福登考虑离开曼城，阿森纳和切尔西密切关注他的处境"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "paulos-abraham-frosinone",
+   "jugador": "Paulos Abraham",
+   "tipo": "Fichaje",
+   "estado": "Oficial",
+   "desde": "Hammarby",
+   "hacia": "Frosinone",
+   "equipos": [
+    "frosinone"
+   ],
+   "titular": {
+    "es": "Abraham abre el mercado de la Serie A: el Frosinone paga 4 millones por el goleador de Suecia",
+    "ca": "Abraham obre el mercat de la Serie A: el Frosinone paga 4 milions pel golejador de Suècia",
+    "de": "Abraham eröffnet den Serie-A-Markt: Frosinone zahlt 4 Millionen für Schwedens Torschützenkönig",
+    "en": "Abraham opens the Serie A market: Frosinone pay €4 million for Sweden's top scorer",
+    "fr": "Abraham ouvre le mercato de Serie A : Frosinone paie 4 millions pour le meilleur buteur de Suède",
+    "it": "Abraham apre il mercato di Serie A: il Frosinone paga 4 milioni per il bomber della Svezia",
+    "zh": "亚伯拉罕开启意甲冬窗：弗罗西诺内400万签下瑞典射手王"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "ollie-watkins-manchester-united",
+   "jugador": "Ollie Watkins",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Al Hilal",
+   "hacia": "Manchester United",
+   "equipos": [
+    "aston-villa",
+    "manchester-united"
+   ],
+   "titular": {
+    "es": "Watkins, goles en Arabia y miradas en Manchester: el United sigue atento",
+    "ca": "Watkins, gols a Aràbia i mirades a Manchester: el United segueix atent",
+    "de": "Watkins, Tore in Arabien und Blicke in Manchester: United bleibt dran",
+    "en": "Watkins, goals in Arabia and eyes in Manchester: United keep watching",
+    "fr": "Watkins, des buts en Arabie et des regards à Manchester: United reste attentif",
+    "it": "Watkins, gol in Arabia e sguardi a Manchester: lo United resta vigile",
+    "zh": "沃特金斯：在阿拉伯进球，在曼彻斯特被注视，曼联持续关注"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "mika-biereth-bundesliga",
+   "jugador": "Mika Biereth",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Mónaco",
+   "hacia": "Hamburgo, Schalke o Colonia",
+   "equipos": [
+    "as-monaco",
+    "fc-schalke-04"
+   ],
+   "titular": {
+    "es": "Biereth, 57 minutos y tres clubes alemanes llamando a Mónaco",
+    "en": "Biereth, 57 minutes and three German clubs calling Monaco",
+    "fr": "Biereth, 57 minutes et trois clubs allemands au téléphone de Monaco",
+    "de": "Biereth, 57 Minuten und drei deutsche Klubs rufen in Monaco an",
+    "ca": "Biereth, 57 minuts i tres clubs alemanys trucant a Mònaco",
+    "it": "Biereth, 57 minuti e tre club tedeschi che chiamano Monaco",
+    "zh": "比埃雷特，57分钟与三家德国俱乐部致电摩纳哥"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "max-moerstedt-hertha",
+   "jugador": "Max Moerstedt",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "Hoffenheim",
+   "hacia": "Hertha BSC",
+   "equipos": [
+    "tsg-hoffenheim"
+   ],
+   "titular": {
+    "es": "Moerstedt cambia el banquillo de Hoffenheim por la pelea del Hertha",
+    "en": "Moerstedt swaps the Hoffenheim bench for Hertha's promotion fight",
+    "fr": "Moerstedt échange le banc d'Hoffenheim contre la lutte du Hertha",
+    "de": "Moerstedt tauscht Hoffenheims Bank gegen Herthas Aufstiegskampf",
+    "ca": "Moerstedt canvia la banqueta de Hoffenheim per la lluita del Hertha",
+    "it": "Moerstedt cambia la panchina dell'Hoffenheim con la lotta dell'Hertha",
+    "zh": "莫尔施泰特离开霍芬海姆替补席，加入柏林赫塔冲甲战"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "mario-hermoso-roma-renovacion",
+   "jugador": "Mario Hermoso",
+   "tipo": "Renovación",
+   "estado": "Muy cerca",
+   "desde": "Roma",
+   "hacia": "Roma",
+   "equipos": [
+    "roma"
+   ],
+   "titular": {
+    "es": "Hermoso y la Roma llegan a un acuerdo para seguir juntos hasta 2029",
+    "en": "Hermoso and Roma reach an agreement to stay together until 2029",
+    "fr": "Hermoso et la Roma trouvent un accord pour rester ensemble jusqu'en 2029",
+    "de": "Hermoso und die Roma einigen sich auf einen Verbleib bis 2029",
+    "ca": "Hermoso i la Roma arriben a un acord per seguir junts fins al 2029",
+    "it": "Hermoso e la Roma raggiungono un accordo per restare insieme fino al 2029",
+    "zh": "埃尔莫索与罗马达成协议，将共同走到2029年"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "lorenzo-lucca-genoa",
+   "jugador": "Lorenzo Lucca",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "Napoli",
+   "hacia": "Genoa",
+   "equipos": [
+    "genoa",
+    "napoli"
+   ],
+   "titular": {
+    "es": "Lucca, a un paso del Genoa: cesión con opción de 30 millones",
+    "en": "Lucca close to Genoa: loan with a 30 million option",
+    "fr": "Lucca tout proche du Genoa : prêt avec option de 30 millions",
+    "de": "Lucca kurz vor Genoa: Leihe mit 30-Millionen-Option",
+    "ca": "Lucca, a un pas del Genoa: cessió amb opció de 30 milions",
+    "it": "Lucca a un passo dal Genoa: prestito con opzione da 30 milioni",
+    "zh": "卢卡接近加盟热那亚：租借附带3000万买断选项"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "lisandro-martinez-barcelona",
+   "jugador": "Lisandro Martínez",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Manchester United",
+   "hacia": "Barcelona",
+   "equipos": [
+    "fc-barcelona",
+    "manchester-united"
+   ],
+   "titular": {
+    "es": "Lisandro Martínez, el central que el Barcelona mira de reojo",
+    "en": "Lisandro Martínez, the centre-back Barcelona are watching closely",
+    "fr": "Lisandro Martínez, le défenseur central que Barcelone surveille de près",
+    "de": "Lisandro Martínez, der Innenverteidiger, den Barcelona genau beobachtet",
+    "ca": "Lisandro Martínez, el central que el Barcelona mira de reüll",
+    "it": "Lisandro Martínez, il centrale che il Barcellona osserva da vicino",
+    "zh": "利桑德罗·马丁内斯，巴塞罗那密切关注的中后卫"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "kevin-de-bruyne-psv",
+   "jugador": "Kevin De Bruyne",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Napoli",
+   "hacia": "Paris FC o PSV Eindhoven",
+   "equipos": [
+    "napoli",
+    "paris-fc"
+   ],
+   "titular": {
+    "es": "De Bruyne da un vuelco: el Paris FC entra y el PSV ya no corre solo",
+    "en": "De Bruyne twist: Paris FC join in and PSV no longer run alone",
+    "fr": "De Bruyne, le retournement : le Paris FC entre et le PSV ne court plus seul",
+    "de": "De Bruyne-Wende: Paris FC steigt ein, PSV läuft nicht mehr allein",
+    "ca": "De Bruyne fa un tomb: el Paris FC entra i el PSV ja no corre sol",
+    "it": "De Bruyne, la svolta: il Paris FC entra e il PSV non corre più da solo",
+    "zh": "德布劳内反转：巴黎FC加入，埃因霍温不再独跑"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "kevin-danois-dinamo-moscu",
+   "jugador": "Kévin Danois",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Auxerre",
+   "hacia": "Dinamo de Moscú",
+   "equipos": [
+    "aj-auxerre"
+   ],
+   "titular": {
+    "es": "Danois y Moscú: más de 20 millones por el mediocentro del Auxerre",
+    "en": "Danois and Moscow: more than 20 million for Auxerre's midfielder",
+    "fr": "Danois et Moscou : plus de 20 millions pour le milieu d'Auxerre",
+    "de": "Danois und Moskau: Über 20 Millionen für Auxerres Mittelfeldspieler",
+    "ca": "Danois i Moscou: més de 20 milions pel migcampista de l'Auxerre",
+    "it": "Danois e Mosca: più di 20 milioni per il centrocampista dell'Auxerre",
+    "zh": "达努瓦与莫斯科：超过2000万求购欧塞尔中场"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "jeremie-frimpong-borussia-dortmund",
+   "jugador": "Jeremie Frimpong",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Liverpool",
+   "hacia": "Borussia Dortmund",
+   "equipos": [
+    "borussia-dortmund",
+    "liverpool"
+   ],
+   "titular": {
+    "es": "Frimpong vuelve a sonar en Alemania: el Dortmund estudia una cesión de seis meses",
+    "en": "Frimpong linked with Germany return as Dortmund study six-month loan",
+    "fr": "Frimpong de nouveau évoqué en Allemagne: Dortmund étudie un prêt de six mois",
+    "de": "Frimpong wieder in Deutschland im Gespräch: BVB prüft Halbjahresleihe",
+    "ca": "Frimpong torna a sonar a Alemanya: el Dortmund estudia una cessió de sis mesos",
+    "it": "Frimpong torna a far parlare in Germania: il Dortmund studia un prestito di sei mesi",
+    "zh": "弗林蓬再与德国传出联系：多特蒙德研究六个月租借方案"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "ilias-akhomach-valencia",
+   "jugador": "Ilias Akhomach",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Villarreal",
+   "hacia": "Valencia",
+   "equipos": [
+    "valencia-cf",
+    "villarreal-cf"
+   ],
+   "titular": {
+    "es": "Oficial: Akhomach ya es del Valencia, primer refuerzo de invierno",
+    "en": "Official: Akhomach is now a Valencia player, first winter signing",
+    "fr": "Officiel : Akhomach est désormais valencian, première recrue de l'hiver",
+    "de": "Offiziell: Akhomach ist jetzt Valencianer, erste Winterverpflichtung",
+    "ca": "Oficial: Akhomach ja és del València, primer reforç d'hivern",
+    "it": "Ufficiale: Akhomach è del Valencia, primo rinforzo invernale",
+    "zh": "官方：阿霍马什已加盟瓦伦西亚，冬季首援"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "gustavo-varela-juventus",
+   "jugador": "Gustavo Varela",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Monza",
+   "hacia": "Juventus",
+   "equipos": [
+    "atletico-de-madrid",
+    "inter",
+    "juventus",
+    "monza"
+   ],
+   "titular": {
+    "es": "El Monza rechaza 25 millones de la Juventus por Gustavo Varela, el goleador que vale media Serie A",
+    "en": "Monza reject 25 million from Juventus for Gustavo Varela, the goalscorer worth half a Serie A season",
+    "fr": "Monza rejette 25 millions de la Juventus pour Gustavo Varela, le buteur qui vaut une demi-saison de Serie A",
+    "de": "Monza lehnt 25 Millionen von Juventus für Gustavo Varela ab, den Torschützen einer halben Serie-A-Saison",
+    "ca": "El Monza rebutja 25 milions de la Juventus per Gustavo Varela, el golejador que val mitja Serie A",
+    "it": "Il Monza rifiuta 25 milioni della Juventus per Gustavo Varela, il bomber che vale mezza Serie A",
+    "zh": "蒙扎拒绝尤文图斯2500万欧元报价，瓦雷拉成意甲冬窗最大竞价目标"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "german-valera-atletico-de-madrid",
+   "jugador": "Germán Valera",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Elche",
+   "hacia": "Atlético de Madrid",
+   "equipos": [
+    "atletico-de-madrid",
+    "elche-cf",
+    "valencia-cf"
+   ],
+   "titular": {
+    "es": "Germán Valera, de no contar en Valencia a sonar para el Atlético",
+    "en": "Germán Valera, from not counting in Valencia to being linked with Atlético",
+    "fr": "Germán Valera, de ne pas compter à Valence à être cité pour l'Atlético",
+    "de": "Germán Valera, von der Bedeutungslosigkeit in Valencia zum Gerücht bei Atlético",
+    "ca": "Germán Valera, de no comptar al València a sonar per a l'Atlètic",
+    "it": "Germán Valera, dal non contare a Valencia al suonare per l'Atlético",
+    "zh": "赫尔曼·巴莱拉，从在瓦伦西亚无足轻重到与马竞传出联系"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "eliesse-ben-seghir-rennes",
+   "jugador": "Eliesse Ben Seghir",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Bayer Leverkusen",
+   "hacia": "Rennes",
+   "equipos": [
+    "bayer-leverkusen",
+    "stade-rennais"
+   ],
+   "titular": {
+    "es": "Ben Seghir y Regragui: el Rennes reactiva la cesión que el Marsella mira",
+    "en": "Ben Seghir and Regragui: Rennes revive the loan Marseille are watching",
+    "fr": "Ben Seghir et Regragui: Rennes relance le prêt que Marseille regarde",
+    "de": "Ben Seghir und Regragui: Rennes belebt die Leihe, die Marseille beobachtet",
+    "ca": "Ben Seghir i Regragui: el Rennes reactiva la cessió que el Marsella mira",
+    "it": "Ben Seghir e Regragui: il Rennes riattiva il prestito che il Marsiglia guarda",
+    "zh": "本·塞吉尔与雷格拉吉：雷恩重启马赛盯着的租借"
+   }
+  },
+  {
+   "fecha": "2026-12-29",
+   "id": "alvaro-carreras-chelsea",
+   "jugador": "Álvaro Carreras",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Real Madrid",
+   "hacia": "Chelsea, Liverpool o Roma",
+   "equipos": [
+    "chelsea",
+    "liverpool",
+    "real-madrid",
+    "roma"
+   ],
+   "titular": {
+    "es": "Chelsea, Liverpool y Roma miran a Carreras; el Madrid cierra la puerta",
+    "en": "Chelsea, Liverpool and Roma watch Carreras; Madrid close the door",
+    "fr": "Chelsea, Liverpool et la Roma regardent Carreras; Madrid ferme la porte",
+    "de": "Chelsea, Liverpool und Roma beobachten Carreras; Madrid schließt die Tür",
+    "ca": "Chelsea, Liverpool i Roma miren Carreras; el Madrid tanca la porta",
+    "it": "Chelsea, Liverpool e Roma guardano Carreras; il Madrid chiude la porta",
+    "zh": "切尔西、利物浦和罗马关注卡雷拉斯；皇马关门"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "vinicius-junior-arsenal",
+   "jugador": "Vinícius Júnior",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Real Madrid",
+   "hacia": "Arsenal",
+   "equipos": [
+    "arsenal",
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "El entorno de Vinícius sondea al Arsenal y al PSG mientras el Madrid se planta: cuenta con él",
+    "en": "Vinícius's camp sound out Arsenal and PSG while Madrid stand firm: they count on him",
+    "fr": "L'entourage de Vinícius sonde Arsenal et le PSG pendant que Madrid campe: il compte sur lui",
+    "de": "Vinícius' Umfeld sondiert Arsenal und PSG, Madrid bleibt hart: Man zählt auf ihn",
+    "ca": "L'entorn de Vinícius sondeja l'Arsenal i el PSG mentre el Madrid es planta: hi compta",
+    "it": "L'entourage di Vinícius sonda Arsenal e PSG mentre il Madrid resta fermo: conta su di lui",
+    "zh": "维尼修斯团队试探阿森纳和巴黎，皇马态度强硬：球队倚重他"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "samu-aghehowa-tottenham",
+   "jugador": "Samu Aghehowa",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Oporto",
+   "hacia": "Tottenham",
+   "equipos": [
+    "tottenham-hotspur"
+   ],
+   "titular": {
+    "es": "Samu Aghehowa y el muro de los 100 millones: el Tottenham choca con el Oporto",
+    "ca": "Samu Aghehowa i el mur dels 100 milions: el Tottenham xoca amb l'Oporto",
+    "de": "Samu Aghehowa und die 100-Millionen-Mauer: Tottenham prallt auf Porto",
+    "en": "Samu Aghehowa and the 100 million wall: Tottenham hit Porto",
+    "fr": "Samu Aghehowa et le mur des 100 millions: Tottenham bute sur Porto",
+    "it": "Samu Aghehowa e il muro dei 100 milioni: il Tottenham sbatte sul Porto",
+    "zh": "萨穆·阿格霍瓦与1亿之墙：热刺撞上波尔图"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "romelu-lukaku-celta",
+   "jugador": "Romelu Lukaku",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Fenerbahçe",
+   "hacia": "Celta",
+   "equipos": [
+    "celta-de-vigo"
+   ],
+   "titular": {
+    "es": "Lukaku quiere Vigo y el Celta solo pagaría el 30% del sueldo: falta el sí del Fenerbahçe",
+    "en": "Lukaku wants Vigo and Celta would pay only 30% of his salary: Fenerbahçe's yes is missing",
+    "fr": "Lukaku veut Vigo et le Celta ne paierait que 30 % du salaire: il manque le oui de Fenerbahçe",
+    "de": "Lukaku will nach Vigo, Celta würde nur 30 % des Gehalts zahlen: Fenerbahçes Ja fehlt",
+    "ca": "Lukaku vol Vigo i el Celta només pagaria el 30 % del sou: falta el sí del Fenerbahçe",
+    "it": "Lukaku vuole Vigo e il Celta pagherebbe solo il 30% dello stipendio: manca il sì del Fenerbahçe",
+    "zh": "卢卡库想去维戈，塞尔塔只付30%薪水：还差费内巴切点头"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "roberto-fernandez-everton",
+   "jugador": "Roberto Fernández",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Espanyol",
+   "hacia": "Everton",
+   "equipos": [
+    "everton",
+    "rcd-espanyol"
+   ],
+   "titular": {
+    "es": "Roberto Fernández y los 35 millones: el Everton llama, él quiere quedarse",
+    "ca": "Roberto Fernández i els 35 milions: l'Everton truca, ell vol quedar-se",
+    "de": "Roberto Fernandez und die 35 Millionen: Everton ruft, er will bleiben",
+    "en": "Roberto Fernandez and the 35 million: Everton call, he wants to stay",
+    "fr": "Roberto Fernandez et les 35 millions : Everton appelle, il veut rester",
+    "it": "Roberto Fernandez e i 35 milioni: l'Everton chiama, lui vuole restare",
+    "zh": "罗伯托·费尔南德斯与3500万：埃弗顿来电，他想留下"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "marcus-rashford-bayern-munich",
+   "jugador": "Marcus Rashford",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Manchester United",
+   "hacia": "Bayern Múnich",
+   "equipos": [
+    "bayern-munich",
+    "manchester-united"
+   ],
+   "titular": {
+    "es": "Rashford y el Bayern: Kane se rompe y Múnich mira a Old Trafford",
+    "en": "Rashford and Bayern: Kane breaks down and Munich look to Old Trafford",
+    "fr": "Rashford et le Bayern: Kane se blesse et Munich regarde Old Trafford",
+    "de": "Rashford und Bayern: Kane fällt aus, München schaut nach Old Trafford",
+    "ca": "Rashford i el Bayern: Kane es trenca i Munic mira a Old Trafford",
+    "it": "Rashford e il Bayern: Kane si rompe e Monaco guarda Old Trafford",
+    "zh": "拉什福德与拜仁：凯恩倒下，慕尼黑盯上老特拉福德"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "jean-baptiste-bosey-le-havre",
+   "jugador": "Jean-Baptiste Bosey",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Estrasburgo",
+   "hacia": "Le Havre",
+   "equipos": [
+    "le-havre-ac",
+    "paris-fc"
+   ],
+   "titular": {
+    "es": "Bosey, dorsal 80 y misión permanencia: Le Havre pesca en la cantera del Estrasburgo",
+    "en": "Bosey, number 80 and a survival mission: Le Havre fish in Strasbourg's academy",
+    "fr": "Bosey, numéro 80 et mission maintien: Le Havre pioche dans l'académie de Strasbourg",
+    "de": "Bosey, Nummer 80 und Mission Klassenerhalt: Le Havre angelt in Straßburgs Akademie",
+    "ca": "Bosey, dorsal 80 i missió permanència: Le Havre pesca al planter de l'Estrasburg",
+    "it": "Bosey, maglia 80 e missione salvezza: Le Havre pesca nel vivaio dello Strasburgo",
+    "zh": "博塞身披80号肩负保级使命：勒阿弗尔从斯特拉斯堡青训淘人"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "ilyes-hamache-villarreal",
+   "jugador": "Ilyes Hamache",
+   "tipo": "Fichaje",
+   "estado": "Oficial",
+   "desde": "Cambuur",
+   "hacia": "Villarreal",
+   "equipos": [
+    "villarreal-cf"
+   ],
+   "titular": {
+    "es": "Hamache ya es groguet: el Villarreal firma hasta 2032 al extremo del Cambuur",
+    "en": "Hamache is now a Yellow: Villarreal sign the Cambuur winger until 2032",
+    "fr": "Hamache est déjà groguet: Villarreal signe l'ailier du Cambuur jusqu'en 2032",
+    "de": "Hamache ist schon ein Gelber: Villarreal verpflichtet den Cambuur-Flügelspieler bis 2032",
+    "ca": "Hamache ja és groguet: el Vila-real firma fins al 2032 l'extrem del Cambuur",
+    "it": "Hamache è già groguet: il Villarreal firma fino al 2032 l'esterno del Cambuur",
+    "zh": "哈马什已是黄色潜水艇一员：比利亚雷亚尔签下坎布尔边锋至2032年"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "gianluigi-donnarumma-inter",
+   "jugador": "Gianluigi Donnarumma",
+   "tipo": "Fichaje",
+   "estado": "Rumor",
+   "desde": "Manchester City",
+   "hacia": "Inter",
+   "equipos": [
+    "inter",
+    "manchester-city"
+   ],
+   "titular": {
+    "es": "El Inter valora a Donnarumma: el capitán de Italia, en la lista nerazzurra",
+    "en": "Inter weigh up Donnarumma: Italy's captain on the nerazzurri list",
+    "fr": "L'Inter évalue Donnarumma: le capitaine de l'Italie sur la liste nerazzurra",
+    "de": "Inter prüft Donnarumma: Italiens Kapitän auf der Nerazzurri-Liste",
+    "ca": "L'Inter valora Donnarumma: el capità d'Itàlia, a la llista nerazzurra",
+    "it": "L'Inter valuta Donnarumma: il capitano dell'Italia nella lista nerazzurra",
+    "zh": "国际米兰评估唐纳鲁马：意大利队长进入蓝黑名单"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "formose-mendy-angers",
+   "jugador": "Formose Mendy",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Lorient",
+   "hacia": "Angers",
+   "equipos": [
+    "angers-sco",
+    "fc-lorient"
+   ],
+   "titular": {
+    "es": "Mendy al Angers: un central sin minutos para una defensa que se hunde",
+    "en": "Mendy to Angers: a centre-back without minutes for a sinking defence",
+    "fr": "Mendy à Angers: un central sans minutes pour une défense qui coule",
+    "de": "Mendy nach Angers: Ein Innenverteidiger ohne Minuten für eine sinkende Abwehr",
+    "ca": "Mendy a l'Angers: un central sense minuts per a una defensa que s'enfonsa",
+    "it": "Mendy all'Angers: un centrale senza minuti per una difesa che affonda",
+    "zh": "门迪加盟昂热：为下沉防线找来一名没有出场时间的中卫"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "endrick-milan",
+   "jugador": "Endrick",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Real Madrid",
+   "hacia": "Milan",
+   "equipos": [
+    "ac-milan",
+    "real-madrid"
+   ],
+   "titular": {
+    "es": "El Milan insiste por Endrick y el Real Madrid cierra la puerta de enero",
+    "en": "Milan keep pushing for Endrick and Real Madrid shut the January door",
+    "fr": "Milan insiste pour Endrick et le Real Madrid ferme la porte de janvier",
+    "de": "Milan drängt bei Endrick und Real Madrid schließt die Januar-Tür",
+    "ca": "El Milan insisteix per Endrick i el Real Madrid tanca la porta de gener",
+    "it": "Il Milan insiste per Endrick e il Real Madrid chiude la porta di gennaio",
+    "zh": "米兰坚持追求恩德里克，皇家马德里关上1月的大门"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "eder-garcia-athletic-club",
+   "jugador": "Eder García",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Córdoba",
+   "hacia": "Athletic Club",
+   "equipos": [
+    "athletic-club"
+   ],
+   "titular": {
+    "es": "Eder García vuelve al Athletic: la cláusula que la lesión de Prados activó",
+    "en": "Eder García returns to Athletic: the clause Prados's injury activated",
+    "fr": "Eder García revient à l'Athletic: la clause que la blessure de Prados a activée",
+    "de": "Eder García kehrt zu Athletic zurück: die Klausel, die Prados' Verletzung aktivierte",
+    "ca": "Eder García torna a l'Athletic: la clàusula que la lesió de Prados va activar",
+    "it": "Eder García torna all'Athletic: la clausola che l'infortunio di Prados ha attivato",
+    "zh": "埃德尔·加西亚回归毕尔巴鄂竞技：普拉多斯受伤激活的条款"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "cody-gakpo-tottenham",
+   "jugador": "Cody Gakpo",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Liverpool",
+   "hacia": "Tottenham",
+   "equipos": [
+    "liverpool",
+    "tottenham-hotspur"
+   ],
+   "titular": {
+    "es": "Gakpo marcó dos al Tottenham y ahora suena para el Tottenham",
+    "ca": "Gakpo va marcar dos al Tottenham i ara sona per al Tottenham",
+    "de": "Gakpo traf zweimal gegen Tottenham und wird jetzt mit Tottenham in Verbindung gebracht",
+    "en": "Gakpo scored twice against Tottenham and now is linked with Tottenham",
+    "fr": "Gakpo a marqué deux fois contre Tottenham et maintenant il est annoncé à Tottenham",
+    "it": "Gakpo ha segnato due gol al Tottenham e ora è accostato al Tottenham",
+    "zh": "加克波对热刺打进两球，如今与热刺传出绯闻"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "artem-dovbyk-valencia",
+   "jugador": "Artem Dovbyk",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Roma (cedido en el Bolonia)",
+   "hacia": "Valencia",
+   "equipos": [
+    "bologna",
+    "roma",
+    "valencia-cf"
+   ],
+   "titular": {
+    "es": "El Valencia pone la primera oferta por Dovbyk y la Roma pide un peaje extra",
+    "en": "Valencia make their first offer for Dovbyk and Roma ask for an extra fee",
+    "fr": "Valence fait sa première offre pour Dovbyk et la Roma demande un péage supplémentaire",
+    "de": "Valencia legt erstes Angebot für Dovbyk vor, Roma verlangt eine Extragebühr",
+    "ca": "El València fa la primera oferta per Dovbyk i la Roma demana un peatge extra",
+    "it": "Il Valencia presenta la prima offerta per Dovbyk e la Roma chiede un pedaggio extra",
+    "zh": "瓦伦西亚为多夫比克送上首份报价，罗马要求额外费用"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "amad-diallo-milan",
+   "jugador": "Amad Diallo",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Manchester United",
+   "hacia": "Milan o Atlético de Madrid",
+   "equipos": [
+    "ac-milan",
+    "atletico-de-madrid",
+    "manchester-united"
+   ],
+   "titular": {
+    "es": "Amad Diallo, talento en pausa: Milan y Atlético miran a Old Trafford",
+    "ca": "Amad Diallo, talent en pausa: Milan i Atlético miren Old Trafford",
+    "de": "Amad Diallo, Talent in Pause: Milan und Atletico schauen nach Old Trafford",
+    "en": "Amad Diallo, talent on pause: Milan and Atletico look at Old Trafford",
+    "fr": "Amad Diallo, talent en pause : Milan et l'Atlético regardent Old Trafford",
+    "it": "Amad Diallo, talento in pausa: Milan e Atlético guardano Old Trafford",
+    "zh": "阿马德·迪亚洛：天赋暂停，米兰和马竞注视老特拉福德"
+   }
+  },
+  {
+   "fecha": "2026-12-28",
+   "id": "alejandro-garnacho-roma",
+   "jugador": "Alejandro Garnacho",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Chelsea (cedido en el Aston Villa)",
+   "hacia": "Roma",
+   "equipos": [
+    "aston-villa",
+    "chelsea",
+    "roma"
+   ],
+   "titular": {
+    "es": "Garnacho busca salida y la Roma vuelve a aparecer en su camino",
+    "en": "Garnacho looks for a way out and Roma appear in his path again",
+    "fr": "Garnacho cherche une sortie et la Roma réapparaît sur son chemin",
+    "de": "Garnacho sucht einen Ausweg und die Roma taucht wieder in seinem Weg auf",
+    "ca": "Garnacho busca sortida i la Roma torna a aparèixer en el seu camí",
+    "it": "Garnacho cerca un'uscita e la Roma riappare sul suo cammino",
+    "zh": "加纳乔寻找出路，罗马再次出现在他的道路上"
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "id": "rayan-ait-nouri-juventus",
+   "jugador": "Rayan Aït-Nouri",
+   "tipo": "Cesión",
+   "estado": "Rumor",
+   "desde": "Manchester City",
+   "hacia": "Juventus",
+   "equipos": [
+    "juventus",
+    "manchester-city"
+   ],
+   "titular": {
+    "es": "La Juventus busca la cesión de Aït-Nouri, sin minutos en el City",
+    "en": "Juventus chase a loan for Aït-Nouri, frozen out at City",
+    "fr": "La Juventus cherche le prêt d'Aït-Nouri, sans minutes à City",
+    "de": "Juventus sucht die Leihe von Aït-Nouri, ohne Minuten bei City",
+    "ca": "La Juventus busca la cessió d'Aït-Nouri, sense minuts al City",
+    "it": "La Juventus cerca il prestito di Aït-Nouri, senza minuti al City",
+    "zh": "尤文图斯寻求租借艾特-努里，他在曼城没有出场时间"
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "id": "juan-carlos-arana-oviedo",
+   "jugador": "Juan Carlos Arana",
+   "tipo": "Fichaje",
+   "estado": "Oficial",
+   "desde": "Racing de Santander",
+   "hacia": "Real Oviedo",
+   "equipos": [
+    "racing-de-santander"
+   ],
+   "titular": {
+    "es": "Raúl ya tiene su nueve: Arana cambia Santander por Oviedo hasta 2029",
+    "en": "Raúl has his number nine: Arana swaps Santander for Oviedo until 2029",
+    "fr": "Raúl tient son numéro neuf: Arana quitte Santander pour Oviedo jusqu'en 2029",
+    "de": "Raúl hat seine Nummer neun: Arana wechselt von Santander nach Oviedo bis 2029",
+    "ca": "Raúl ja té el seu nou: Arana canvia Santander per Oviedo fins al 2029",
+    "it": "Raúl ha il suo numero nove: Arana lascia Santander per Oviedo fino al 2029",
+    "zh": "劳尔的中锋到了：阿拉纳离开桑坦德，加盟奥维耶多至2029年"
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "id": "dominik-prpic-levante",
+   "jugador": "Dominik Prpić",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Oporto",
+   "hacia": "Levante",
+   "equipos": [
+    "levante-ud"
+   ],
+   "titular": {
+    "es": "Oficial: Prpić refuerza la defensa del Levante cedido por el Oporto, con opción de 7 millones",
+    "en": "Official: Prpić strengthens Levante's defence on loan from Porto, with a 7 million option",
+    "fr": "Officiel: Prpić renforce la défense de Levante en prêt de Porto, option de 7 millions",
+    "de": "Offiziell: Prpić verstärkt Levantes Abwehr leihweise von Porto, Option über 7 Millionen",
+    "ca": "Oficial: Prpić reforça la defensa del Llevant cedit per l'Oporto, opció de 7 milions",
+    "it": "Ufficiale: Prpić rafforza la difesa del Levante in prestito dal Porto, opzione da 7 milioni",
+    "zh": "官方：普尔皮奇从波尔图租借加盟莱万特，附带700万欧元选项"
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "id": "alexander-sorloth-fenerbahce",
+   "jugador": "Alexander Sørloth",
+   "tipo": "Salida",
+   "estado": "Rumor",
+   "desde": "Atlético de Madrid",
+   "hacia": "Fenerbahçe o Juventus",
+   "equipos": [
+    "atletico-de-madrid",
+    "juventus"
+   ],
+   "titular": {
+    "es": "El Fenerbahçe toma la delantera por Sørloth para tapar el hueco de Lukaku; la Juventus pregunta",
+    "en": "Fenerbahçe move ahead for Sørloth to fill Lukaku's gap; Juventus ask",
+    "fr": "Fenerbahçe prend l'avantage pour Sørloth afin de combler le vide de Lukaku; la Juventus se renseigne",
+    "de": "Fenerbahçe prescht für Sørloth vor, um Lukakus Lücke zu füllen; Juventus fragt an",
+    "ca": "El Fenerbahçe pren la davantera per Sørloth per tapar el forat de Lukaku; la Juventus pregunta",
+    "it": "Il Fenerbahçe passa avanti per Sørloth per tappare il vuoto di Lukaku; la Juventus chiede",
+    "zh": "费内巴切抢占先机追求瑟洛特填补卢卡库空缺；尤文图斯已询问"
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "id": "mauro-arambarri-osasuna",
+   "jugador": "Mauro Arambarri",
+   "tipo": "Cesión",
+   "estado": "Muy cerca",
+   "desde": "River Plate",
+   "hacia": "Osasuna",
+   "equipos": [
+    "ca-osasuna"
+   ],
+   "titular": {
+    "es": "Arambarri, muy cerca de Osasuna: principio de acuerdo con River y un fleco por cerrar",
+    "en": "Arambarri very close to Osasuna: agreement in principle with River and one loose end",
+    "fr": "Arambarri très proche d'Osasuna: accord de principe avec River et un détail à fermer",
+    "de": "Arambarri ganz nah bei Osasuna: grundsätzliche Einigung mit River und ein loser Faden",
+    "ca": "Arambarri, molt a prop de l'Osasuna: principi d'acord amb River i un serrell per tancar",
+    "it": "Arambarri vicinissimo all'Osasuna: accordo di principio con il River e un dettaglio da chiudere",
+    "zh": "阿拉姆巴里非常接近奥萨苏纳：与河床达成原则协议，还剩一个尾巴"
+   }
+  },
+  {
+   "fecha": "2026-12-24",
+   "id": "richarlison-trabzonspor",
+   "jugador": "Richarlison",
+   "tipo": "Fichaje",
+   "estado": "Oficial",
+   "desde": "Tottenham",
+   "hacia": "Trabzonspor",
+   "equipos": [
+    "tottenham-hotspur"
+   ],
+   "titular": {
+    "es": "Oficial: Richarlison deja el Tottenham y el 1 de enero jugará en el Trabzonspor",
+    "ca": "Oficial: Richarlison deixa el Tottenham i l'1 de gener jugarà al Trabzonspor",
+    "de": "Offiziell: Richarlison verlässt Tottenham und spielt ab 1. Januar für Trabzonspor",
+    "en": "Official: Richarlison leaves Tottenham and will play for Trabzonspor from 1 January",
+    "fr": "Officiel: Richarlison quitte Tottenham et jouera à Trabzonspor dès le 1er janvier",
+    "it": "Ufficiale: Richarlison lascia il Tottenham e il 1° gennaio giocherà nel Trabzonspor",
+    "zh": "官方：理查利森离开热刺，1月1日起效力特拉布宗体育"
+   }
+  },
+  {
+   "fecha": "2026-12-21",
+   "id": "sergio-akieme-malaga",
+   "jugador": "Sergio Akieme",
+   "tipo": "Cesión",
+   "estado": "Oficial",
+   "desde": "Stade de Reims",
+   "hacia": "Málaga",
+   "equipos": [
+    "malaga-cf"
+   ],
+   "titular": {
+    "es": "Oficial: Akieme refuerza al Málaga cedido por el Stade de Reims tras pasar el reconocimiento",
+    "en": "Official: Akieme strengthens Málaga on loan from Stade de Reims after passing his medical",
+    "fr": "Officiel: Akieme renforce Málaga en prêt du Stade de Reims après sa visite médicale",
+    "de": "Offiziell: Akieme verstärkt Málaga leihweise von Stade de Reims nach Medizincheck",
+    "ca": "Oficial: Akieme reforça el Màlaga cedit per l'Stade de Reims després del reconeixement",
+    "it": "Ufficiale: Akieme rafforza il Málaga in prestito dallo Stade de Reims dopo le visite mediche",
+    "zh": "官方：阿基耶梅从兰斯租借加盟马拉加，体检已通过"
+   }
+  }
  ]
 }

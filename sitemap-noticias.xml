@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/harvey-elliott-hull-city.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:09:00+01:00</news:publication_date>
+      <news:title>El Hull City mueve ficha por Harvey Elliott: cesión con opción de compra para sacarlo de su año gris en el Valencia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/romelu-lukaku-celta.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -310,54 +318,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T23:09:00+01:00</news:publication_date>
       <news:title>El Everton pone los 35 millones de la cláusula de Roberto Fernández y el Espanyol le abre la puerta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/martin-vitik-gladbach.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>Acuerdo total por Vitík: cesión al Gladbach sin opción de compra y reconocimiento el 2 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/hakan-calhanoglu-renovacion-inter.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>Freno a la renovación de Çalhanoğlu: su agente niega el acuerdo con el Inter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/folarin-balogun-fenerbahce.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>El Fenerbahçe llama al Mónaco por Balogun: relevo de Lukaku con precio de 45 a 50 millones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/gustavo-varela-juventus.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>El Tottenham abre conversaciones por Gustavo Varela y prepara su primera oferta al Monza</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/michael-olise-renovacion-bayern.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>El Bayern prepara un sueldo de galáctico para blindar a Olise hasta 2032</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/maxi-araujo-nottingham-forest.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
-      <news:title>El Forest va a por Maxi Araújo y el United se aparta de la puja</news:title>
     </news:news>
   </url>
   <url>

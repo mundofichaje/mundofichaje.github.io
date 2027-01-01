@@ -7,6 +7,15 @@
     <description>Rumores, oficiales y última hora del mercado</description>
     <language>es</language>
     <item>
+      <title>El Hull City mueve ficha por Harvey Elliott: cesión con opción de compra para sacarlo de su año gris en el Valencia</title>
+      <link>https://mundofichaje.github.io/noticia/harvey-elliott-hull-city.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/harvey-elliott-hull-city.html</guid>
+      <pubDate>Fri, 01 Jan 2027 23:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>El Hull City ha abierto conversaciones con el Liverpool para llevarse cedido a Harvey Elliott hasta final de temporada, con una opción de compra en verano. El mediapunta está cedido en el Valencia, donde suma 412 minutos en 10 partidos y todavía no ha sido titular en LaLiga. Para que salga en…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Harvey_Elliott_in_2022.jpg/1280px-Harvey_Elliott_in_2022.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Zahavi frena lo de Lukaku y el Celta: «No hemos dado nuestra palabra a nadie»</title>
       <link>https://mundofichaje.github.io/noticia/romelu-lukaku-celta.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/noticia/romelu-lukaku-celta.html</guid>
@@ -446,15 +455,6 @@
       <category>Premier League</category>
       <description>El Manchester United preguntó al Real Madrid si Antonio Rüdiger estaba disponible para enero, también por Éder Militão; el club blanco no quiere abrir la puerta a su salida en invierno y una salida libre en verano sería una posibilidad seria.</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg/1280px-Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>El Bilal Touré deja el Parma en enero: vuelta al Atalanta y otra cesión en camino</title>
-      <link>https://mundofichaje.github.io/noticia/el-bilal-toure-parma-salida.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/el-bilal-toure-parma-salida.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>La cesión de El Bilal Touré al Parma se cancelará en enero: volverá al Atalanta y se le buscará un nuevo préstamo para la segunda mitad de la temporada, con Monza y Lecce atentos y sin acuerdo cerrado todavía.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Interm%C3%A8de_rafraichissement.jpg/1280px-Interm%C3%A8de_rafraichissement.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

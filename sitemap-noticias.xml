@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/romelu-lukaku-celta.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T20:09:00+01:00</news:publication_date>
+      <news:title>Zahavi frena lo de Lukaku y el Celta: «No hemos dado nuestra palabra a nadie»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/ola-aina-everton.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -177,14 +185,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/romelu-lukaku-celta.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
-      <news:title>Lukaku acepta bajarse el sueldo y ya tiene acuerdo con el Celta: falta rescindir con el Fenerbahçe</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/rayan-ait-nouri-juventus.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -358,46 +358,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T23:09:00+01:00</news:publication_date>
       <news:title>El Forest va a por Maxi Araújo y el United se aparta de la puja</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/lorenzo-lucca-genoa.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T20:09:00+01:00</news:publication_date>
-      <news:title>Oficial: Lucca ya es del Genoa, cedido por el Napoli y con el 23 a la espalda</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/mario-hermoso-roma-renovacion.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T20:09:00+01:00</news:publication_date>
-      <news:title>Oficial: Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/amad-diallo-milan.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T20:09:00+01:00</news:publication_date>
-      <news:title>Amad Diallo ya tiene precio: el United acepta venderlo en enero por 48 millones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/antonio-rudiger-manchester-united.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T20:09:00+01:00</news:publication_date>
-      <news:title>El United pregunta por Rüdiger y el Madrid cierra la puerta de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/el-bilal-toure-parma-salida.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T20:09:00+01:00</news:publication_date>
-      <news:title>El Bilal Touré deja el Parma en enero: vuelta al Atalanta y otra cesión en camino</news:title>
     </news:news>
   </url>
   <url>

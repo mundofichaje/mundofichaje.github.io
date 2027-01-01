@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/ola-aina-everton.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:09:00+01:00</news:publication_date>
+      <news:title>El Everton ya ha puesto 15 millones más 5 en variables por Ola Aina</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/ozan-kabak-inter.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:09:00+01:00</news:publication_date>
+      <news:title>El Inter adelanta a enero el plan Kabak: central ya, sin esperar a la cláusula del verano</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/kevin-de-bruyne-psv.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:09:00+01:00</news:publication_date>
+      <news:title>Tercera oferta del PSV por De Bruyne: 4 millones más 1 en variables y el Napoli pide un empujón más</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/jorge-de-frutos-atletico.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -166,14 +190,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
       <news:title>La Juventus contacta con el City por Aït-Nouri: quiere cesión y el City prefiere vender</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/kevin-de-bruyne-psv.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
-      <news:title>De Bruyne solo quiere el PSV y el club neerlandés sube hasta la cifra del Napoli</news:title>
     </news:news>
   </url>
   <url>
@@ -382,46 +398,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T20:09:00+01:00</news:publication_date>
       <news:title>El Bilal Touré deja el Parma en enero: vuelta al Atalanta y otra cesión en camino</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/josip-juranovic-salida-union.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
-      <news:title>Juranović queda libre: el Union rescinde y enero gana un lateral internacional</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/jude-bellingham-renovacion.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
-      <news:title>Bellingham firma hasta 2032: el Madrid blinda a su jefe del centro del campo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/john-stones-everton.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
-      <news:title>El Everton se pone primero en la fila por John Stones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/frank-anguissa-marsella.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
-      <news:title>Anguissa y el regreso a Marsella: dispuesto a rebajarse el sueldo, con el precio del Napoli como gran obstáculo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/robin-le-normand-inter.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
-      <news:title>Le Normand, primer nombre del Inter para su defensa: contactos abiertos y pulso con el Atlético</news:title>
     </news:news>
   </url>
   <url>

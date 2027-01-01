@@ -7,6 +7,15 @@
     <description>Transfer rumours, done deals and latest market news</description>
     <language>en</language>
     <item>
+      <title>Hull City make their move for Harvey Elliott: a loan with an option to buy to rescue him from a grey year at Valencia</title>
+      <link>https://mundofichaje.github.io/en/noticia/harvey-elliott-hull-city.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/en/noticia/harvey-elliott-hull-city.html</guid>
+      <pubDate>Fri, 01 Jan 2027 23:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>Hull City have opened talks with Liverpool to take Harvey Elliott on loan until the end of the season, with an option to buy in the summer. The attacking midfielder is on loan at Valencia, where he has played 412 minutes in 10 matches and has yet to start a La Liga game. For a January exit…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Harvey_Elliott_in_2022.jpg/1280px-Harvey_Elliott_in_2022.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Zahavi cools the Lukaku-to-Celta story: &#x27;We have not given our word to anyone&#x27;</title>
       <link>https://mundofichaje.github.io/en/noticia/romelu-lukaku-celta.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/en/noticia/romelu-lukaku-celta.html</guid>
@@ -446,15 +455,6 @@
       <category>Premier League</category>
       <description>Manchester United asked Real Madrid whether Antonio Rüdiger was available for January, and also about Éder Militão; the Spanish club do not want to open the door to a winter departure, while a free exit in summer would be a serious possibility.</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg/1280px-Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>El Bilal Touré leaves Parma in January: back to Atalanta, then another loan</title>
-      <link>https://mundofichaje.github.io/en/noticia/el-bilal-toure-parma-salida.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/en/noticia/el-bilal-toure-parma-salida.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>El Bilal Touré&#x27;s loan at Parma will be cancelled in January: he will return to Atalanta and a new loan will be sought for the second half of the season, with Monza and Lecce watching and no agreement closed yet.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Interm%C3%A8de_rafraichissement.jpg/1280px-Interm%C3%A8de_rafraichissement.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

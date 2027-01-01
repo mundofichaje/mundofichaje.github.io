@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/jorge-de-frutos-atletico.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T14:09:00+01:00</news:publication_date>
+      <news:title>Jorge de Frutos vuelve a la órbita del Atlético: mañana se enfrenta en Vallecas al club que lo quiere</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/lamine-camara-liverpool.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T14:09:00+01:00</news:publication_date>
+      <news:title>El Liverpool mueve ficha por Lamine Camara: contactos abiertos con el Monaco por el mediocentro que ya rozó el Chelsea</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/alejandro-garnacho-roma.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T14:09:00+01:00</news:publication_date>
+      <news:title>Garnacho dice sí a la Roma: dos contactos en 48 horas y la fórmula por cerrar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/franco-mastantuono-napoli.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T14:09:00+01:00</news:publication_date>
+      <news:title>Mastantuono y el tercer camino: el Madrid estudia repescarlo tras la lesión de Endrick</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/adrian-marin-girona.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -161,14 +193,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/alejandro-garnacho-roma.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
-      <news:title>La Roma vuelve a por Garnacho y el extremo abre la puerta</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/jean-philippe-mateta-manchester-united.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -214,14 +238,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
       <news:title>Vinícius Júnior, entre el Manchester United y el Arsenal: rumor de verano con enero frenado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/franco-mastantuono-napoli.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Mastantuono, entre Nápoles y Como: dos italianos pelean por su cesión</news:title>
     </news:news>
   </url>
   <url>
@@ -406,38 +422,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T17:09:00+01:00</news:publication_date>
       <news:title>Le Normand, primer nombre del Inter para su defensa: contactos abiertos y pulso con el Atlético</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/ryunosuke-sato-eldense.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
-      <news:title>Sato cambia Mestalla por Elda: el Valencia cede a su joya japonesa al Eldense de Messi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/wesley-fofana-salida-chelsea.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
-      <news:title>El Chelsea abre la puerta a Fofana: venta en enero si llega la cifra</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/johan-manzambi-arsenal.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
-      <news:title>El Arsenal pregunta por Manzambi, el suizo que reparte goles en el Villa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/sidny-lopes-cabral-sevilla.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
-      <news:title>El Sevilla pide la cesión de Lopes Cabral, el lateral del gol del Mundial que cubre tres huecos</news:title>
     </news:news>
   </url>
   <url>

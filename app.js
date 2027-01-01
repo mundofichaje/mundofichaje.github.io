@@ -962,12 +962,13 @@ function botonEscudo(e, esLiga) {
       data-liga="${esc(e.liga)}" data-buscar="${esc(e.buscar)}" data-slug="${esc(slugClub(e.nombre))}"
       title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</a>`;
   }
-  // La clasificación va unida a la pestaña de su liga (Jose 2026-12-30).
+  // Sin rótulo bajo el logo (Jose 2027-01-01): el logo es el botón y la
+  // clasificación se ve dentro de la pestaña de la liga y en el enlace
+  // «Clasificación — <liga>» de la cabecera al elegirla. No volver a poner
+  // ningún texto debajo de los logos de liga.
   return `<div class="liga-celda"><button type="button" class="escudo-btn escudo-liga"
       data-liga="${esc(e.liga)}" data-buscar="" data-slug=""
-      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</button>
-    <a class="clasificacion-liga" href="${esc(enlaceClasificacion(e.liga))}"
-      aria-label="${esc(t().clasificacionDe(e.nombre))}">${esc(t().clasificacion)}</a></div>`;
+      title="${esc(e.nombre)}" aria-label="${esc(etiqueta)}">${dentro}</button></div>`;
 }
 /* Jornada actual de la liga elegida con todos sus resultados (Jose
    2026-12-30): mismo bloque sin repetir equipo que generar_paginas.py;

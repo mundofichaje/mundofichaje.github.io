@@ -263,7 +263,7 @@ enlaza ninguna URL estática nueva).
 
 - **Cuenta atrás viva:** la cabecera muestra un reloj `días hh:mm:ss` hasta el **cierre** del mercado, bajando cada segundo (antes «abre en 3 días»); antes de la apertura indica también la fecha de apertura. En los 7 idiomas.
 - **Cinta de última hora con titular completo:** pasa «Estado · titular completo del artículo» (con su traducción), lo más reciente primero; nunca el resumen críptico jugador/origen/destino.
-- **Ligas y clasificación juntas:** el apartado dice «Elige una liga para ver sus equipos y clasificación» y cada botón de liga lleva unida debajo su pestaña «Clasificación» de esa liga; al elegir una liga, su clasificación sigue accesible junto al título. No hay fila separada de clasificaciones. Las páginas `/clasificacion/<liga>.html` siguen igual.
+- **Ligas y clasificación juntas:** el apartado dice «Elige una liga para ver sus equipos y clasificación»; los logos de liga son los botones, sin ningún rótulo debajo (ver tanda 2027-01-01), y al elegir una liga su clasificación se ve dentro de su pestaña y en el enlace «Clasificación — <liga>» junto al título. No hay fila separada de clasificaciones. Las páginas `/clasificacion/<liga>.html` siguen igual.
 - **Sin barra contador:** retirada la fila «N movimientos · oficiales · muy cerca · rumores» (menos es más). Los filtros por estado siguen.
 - **Renovaciones sin flecha:** si origen y destino son el mismo club, la banda muestra un solo escudo y nombre con la etiqueta del tipo (p. ej. «Renovación»), sin flecha ni repetición, en tarjetas, artículos SPA y estáticos y listas. «Agente libre» y «Destino por concretar» se traducen en los 7 idiomas.
 - **ÚLTIMA HORA caduca a las 3 horas:** solo parpadea lo colgado en la ronda actual (las rondas van cada 3 horas); lo de la ronda anterior ya no es última hora. Las rondas marcan `ultima_hora` solo en lo nuevo o cambiado en esa ronda, con `ultima_hora_en` de esa ronda.
@@ -295,6 +295,20 @@ resultado final, marcador en directo y próximos partidos.
   snapshots ni tarjetas. Al acabar, queda el resultado final.
 - Cada ronda ya refresca calendarios y regenera páginas, así que la
   jornada estática se actualiza sola en cada ronda.
+
+## Sin rótulo bajo los logos de liga (2027-01-01)
+
+Jose pidió quitar el texto «Clasificación» (y su traducción en los demás
+idiomas) que salía DEBAJO de cada logotipo de liga en la franja de la
+portada. Hecho: `botonEscudo` en `app.js` ya no pinta el enlace
+`.clasificacion-liga` bajo el botón y `styles.css` ya no lleva esa clase
+ni los radios inferiores a cero del botón. **Checklist de regresión:**
+antes de publicar, comprobar que bajo los cinco logos de liga no aparece
+ningún rótulo, que los logos siguen siendo los botones que llenan la
+celda y que al pinchar una liga se siguen viendo sus equipos y su
+clasificación (integrada en la pestaña y en el enlace «Clasificación —
+<liga>» de la cabecera, que NO se toca, igual que las páginas
+`/clasificacion/<liga>.html`).
 
 ## Crecimiento: tráfico, compartir y monetización (2026-12-31)
 
@@ -338,5 +352,17 @@ Norma de ronda: cada ronda regenera hubs/RSS/sitemaps con
 `generar_paginas.py` (sale solo de los datos) y el validador exige páginas
 de liga, RSS por idioma, manifest y sitemap de noticias. En el pack del
 vídeo diario: descripción y comentario fijado enlazan la noticia y la ficha
-del club con UTM (`?utm_source=youtube&utm_medium=video&utm_campaign=diario`)
+del club con UTM (`?utm_source=youtube&utm_medium=video&utm_campaign=mercado-enero`)
 para saber qué tráfico trae YouTube cuando haya medición.
+
+**Distribución legítima (2027-01-01):** prohibido generar tráfico con bots,
+visitas automáticas, clics en anuncios o interacción con pop-ups: es tráfico
+inválido para Adsterra y Google y puede cerrar la cuenta publicitaria. El
+equipo de distribución trabaja así: cada ronda genera
+`textos-redes.md` en su carpeta con un texto listo por red (X, Facebook,
+Instagram, Telegram, WhatsApp) y por historia con última hora, con UTM
+propio por red (`utm_medium=social`, `utm_campaign=mercado-enero`). Los
+textos se publican desde las cuentas de Jose cuando existan; sin cuenta
+conectada quedan listos en la carpeta de la ronda. Detalle y lista de
+agregadores/comunidades en
+`~/workspace/your_files/mundo-fichaje-crecimiento/distribucion-legitima-asistentes.md`.

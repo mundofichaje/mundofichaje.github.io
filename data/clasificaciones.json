@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "temporada": "2026-27",
  "ligas": {
   "LaLiga": {
@@ -292,7 +292,7 @@
   "Premier League": {
    "fuente": "Wikipedia · tabla 2026–27 Premier League (fuente: Premier League)",
    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
-   "actualizado": "2026-12-31",
+   "actualizado": "2027-01-01",
    "filas": [
     {
      "posicion": 1,
@@ -338,6 +338,20 @@
     },
     {
      "posicion": 4,
+     "pj": 19,
+     "g": 9,
+     "e": 6,
+     "p": 4,
+     "gf": 30,
+     "gc": 15,
+     "dg": 15,
+     "puntos": 33,
+     "slug": "leeds-united",
+     "nombre": "Leeds United",
+     "zona": "champions"
+    },
+    {
+     "posicion": 5,
      "pj": 18,
      "g": 9,
      "e": 6,
@@ -348,20 +362,6 @@
      "puntos": 33,
      "slug": "liverpool",
      "nombre": "Liverpool",
-     "zona": "champions"
-    },
-    {
-     "posicion": 5,
-     "pj": 18,
-     "g": 8,
-     "e": 6,
-     "p": 4,
-     "gf": 27,
-     "gc": 14,
-     "dg": 13,
-     "puntos": 30,
-     "slug": "leeds-united",
-     "nombre": "Leeds United",
      "zona": "europa"
     },
     {
@@ -431,7 +431,7 @@
      "dg": 1,
      "puntos": 26,
      "slug": "afc-bournemouth",
-     "nombre": "AFC Bournemouth",
+     "nombre": "Bournemouth",
      "zona": null
     },
     {
@@ -478,13 +478,13 @@
     },
     {
      "posicion": 14,
-     "pj": 18,
+     "pj": 19,
      "g": 4,
      "e": 7,
-     "p": 7,
-     "gf": 18,
-     "gc": 25,
-     "dg": -7,
+     "p": 8,
+     "gf": 19,
+     "gc": 28,
+     "dg": -9,
      "puntos": 19,
      "slug": "everton",
      "nombre": "Everton",

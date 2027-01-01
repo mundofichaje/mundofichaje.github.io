@@ -7,6 +7,15 @@
     <description>转会传闻、官宣与市场最新消息</description>
     <language>zh</language>
     <item>
+      <title>赫尔城为哈维·埃利奥特出手：租借加买断选项，想把他从瓦伦西亚的灰色一年里救出来</title>
+      <link>https://mundofichaje.github.io/zh/noticia/harvey-elliott-hull-city.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/harvey-elliott-hull-city.html</guid>
+      <pubDate>Fri, 01 Jan 2027 23:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>赫尔城已与利物浦展开谈判，希望租借哈维·埃利奥特至本赛季结束，并附带夏季买断选项。这位进攻型中场目前被租借在瓦伦西亚，本赛季出场10次共412分钟，在西甲还没有首发过。若要在一月离队，利物浦和瓦伦西亚必须先就提前结束租借达成一致。目前状态：传闻，接触已经展开，但还没有任何签约。</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Harvey_Elliott_in_2022.jpg/1280px-Harvey_Elliott_in_2022.jpg" medium="image"/>
+    </item>
+    <item>
       <title>扎哈维给卢卡库加盟塞尔塔一事降温：“我们没有向任何人作出承诺”</title>
       <link>https://mundofichaje.github.io/zh/noticia/romelu-lukaku-celta.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/romelu-lukaku-celta.html</guid>
@@ -446,15 +455,6 @@
       <category>Premier League</category>
       <description>曼联询问皇家马德里安东尼奥·吕迪格一月是否可以谈，也问到了埃德尔·米利唐；西班牙俱乐部今冬不愿为离队开门，而夏天自由离队会是一种认真的可能。</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg/1280px-Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>埃尔·比拉勒·图雷一月离开帕尔马：回亚特兰大，再寻新租借</title>
-      <link>https://mundofichaje.github.io/zh/noticia/el-bilal-toure-parma-salida.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/el-bilal-toure-parma-salida.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>埃尔·比拉勒·图雷在帕尔马的租借将在一月被取消：他将返回亚特兰大，并为下半赛季寻找新的租借，蒙扎和莱切都在关注，目前尚未达成协议。</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Interm%C3%A8de_rafraichissement.jpg/1280px-Interm%C3%A8de_rafraichissement.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

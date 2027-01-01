@@ -7,6 +7,24 @@
     <description>Rumors, oficials i última hora del mercat</description>
     <language>ca</language>
     <item>
+      <title>Adrián Marín estrena l&#x27;any a Montilivi: el Girona anuncia el seu primer fitxatge d&#x27;hivern</title>
+      <link>https://mundofichaje.github.io/ca/noticia/adrian-marin-girona.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/adrian-marin-girona.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:09:00 +0100</pubDate>
+      <category>LaLiga</category>
+      <description>Oficial: Adrián Marín, lateral esquerre de 29 anys, és el primer fitxatge d&#x27;hivern del Girona. Arriba lliure després de finalitzar el seu contracte amb l&#x27;Orlando City de la MLS i signa fins a final de temporada, amb opció de prolongar el seu vincle si compleix els objectius. Competència directa per…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg/1280px-Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>El Forest obre 2027 amb Michael Noonan: el golejador més jove de la Conference ja vesteix de vermell</title>
+      <link>https://mundofichaje.github.io/ca/noticia/michael-noonan-nottingham-forest.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/michael-noonan-nottingham-forest.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>Oficial i efectiu des d&#x27;aquest 1 de gener: Michael Noonan, davanter irlandès de 18 anys, és jugador del Nottingham Forest després d&#x27;expirar el seu contracte amb el Shamrock Rovers. El preacord es va anunciar al setembre; arriba lliure, ja s&#x27;entrena amb el primer equip i Glasner compta amb ell entre…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dean_Clarke_vs_Chelsea.jpg/1280px-Dean_Clarke_vs_Chelsea.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Noa Lang vol sortir del Nàpols i la Roma truca a la seva porta: el club només accepta venda</title>
       <link>https://mundofichaje.github.io/ca/noticia/noa-lang-roma.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/noa-lang-roma.html</guid>
@@ -437,24 +455,6 @@
       <category>Ligue 1</category>
       <description>L&#x27;Olympique de Marsella vol recuperar Frank Zambo Anguissa al gener i el migcampista camerunès estaria disposat a rebaixar-se el salari, però el Napoli demanaria entre 7 i 8 milions d&#x27;euros tot i el contracte fins al 2027.</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg/1280px-2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Le Normand, primer nom de l&#x27;Inter per a la seva defensa: contactes oberts i pols amb l&#x27;Atlético</title>
-      <link>https://mundofichaje.github.io/ca/noticia/robin-le-normand-inter.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/robin-le-normand-inter.html</guid>
-      <pubDate>Wed, 30 Dec 2026 17:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>L&#x27;Inter ha iniciat contactes amb l&#x27;entorn de Robin Le Normand, primer nom per al centre de la seva defensa, i el jugador hauria donat el vistiplau a Milà en busca de continuïtat. Falta l&#x27;acord amb l&#x27;Atlético, que demana entre 20 i 25 milions i prefereix la venda definitiva davant la cessió amb…</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Robin_Le_Normand%2C_FC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_56_%28cropped%29.jpg/1280px-Robin_Le_Normand%2C_FC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_56_%28cropped%29.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Sato canvia Mestalla per Elda: el València cedeix la seua joia japonesa a l&#x27;Eldense de Messi</title>
-      <link>https://mundofichaje.github.io/ca/noticia/ryunosuke-sato-eldense.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/ryunosuke-sato-eldense.html</guid>
-      <pubDate>Wed, 30 Dec 2026 14:09:00 +0100</pubDate>
-      <category>LaLiga</category>
-      <description>Oficial: el València cedeix Ryunosuke Sato, japonès de 20 anys fitxat a l&#x27;estiu del FC Tokyo per uns 4 milions i amb contracte fins a 2031, al CD Eldense de Messi fins al 30 de juny de 2027, sense opció de compra i amb clàusula de minuts.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mestalla_Stadium_Valencia_vs_Villarreal_2026-27.jpg/1280px-Mestalla_Stadium_Valencia_vs_Villarreal_2026-27.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

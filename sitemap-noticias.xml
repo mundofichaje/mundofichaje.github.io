@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/noa-lang-roma.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:09:00+01:00</news:publication_date>
+      <news:title>Noa Lang quiere salir del Nápoles y la Roma llama a su puerta: el club solo acepta venta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/djylian-nguessan-liverpool.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:09:00+01:00</news:publication_date>
+      <news:title>N&#x27;Guessan ya es del Liverpool: oficial el fichaje del delantero de 18 años desde el 1 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/jj-gabriel-real-madrid.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -406,22 +422,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T14:09:00+01:00</news:publication_date>
       <news:title>El Sevilla pide la cesión de Lopes Cabral, el lateral del gol del Mundial que cubre tres huecos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/djylian-nguessan-liverpool.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T08:09:00+01:00</news:publication_date>
-      <news:title>N&#x27;Guessan adelanta su llegada: el Liverpool recibe en enero al delantero que apenas jugó en Brest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/hicham-boudaoui-monaco.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T00:00:00+00:00</news:publication_date>
-      <news:title>Boudaoui puede cambiar de acera en la Costa Azul: Monaco aprieta y el Nice escucha</news:title>
     </news:news>
   </url>
   <url>

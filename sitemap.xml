@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mundofichaje.github.io/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/privacidad.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/cookies.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/noticia/noa-lang-roma.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/jj-gabriel-real-madrid.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/andoni-gorosabel-sevilla.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/rio-ngumoha-bayern.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -54,7 +56,6 @@
   <url><loc>https://mundofichaje.github.io/noticia/wesley-fofana-salida-chelsea.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/johan-manzambi-arsenal.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/sidny-lopes-cabral-sevilla.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/hicham-boudaoui-monaco.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/paulos-abraham-frosinone.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/noticia/ilias-akhomach-valencia.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -120,7 +121,7 @@
   <url><loc>https://mundofichaje.github.io/club/hull-city.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/ipswich-town.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/leeds-united.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/club/liverpool.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/club/liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/manchester-city.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/manchester-united.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/newcastle-united.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -142,7 +143,7 @@
   <url><loc>https://mundofichaje.github.io/club/monza.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/napoli.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/parma.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/club/roma.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/club/roma.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/sassuolo.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/torino.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/udinese.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -167,7 +168,7 @@
   <url><loc>https://mundofichaje.github.io/club/werder-bremen.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/angers-sco.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/aj-auxerre.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/club/stade-brestois.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/club/stade-brestois.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/le-havre-ac.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/le-mans-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/rc-lens.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -184,15 +185,17 @@
   <url><loc>https://mundofichaje.github.io/club/toulouse-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/club/estac-troyes.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/clasificacion/laliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/liga/laliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/liga/laliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/clasificacion/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/liga/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/liga/premier-league.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/clasificacion/serie-a.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/liga/serie-a.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/liga/serie-a.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/clasificacion/bundesliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/liga/bundesliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/liga/bundesliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/clasificacion/ligue-1.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/liga/ligue-1.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/liga/ligue-1.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/noticia/noa-lang-roma.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/jj-gabriel-real-madrid.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/andoni-gorosabel-sevilla.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/rio-ngumoha-bayern.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -244,7 +247,6 @@
   <url><loc>https://mundofichaje.github.io/en/noticia/wesley-fofana-salida-chelsea.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/johan-manzambi-arsenal.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/sidny-lopes-cabral-sevilla.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/hicham-boudaoui-monaco.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/paulos-abraham-frosinone.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/noticia/ilias-akhomach-valencia.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -310,7 +312,7 @@
   <url><loc>https://mundofichaje.github.io/en/club/hull-city.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/ipswich-town.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/leeds-united.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/club/liverpool.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/club/liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/manchester-city.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/manchester-united.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/newcastle-united.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -332,7 +334,7 @@
   <url><loc>https://mundofichaje.github.io/en/club/monza.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/napoli.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/parma.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/club/roma.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/club/roma.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/sassuolo.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/torino.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/udinese.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -357,7 +359,7 @@
   <url><loc>https://mundofichaje.github.io/en/club/werder-bremen.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/angers-sco.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/aj-auxerre.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/club/stade-brestois.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/club/stade-brestois.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/le-havre-ac.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/le-mans-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/rc-lens.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -374,15 +376,17 @@
   <url><loc>https://mundofichaje.github.io/en/club/toulouse-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/club/estac-troyes.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/clasificacion/laliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/liga/laliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/liga/laliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/clasificacion/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/liga/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/liga/premier-league.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/clasificacion/serie-a.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/liga/serie-a.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/liga/serie-a.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/clasificacion/bundesliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/liga/bundesliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/liga/bundesliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/en/clasificacion/ligue-1.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/en/liga/ligue-1.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/en/liga/ligue-1.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/noticia/noa-lang-roma.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/jj-gabriel-real-madrid.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/andoni-gorosabel-sevilla.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/rio-ngumoha-bayern.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -434,7 +438,6 @@
   <url><loc>https://mundofichaje.github.io/fr/noticia/wesley-fofana-salida-chelsea.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/johan-manzambi-arsenal.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/sidny-lopes-cabral-sevilla.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/hicham-boudaoui-monaco.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/paulos-abraham-frosinone.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/noticia/ilias-akhomach-valencia.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -500,7 +503,7 @@
   <url><loc>https://mundofichaje.github.io/fr/club/hull-city.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/ipswich-town.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/leeds-united.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/club/liverpool.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/club/liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/manchester-city.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/manchester-united.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/newcastle-united.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -522,7 +525,7 @@
   <url><loc>https://mundofichaje.github.io/fr/club/monza.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/napoli.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/parma.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/club/roma.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/club/roma.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/sassuolo.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/torino.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/udinese.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -547,7 +550,7 @@
   <url><loc>https://mundofichaje.github.io/fr/club/werder-bremen.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/angers-sco.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/aj-auxerre.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/club/stade-brestois.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/club/stade-brestois.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/le-havre-ac.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/le-mans-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/rc-lens.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -564,15 +567,17 @@
   <url><loc>https://mundofichaje.github.io/fr/club/toulouse-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/club/estac-troyes.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/clasificacion/laliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/liga/laliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/liga/laliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/clasificacion/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/liga/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/liga/premier-league.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/clasificacion/serie-a.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/liga/serie-a.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/liga/serie-a.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/clasificacion/bundesliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/liga/bundesliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/liga/bundesliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/fr/clasificacion/ligue-1.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/fr/liga/ligue-1.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/fr/liga/ligue-1.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/noticia/noa-lang-roma.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/jj-gabriel-real-madrid.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/andoni-gorosabel-sevilla.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/rio-ngumoha-bayern.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -624,7 +629,6 @@
   <url><loc>https://mundofichaje.github.io/de/noticia/wesley-fofana-salida-chelsea.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/johan-manzambi-arsenal.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/sidny-lopes-cabral-sevilla.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/hicham-boudaoui-monaco.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/paulos-abraham-frosinone.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/noticia/ilias-akhomach-valencia.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -690,7 +694,7 @@
   <url><loc>https://mundofichaje.github.io/de/club/hull-city.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/ipswich-town.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/leeds-united.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/club/liverpool.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/club/liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/manchester-city.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/manchester-united.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/newcastle-united.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -712,7 +716,7 @@
   <url><loc>https://mundofichaje.github.io/de/club/monza.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/napoli.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/parma.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/club/roma.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/club/roma.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/sassuolo.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/torino.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/udinese.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -737,7 +741,7 @@
   <url><loc>https://mundofichaje.github.io/de/club/werder-bremen.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/angers-sco.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/aj-auxerre.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/club/stade-brestois.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/club/stade-brestois.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/le-havre-ac.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/le-mans-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/rc-lens.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -754,15 +758,17 @@
   <url><loc>https://mundofichaje.github.io/de/club/toulouse-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/club/estac-troyes.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/clasificacion/laliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/liga/laliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/liga/laliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/clasificacion/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/liga/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/liga/premier-league.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/clasificacion/serie-a.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/liga/serie-a.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/liga/serie-a.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/clasificacion/bundesliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/liga/bundesliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/liga/bundesliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/de/clasificacion/ligue-1.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/de/liga/ligue-1.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/de/liga/ligue-1.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/noticia/noa-lang-roma.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/jj-gabriel-real-madrid.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/andoni-gorosabel-sevilla.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/rio-ngumoha-bayern.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -814,7 +820,6 @@
   <url><loc>https://mundofichaje.github.io/ca/noticia/wesley-fofana-salida-chelsea.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/johan-manzambi-arsenal.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/sidny-lopes-cabral-sevilla.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/hicham-boudaoui-monaco.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/paulos-abraham-frosinone.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/noticia/ilias-akhomach-valencia.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -880,7 +885,7 @@
   <url><loc>https://mundofichaje.github.io/ca/club/hull-city.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/ipswich-town.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/leeds-united.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/club/liverpool.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/club/liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/manchester-city.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/manchester-united.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/newcastle-united.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -902,7 +907,7 @@
   <url><loc>https://mundofichaje.github.io/ca/club/monza.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/napoli.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/parma.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/club/roma.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/club/roma.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/sassuolo.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/torino.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/udinese.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -927,7 +932,7 @@
   <url><loc>https://mundofichaje.github.io/ca/club/werder-bremen.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/angers-sco.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/aj-auxerre.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/club/stade-brestois.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/club/stade-brestois.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/le-havre-ac.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/le-mans-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/rc-lens.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -944,15 +949,17 @@
   <url><loc>https://mundofichaje.github.io/ca/club/toulouse-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/club/estac-troyes.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/clasificacion/laliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/liga/laliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/liga/laliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/clasificacion/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/liga/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/liga/premier-league.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/clasificacion/serie-a.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/liga/serie-a.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/liga/serie-a.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/clasificacion/bundesliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/liga/bundesliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/liga/bundesliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/ca/clasificacion/ligue-1.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/ca/liga/ligue-1.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/ca/liga/ligue-1.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/noticia/noa-lang-roma.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/jj-gabriel-real-madrid.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/andoni-gorosabel-sevilla.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/rio-ngumoha-bayern.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1004,7 +1011,6 @@
   <url><loc>https://mundofichaje.github.io/it/noticia/wesley-fofana-salida-chelsea.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/johan-manzambi-arsenal.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/sidny-lopes-cabral-sevilla.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/hicham-boudaoui-monaco.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/paulos-abraham-frosinone.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/noticia/ilias-akhomach-valencia.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1070,7 +1076,7 @@
   <url><loc>https://mundofichaje.github.io/it/club/hull-city.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/ipswich-town.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/leeds-united.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/club/liverpool.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/club/liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/manchester-city.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/manchester-united.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/newcastle-united.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1092,7 +1098,7 @@
   <url><loc>https://mundofichaje.github.io/it/club/monza.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/napoli.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/parma.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/club/roma.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/club/roma.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/sassuolo.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/torino.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/udinese.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1117,7 +1123,7 @@
   <url><loc>https://mundofichaje.github.io/it/club/werder-bremen.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/angers-sco.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/aj-auxerre.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/club/stade-brestois.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/club/stade-brestois.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/le-havre-ac.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/le-mans-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/rc-lens.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1134,15 +1140,17 @@
   <url><loc>https://mundofichaje.github.io/it/club/toulouse-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/club/estac-troyes.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/clasificacion/laliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/liga/laliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/liga/laliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/clasificacion/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/liga/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/liga/premier-league.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/clasificacion/serie-a.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/liga/serie-a.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/liga/serie-a.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/clasificacion/bundesliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/liga/bundesliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/liga/bundesliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/it/clasificacion/ligue-1.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/it/liga/ligue-1.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/it/liga/ligue-1.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/noticia/noa-lang-roma.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/jj-gabriel-real-madrid.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/andoni-gorosabel-sevilla.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/rio-ngumoha-bayern.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1194,7 +1202,6 @@
   <url><loc>https://mundofichaje.github.io/zh/noticia/wesley-fofana-salida-chelsea.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/johan-manzambi-arsenal.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/sidny-lopes-cabral-sevilla.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/noticia/djylian-nguessan-liverpool.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/hicham-boudaoui-monaco.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/paulos-abraham-frosinone.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/noticia/ilias-akhomach-valencia.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1260,7 +1267,7 @@
   <url><loc>https://mundofichaje.github.io/zh/club/hull-city.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/ipswich-town.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/leeds-united.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/club/liverpool.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/club/liverpool.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/manchester-city.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/manchester-united.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/newcastle-united.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1282,7 +1289,7 @@
   <url><loc>https://mundofichaje.github.io/zh/club/monza.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/napoli.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/parma.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/club/roma.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/club/roma.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/sassuolo.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/torino.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/udinese.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1307,7 +1314,7 @@
   <url><loc>https://mundofichaje.github.io/zh/club/werder-bremen.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/angers-sco.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/aj-auxerre.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/club/stade-brestois.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/club/stade-brestois.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/le-havre-ac.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/le-mans-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/rc-lens.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1324,13 +1331,13 @@
   <url><loc>https://mundofichaje.github.io/zh/club/toulouse-fc.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/club/estac-troyes.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/clasificacion/laliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/liga/laliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/liga/laliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/clasificacion/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/liga/premier-league.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/liga/premier-league.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/clasificacion/serie-a.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/liga/serie-a.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/liga/serie-a.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/clasificacion/bundesliga.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/liga/bundesliga.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/liga/bundesliga.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mundofichaje.github.io/zh/clasificacion/ligue-1.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mundofichaje.github.io/zh/liga/ligue-1.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://mundofichaje.github.io/zh/liga/ligue-1.html</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>

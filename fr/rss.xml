@@ -7,6 +7,24 @@
     <description>Rumeurs, officialisations et dernières nouvelles du mercato</description>
     <language>fr</language>
     <item>
+      <title>Adrián Marín commence l&#x27;année à Montilivi : Gérone annonce sa première recrue de l&#x27;hiver</title>
+      <link>https://mundofichaje.github.io/fr/noticia/adrian-marin-girona.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/adrian-marin-girona.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:09:00 +0100</pubDate>
+      <category>LaLiga</category>
+      <description>Officiel : Adrián Marín, latéral gauche de 29 ans, est la première recrue hivernale de Gérone. Il arrive libre après la fin de son contrat avec Orlando City en MLS et signe jusqu&#x27;à la fin de la saison, avec une option de prolongation s&#x27;il atteint ses objectifs. Concurrence directe pour Àlex Moreno…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg/1280px-Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Le Forest ouvre 2027 avec Michael Noonan : le plus jeune buteur de la Conference porte déjà le rouge</title>
+      <link>https://mundofichaje.github.io/fr/noticia/michael-noonan-nottingham-forest.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/michael-noonan-nottingham-forest.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>Officiel et effectif depuis ce 1er janvier : Michael Noonan, attaquant irlandais de 18 ans, est un joueur de Nottingham Forest après l&#x27;expiration de son contrat avec Shamrock Rovers. Le pré-accord avait été annoncé en septembre ; il arrive libre, s&#x27;entraîne déjà avec l&#x27;équipe première et Glasner…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dean_Clarke_vs_Chelsea.jpg/1280px-Dean_Clarke_vs_Chelsea.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Noa Lang veut quitter Naples et la Roma frappe à sa porte : le club n&#x27;accepte qu&#x27;une vente</title>
       <link>https://mundofichaje.github.io/fr/noticia/noa-lang-roma.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/noa-lang-roma.html</guid>
@@ -437,24 +455,6 @@
       <category>Ligue 1</category>
       <description>L&#x27;Olympique de Marseille veut récupérer Frank Zambo Anguissa en janvier et le milieu camerounais serait prêt à baisser son salaire, mais Naples demanderait entre 7 et 8 millions d&#x27;euros malgré un contrat jusqu&#x27;en 2027.</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg/1280px-2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Le Normand, premier nom de l&#x27;Inter pour sa défense : contacts ouverts et bras de fer avec l&#x27;Atlético</title>
-      <link>https://mundofichaje.github.io/fr/noticia/robin-le-normand-inter.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/robin-le-normand-inter.html</guid>
-      <pubDate>Wed, 30 Dec 2026 17:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>L&#x27;Inter a entamé des contacts avec l&#x27;entourage de Robin Le Normand, premier nom pour le centre de sa défense, et le joueur aurait donné son accord pour Milan en quête de continuité. Il manque l&#x27;accord avec l&#x27;Atlético, qui demande entre 20 et 25 millions et préfère une vente définitive au prêt avec…</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Robin_Le_Normand%2C_FC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_56_%28cropped%29.jpg/1280px-Robin_Le_Normand%2C_FC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_56_%28cropped%29.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Sato quitte Mestalla pour Elda : Valence prête sa pépite japonaise à l&#x27;Eldense de Messi</title>
-      <link>https://mundofichaje.github.io/fr/noticia/ryunosuke-sato-eldense.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/ryunosuke-sato-eldense.html</guid>
-      <pubDate>Wed, 30 Dec 2026 14:09:00 +0100</pubDate>
-      <category>LaLiga</category>
-      <description>Officiel : Valence prête Ryunosuke Sato, milieu japonais de 20 ans recruté cet été au FC Tokyo pour environ 4 millions d&#x27;euros et sous contrat jusqu&#x27;en 2031, au CD Eldense de Messi jusqu&#x27;au 30 juin 2027, sans option d&#x27;achat et avec clause de temps de jeu.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mestalla_Stadium_Valencia_vs_Villarreal_2026-27.jpg/1280px-Mestalla_Stadium_Valencia_vs_Villarreal_2026-27.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

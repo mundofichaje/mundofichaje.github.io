@@ -7,6 +7,15 @@
     <description>Rumors, oficials i última hora del mercat</description>
     <language>ca</language>
     <item>
+      <title>El Hull City mou fitxa per Harvey Elliott: cessió amb opció de compra per treure&#x27;l del seu any gris al València</title>
+      <link>https://mundofichaje.github.io/ca/noticia/harvey-elliott-hull-city.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/harvey-elliott-hull-city.html</guid>
+      <pubDate>Fri, 01 Jan 2027 23:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>El Hull City ha obert converses amb el Liverpool per endur-se cedit Harvey Elliott fins a final de temporada, amb una opció de compra a l&#x27;estiu. El mitjapunta està cedit al València, on suma 412 minuts en 10 partits i encara no ha estat titular a LaLiga. Perquè surti al gener, Liverpool i València…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Harvey_Elliott_in_2022.jpg/1280px-Harvey_Elliott_in_2022.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Zahavi frena el cas Lukaku i el Celta: «No hem donat la nostra paraula a ningú»</title>
       <link>https://mundofichaje.github.io/ca/noticia/romelu-lukaku-celta.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/romelu-lukaku-celta.html</guid>
@@ -446,15 +455,6 @@
       <category>Premier League</category>
       <description>El Manchester United va preguntar al Real Madrid si Antonio Rüdiger estava disponible per a gener, també per Éder Militão; el club blanc no vol obrir la porta a la seva sortida a l&#x27;hivern i una sortida lliure a l&#x27;estiu seria una possibilitat seriosa.</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg/1280px-Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>El Bilal Touré deixa el Parma al gener: tornada a l&#x27;Atalanta i una altra cessió</title>
-      <link>https://mundofichaje.github.io/ca/noticia/el-bilal-toure-parma-salida.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/ca/noticia/el-bilal-toure-parma-salida.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>La cessió d&#x27;El Bilal Touré al Parma es cancel·larà al gener: tornarà a l&#x27;Atalanta i se li buscarà un nou préstec per a la segona meitat de la temporada, amb Monza i Lecce atents i sense acord tancat encara.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Interm%C3%A8de_rafraichissement.jpg/1280px-Interm%C3%A8de_rafraichissement.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

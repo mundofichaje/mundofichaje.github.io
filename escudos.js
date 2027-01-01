@@ -1299,6 +1299,39 @@ window.ESCUDOS = {
    "alias": [
     "Hammarby IF"
    ]
+  },
+  {
+   "nombre": "Girona",
+   "buscar": "Girona",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f7/Girona_FC_Logo.svg/250px-Girona_FC_Logo.svg.png",
+   "iniciales": "GIR",
+   "color1": "#cd2534",
+   "color2": "#ffffff",
+   "liga": "",
+   "alias": [
+    "Girona FC"
+   ]
+  },
+  {
+   "nombre": "Shamrock Rovers",
+   "buscar": "Shamrock Rovers",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Shamrock_Rovers_F.C._crest.svg/250px-Shamrock_Rovers_F.C._crest.svg.png",
+   "iniciales": "SHA",
+   "color1": "#007a3d",
+   "color2": "#ffffff",
+   "liga": ""
+  },
+  {
+   "nombre": "Orlando City",
+   "buscar": "Orlando City",
+   "escudo": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6a/Orlando_City_2014.svg/250px-Orlando_City_2014.svg.png",
+   "iniciales": "ORL",
+   "color1": "#61259e",
+   "color2": "#fde192",
+   "liga": "",
+   "alias": [
+    "Orlando City SC"
+   ]
   }
  ]
 };

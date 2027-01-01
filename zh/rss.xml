@@ -7,6 +7,24 @@
     <description>转会传闻、官宣与市场最新消息</description>
     <language>zh</language>
     <item>
+      <title>阿德里安·马林在蒙蒂利维开启新年：赫罗纳宣布冬窗首签</title>
+      <link>https://mundofichaje.github.io/zh/noticia/adrian-marin-girona.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/adrian-marin-girona.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:09:00 +0100</pubDate>
+      <category>LaLiga</category>
+      <description>官方确认：29岁的左后卫阿德里安·马林成为赫罗纳冬窗首签。他在与美职联奥兰多城的合同到期后自由身加盟，签约至本赛季结束，如达到目标可延长合同。他将与阿莱克斯·莫雷诺在蒙蒂利维的左路展开直接竞争。</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg/1280px-Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>森林队用迈克尔·努南开启2027年：欧洲协会联赛最年轻进球者已经穿上红色球衣</title>
+      <link>https://mundofichaje.github.io/zh/noticia/michael-noonan-nottingham-forest.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/michael-noonan-nottingham-forest.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>官方确认，1月1日起生效：18岁的爱尔兰前锋迈克尔·努南在与沙姆洛克流浪者的合同到期后，正式成为诺丁汉森林球员。预备协议早在九月就已宣布；他以自由身加盟，已经跟一线队训练，格拉斯纳打算让他在青训学院和一线队之间成长。</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dean_Clarke_vs_Chelsea.jpg/1280px-Dean_Clarke_vs_Chelsea.jpg" medium="image"/>
+    </item>
+    <item>
       <title>诺阿·朗想离开那不勒斯，罗马敲响大门：俱乐部只接受永久转会</title>
       <link>https://mundofichaje.github.io/zh/noticia/noa-lang-roma.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/noa-lang-roma.html</guid>
@@ -437,24 +455,6 @@
       <category>Ligue 1</category>
       <description>马赛奥林匹克希望在一月带回弗兰克·赞博·安古伊萨，这位喀麦隆中场愿意降薪，但尽管合同到2027年，那不勒斯仍要求700万至800万欧元。</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg/1280px-2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>勒诺尔芒成国米防线第一选择：已展开接触，与马竞僵持</title>
-      <link>https://mundofichaje.github.io/zh/noticia/robin-le-normand-inter.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/robin-le-normand-inter.html</guid>
-      <pubDate>Wed, 30 Dec 2026 17:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>国际米兰已开始与罗班·勒诺尔芒的团队接触，他是蓝黑军团补强防线中路的第一选择，球员据报已认可加盟米兰以寻求稳定出场。还缺少与马德里竞技的协议：马竞要价2000万至2500万欧元，并更倾向于永久转会，而非国米提出的租借加有条件买断方案。</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Robin_Le_Normand%2C_FC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_56_%28cropped%29.jpg/1280px-Robin_Le_Normand%2C_FC_Salzburg_vs._Atletico_Madrid_%282025-01-29_UEFA_Championsleague%29_56_%28cropped%29.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>佐藤离开梅斯塔利亚前往埃尔达：瓦伦西亚将日本新星租借给梅西的埃尔登塞</title>
-      <link>https://mundofichaje.github.io/zh/noticia/ryunosuke-sato-eldense.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/zh/noticia/ryunosuke-sato-eldense.html</guid>
-      <pubDate>Wed, 30 Dec 2026 14:09:00 +0100</pubDate>
-      <category>LaLiga</category>
-      <description>官方消息：瓦伦西亚将20岁日本中场佐藤龙之介租借给梅西的埃尔登塞至2027年6月30日。佐藤今夏以约400万欧元从FC东京加盟，合同至2031年，此次租借不含买断选项，并设有出场时间条款。</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mestalla_Stadium_Valencia_vs_Villarreal_2026-27.jpg/1280px-Mestalla_Stadium_Valencia_vs_Villarreal_2026-27.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

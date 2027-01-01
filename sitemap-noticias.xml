@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/adrian-marin-girona.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T11:09:00+01:00</news:publication_date>
+      <news:title>Adrián Marín estrena el año en Montilivi: el Girona anuncia su primer fichaje de invierno</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/michael-noonan-nottingham-forest.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T11:09:00+01:00</news:publication_date>
+      <news:title>El Forest abre 2027 con Michael Noonan: el goleador más joven de la Conference ya viste de rojo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/noa-lang-roma.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>

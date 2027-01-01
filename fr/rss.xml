@@ -7,6 +7,15 @@
     <description>Rumeurs, officialisations et dernières nouvelles du mercato</description>
     <language>fr</language>
     <item>
+      <title>Hull City passe à l&#x27;action pour Harvey Elliott : un prêt avec option d&#x27;achat pour le sortir d&#x27;une année grise à Valence</title>
+      <link>https://mundofichaje.github.io/fr/noticia/harvey-elliott-hull-city.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/harvey-elliott-hull-city.html</guid>
+      <pubDate>Fri, 01 Jan 2027 23:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>Hull City a ouvert des discussions avec Liverpool pour obtenir le prêt de Harvey Elliott jusqu&#x27;à la fin de la saison, avec une option d&#x27;achat pour l&#x27;été. Le milieu offensif est prêté à Valence, où il totalise 412 minutes en 10 matches et n&#x27;a encore jamais été titulaire en Liga. Pour un départ en…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Harvey_Elliott_in_2022.jpg/1280px-Harvey_Elliott_in_2022.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Zahavi refroidit le dossier Lukaku-Celta : « Nous n&#x27;avons donné notre parole à personne »</title>
       <link>https://mundofichaje.github.io/fr/noticia/romelu-lukaku-celta.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/romelu-lukaku-celta.html</guid>
@@ -446,15 +455,6 @@
       <category>Premier League</category>
       <description>Manchester United a demandé au Real Madrid si Antonio Rüdiger était disponible en janvier, ainsi qu&#x27;au sujet d&#x27;Éder Militão ; le club espagnol refuse d&#x27;ouvrir la porte à un départ hivernal, tandis qu&#x27;une sortie libre en été serait une possibilité sérieuse.</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg/1280px-Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>El Bilal Touré quitte Parme en janvier : retour à l&#x27;Atalanta puis nouveau prêt</title>
-      <link>https://mundofichaje.github.io/fr/noticia/el-bilal-toure-parma-salida.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/fr/noticia/el-bilal-toure-parma-salida.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>Le prêt d&#x27;El Bilal Touré à Parme sera annulé en janvier : il retournera à l&#x27;Atalanta et un nouveau prêt sera cherché pour la seconde moitié de la saison, avec Monza et Lecce attentifs et sans accord fermé pour le moment.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Interm%C3%A8de_rafraichissement.jpg/1280px-Interm%C3%A8de_rafraichissement.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

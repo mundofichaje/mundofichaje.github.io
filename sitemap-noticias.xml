@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/alejandro-garnacho-roma.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:09:00+01:00</news:publication_date>
+      <news:title>El Chelsea pide 50 millones por Garnacho y la Roma se planta: la operación se atasca</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/mauro-arambarri-osasuna.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:09:00+01:00</news:publication_date>
+      <news:title>Arambarri, a un paso de Osasuna: cesión sin cargo y compra de 2,5 millones si hay top 12</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/douglas-luiz-monaco.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -105,14 +121,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/alejandro-garnacho-roma.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T14:09:00+01:00</news:publication_date>
-      <news:title>Garnacho dice sí a la Roma: dos contactos en 48 horas y la fórmula por cerrar</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/franco-mastantuono-napoli.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -153,38 +161,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/andre-napoli.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
-      <news:title>Oficial: André ya es del Napoli, dorsal 39 y contrato hasta 2032</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/marcus-thuram-tottenham.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
-      <news:title>El Tottenham mira a Marcus Thuram y el puente tiene nombre propio</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/nick-woltemade-juventus.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
-      <news:title>Woltemade se planta: quiere quedarse en la Juventus y Turín ya hace cuentas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/mo-missanga-chelsea.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
-      <news:title>El Chelsea insiste por Mo Missanga y el Oxford le cierra la puerta una y otra vez</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/omar-ouhdadi-mallorca.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -198,14 +174,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T23:09:00+01:00</news:publication_date>
       <news:title>El Everton pone los 35 millones de la cláusula de Roberto Fernández y el Espanyol le abre la puerta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/paulos-abraham-frosinone.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
-      <news:title>Abraham abre el mercado de la Serie A: el Frosinone paga 4 millones por el goleador de Suecia</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/douglas-luiz-monaco.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:09:00+01:00</news:publication_date>
+      <news:title>El Mónaco pregunta por Douglas Luiz y la Juventus escucha: el brasileño busca minutos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/max-moerstedt-hertha.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T14:09:00+01:00</news:publication_date>
+      <news:title>Oficial: Moerstedt se va cedido al Hertha y el Hoffenheim lo espera en verano</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/leif-davis-nottingham-forest.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -166,30 +182,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T17:09:00+01:00</news:publication_date>
       <news:title>El Chelsea insiste por Mo Missanga y el Oxford le cierra la puerta una y otra vez</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/max-dowman-renovacion-arsenal.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
-      <news:title>Oficial: Max Dowman firma su primer contrato profesional con el Arsenal hasta 2029</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/artem-dovbyk-valencia.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
-      <news:title>Acuerdo verbal Roma-Valencia por Dovbyk: cesión de medio millón y opción de 17 millones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/rayan-ait-nouri-juventus.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
-      <news:title>La Juventus contacta con el City por Aït-Nouri: quiere cesión y el City prefiere vender</news:title>
     </news:news>
   </url>
   <url>

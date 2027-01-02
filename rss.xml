@@ -7,6 +7,24 @@
     <description>Rumores, oficiales y última hora del mercado</description>
     <language>es</language>
     <item>
+      <title>El Mónaco pregunta por Douglas Luiz y la Juventus escucha: el brasileño busca minutos</title>
+      <link>https://mundofichaje.github.io/noticia/douglas-luiz-monaco.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/douglas-luiz-monaco.html</guid>
+      <pubDate>Sat, 02 Jan 2027 14:09:00 +0100</pubDate>
+      <category>Serie A</category>
+      <description>El AS Monaco ha preguntado a la Juventus por Douglas Luiz, centrocampista brasileño de 28 años que ha perdido el sitio en Turín y no juega en la Serie A desde el 22 de noviembre. El club del Principado, quinto en la Ligue 1, busca reforzar su centro del campo por si sale Lamine Camara, al que sigue…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Douglas_Luiz_April_2026.jpg/1280px-Douglas_Luiz_April_2026.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Oficial: Moerstedt se va cedido al Hertha y el Hoffenheim lo espera en verano</title>
+      <link>https://mundofichaje.github.io/noticia/max-moerstedt-hertha.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/max-moerstedt-hertha.html</guid>
+      <pubDate>Sat, 02 Jan 2027 14:09:00 +0100</pubDate>
+      <category>Bundesliga</category>
+      <description>Max Moerstedt ya es jugador del Hertha BSC. El Hoffenheim y el Hertha confirmaron la mañana del 2 de enero la cesión del delantero de 20 años hasta final de temporada, sin opción de compra. Llevará el dorsal 11, el Hoffenheim cuenta con él de nuevo en verano y su contrato en Sinsheim llega hasta…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hoffenheim_CL.jpg/1280px-Hoffenheim_CL.jpg" medium="image"/>
+    </item>
+    <item>
       <title>El Forest ofrece 20 millones por Leif Davis y el Ipswich cierra la puerta: habrá segunda oferta</title>
       <link>https://mundofichaje.github.io/noticia/leif-davis-nottingham-forest.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/noticia/leif-davis-nottingham-forest.html</guid>
@@ -437,24 +455,6 @@
       <category>Premier League</category>
       <description>El Tottenham ha abierto conversaciones con el Monza por Gustavo Varela y prepara su primera oferta formal para los próximos días. El Monza lo valora en torno a 30 millones de euros, cifra que podría superarse si sale ya en enero, mientras el Atlético de Madrid sigue atento y la Juventus ya vio…</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Gustavo_Varela%2C_Monza_vs._Sassuolo_2026-09-18.jpg/1280px-Gustavo_Varela%2C_Monza_vs._Sassuolo_2026-09-18.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>El Bayern prepara un sueldo de galáctico para blindar a Olise hasta 2032</title>
-      <link>https://mundofichaje.github.io/noticia/michael-olise-renovacion-bayern.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/michael-olise-renovacion-bayern.html</guid>
-      <pubDate>Wed, 30 Dec 2026 23:09:00 +0100</pubDate>
-      <category>Bundesliga</category>
-      <description>El Bayern prepara una subida salarial cercana a la de Harry Kane para renovar a Michael Olise hasta 2032. Cobra unos 14 millones brutos con contrato hasta 2029 y pasaría a ser el segundo mejor pagado. Su entorno, sin prisa, plantea cláusula de rescisión y prima por el Balón de Oro, con Real Madrid…</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Michael_Olise_France_v_Morocco_9_July_2026-142.jpg/1280px-Michael_Olise_France_v_Morocco_9_July_2026-142.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>El Forest va a por Maxi Araújo y el United se aparta de la puja</title>
-      <link>https://mundofichaje.github.io/noticia/maxi-araujo-nottingham-forest.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/maxi-araujo-nottingham-forest.html</guid>
-      <pubDate>Wed, 30 Dec 2026 23:09:00 +0100</pubDate>
-      <category>Premier League</category>
-      <description>El Nottingham Forest hizo una aproximación formal al Sporting CP y negocia directamente por Maxi Araújo, carrilero izquierdo uruguayo de 26 años. El paquete del Forest llegaría hasta 40 millones de libras y el Sporting pide más para dejarlo salir en enero, con cifras que varían entre versiones; su…</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Derby_de_Lisboa_Kick-off.jpg/1280px-Derby_de_Lisboa_Kick-off.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

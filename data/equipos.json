@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-02",
  "temporada": "2026-27",
  "fuente_equipaciones": "Wikipedia (ficha de cada club, patrones de equipación 2026-27)",
  "fuentes_lesionados": {
@@ -16,7 +16,7 @@
    "url": "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
   },
   "Premier League": {
-   "nombre": "SoccerNews — Premier League Injury Table (actualizado 30 dic 2026, 00:25 UTC), contrastado con el feed de disponibilidad FPL vía Football Edge Lab/Touchline Wire (30 dic 2026)",
+   "nombre": "SoccerNews — Premier League Injury Table (actualizado 2 ene 2027, 08:25 UTC); entran bajas confirmadas y vueltas próximas, dudas excluidas",
    "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
   },
   "Serie A": {
@@ -1969,14 +1969,6 @@
    },
    "lesionados": [
     {
-     "jugador": "Alex Tóth",
-     "lesion": "lesión en los isquiotibiales",
-     "desde": "2026-10-23",
-     "vuelta_estimada": "principios de febrero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
      "jugador": "Juanlu Sánchez",
      "lesion": "lesión de tobillo",
      "desde": "2026-11-04",
@@ -1985,12 +1977,12 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "James Hill",
-     "lesion": "choque de cabezas en el Crystal Palace-Bournemouth (golpe en la cara)",
-     "desde": "2026-12-30",
-     "vuelta_estimada": "Sin fecha confirmada",
-     "fuente": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13626747/crystal-palace-0-2-bournemouth-david-brooks-and-justin-kluivert-score-as-cherries-snap-winless-run-at-selhurst-park"
+     "jugador": "Alex Tóth",
+     "lesion": "lesión en los isquiotibiales",
+     "desde": "2026-10-23",
+     "vuelta_estimada": "principios de febrero de 2027",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
    ]
   },
@@ -2053,16 +2045,7 @@
      }
     }
    },
-   "lesionados": [
-    {
-     "jugador": "Bukayo Saka",
-     "lesion": "lesión muscular en el muslo/cuádriceps",
-     "desde": "2026-10-22",
-     "vuelta_estimada": "ya entrena; dudoso, sin fecha firme (en el fichero: FPL estima 2 ene 2027)",
-     "fuente": "SoccerNews",
-     "url": "https://www.injurywire.com/clubs/arsenal/"
-    }
-   ]
+   "lesionados": []
   },
   "aston-villa": {
    "equipaciones": {
@@ -2211,22 +2194,6 @@
      "url": "https://footballedgelab.com/premier-league/injuries"
     },
     {
-     "jugador": "Nathan Collins",
-     "lesion": "lesión de rodilla",
-     "desde": "2026-11-17",
-     "vuelta_estimada": "finales de diciembre de 2026",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Aaron Hickey",
-     "lesion": "lesión en los isquiotibiales",
-     "desde": "2026-11-20",
-     "vuelta_estimada": "finales de diciembre de 2026",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
      "jugador": "Jannik Schuster",
      "lesion": "lesión de tobillo",
      "desde": "2026-12-10",
@@ -2243,20 +2210,28 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
+     "jugador": "Aaron Hickey",
+     "lesion": "lesión en los isquiotibiales",
+     "desde": "2026-11-20",
+     "vuelta_estimada": "finales de diciembre de 2026",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Nathan Collins",
+     "lesion": "lesión de rodilla",
+     "desde": "2026-11-17",
+     "vuelta_estimada": "finales de diciembre de 2026",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
      "jugador": "Rico Henry",
      "lesion": "lesión muscular en la cadera/cuádriceps",
      "desde": "2026-10-26",
      "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Kaye Furo",
-     "lesion": "lesión en el metatarsiano (operado en septiembre)",
-     "desde": "2026-09-14",
-     "vuelta_estimada": "sin fecha confirmada; ya jugó con el sub-21 el 19-23 dic y construye la vuelta al primer equipo",
-     "fuente": "Auditoría 2026-12-30",
-     "url": "https://www.injurywire.com/players/brentford-kaye-furo/"
     }
    ]
   },
@@ -2426,26 +2401,10 @@
    },
    "lesionados": [
     {
-     "jugador": "Jorrel Hato",
-     "lesion": "lesión de espalda",
-     "desde": "2026-10-30",
-     "vuelta_estimada": "finales de diciembre de 2026",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
      "jugador": "Marco Palestra",
      "lesion": "golpe/lesión no especificada",
      "desde": "2026-12-29",
      "vuelta_estimada": "principios de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Reece James",
-     "lesion": "lesión de rodilla",
-     "desde": "2026-09-18",
-     "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
@@ -2462,6 +2421,22 @@
      "lesion": "golpe/lesión en el muslo",
      "desde": "2026-12-04",
      "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Jorrel Hato",
+     "lesion": "lesión de espalda",
+     "desde": "2026-10-30",
+     "vuelta_estimada": "finales de diciembre de 2026",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Reece James",
+     "lesion": "lesión de rodilla",
+     "desde": "2026-09-18",
+     "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
@@ -2544,14 +2519,6 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Luke Woolfenden",
-     "lesion": "lesión de rodilla",
-     "desde": "2026-08-21",
-     "vuelta_estimada": "sin fecha confirmada; ya entrena y coge ritmo, fuera de convocatoria el 27 dic",
-     "fuente": "Football Edge Lab (datos Fantasy Premier League)",
-     "url": "https://www.injurywire.com/players/coventry-luke-woolfenden/"
-    },
-    {
      "jugador": "Haji Wright",
      "lesion": "lesión muscular/falta de ritmo de competición",
      "desde": "2026-08-19",
@@ -2622,14 +2589,6 @@
    },
    "lesionados": [
     {
-     "jugador": "Quinten Timber",
-     "lesion": "lesión de tobillo",
-     "desde": "2026-12-18",
-     "vuelta_estimada": "principios de enero de 2027 (FPL: 2 de enero)",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
      "jugador": "Jean-Philippe Mateta",
      "lesion": "lesión en los isquiotibiales",
      "desde": "2026-12-20",
@@ -2646,10 +2605,10 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Chadi Riad",
-     "lesion": "lesión de rodilla",
-     "desde": "2026-08-22",
-     "vuelta_estimada": "finales de junio de 2027",
+     "jugador": "Quinten Timber",
+     "lesion": "lesión de tobillo",
+     "desde": "2026-12-18",
+     "vuelta_estimada": "principios de enero de 2027 (FPL: 2 de enero)",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
@@ -2662,19 +2621,11 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Ben Chilwell",
-     "lesion": "lesión en la pantorrilla",
-     "desde": "2026-12-23",
-     "vuelta_estimada": "finales de diciembre de 2026",
-     "fuente": "Auditoría 2026-12-30",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Cheick Doucouré",
-     "lesion": "golpe",
-     "desde": "2026-12-18",
-     "vuelta_estimada": "principios de enero de 2027",
-     "fuente": "Auditoría 2026-12-30",
+     "jugador": "Chadi Riad",
+     "lesion": "lesión de rodilla",
+     "desde": "2026-08-22",
+     "vuelta_estimada": "finales de junio de 2027",
+     "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
    ]
@@ -2818,18 +2769,18 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Oscar Bobb",
-     "lesion": "lesión en la ingle",
-     "desde": "2026-11-29",
-     "vuelta_estimada": "16 de enero de 2027 según FPL (SoccerNews: principios de enero)",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
      "jugador": "Ryan Sessegnon",
      "lesion": "lesión en los isquiotibiales/muslo",
      "desde": "2026-12-06",
      "vuelta_estimada": "principios de febrero de 2027",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Oscar Bobb",
+     "lesion": "lesión en la ingle",
+     "desde": "2026-11-29",
+     "vuelta_estimada": "16 de enero de 2027 según FPL (SoccerNews: principios de enero)",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
@@ -2904,6 +2855,14 @@
    },
    "lesionados": [
     {
+     "jugador": "Nobel Mendy",
+     "lesion": "Lesión en los isquiotibiales",
+     "desde": "2026-12-26",
+     "vuelta_estimada": "Early January 2027Next: Nottingham Forest (A) · 5 Jan",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
      "jugador": "Lewie Coyle",
      "lesion": "conmoción cerebral",
      "desde": "2026-12-20",
@@ -2944,18 +2903,18 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Eliot Matazo",
-     "lesion": "lesión del ligamento cruzado de la rodilla",
-     "desde": "2026-04-29",
-     "vuelta_estimada": "finales de febrero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
      "jugador": "Matt Targett",
      "lesion": "lesión de tobillo",
      "desde": "2026-09-17",
      "vuelta_estimada": "finales de diciembre de 2026",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Eliot Matazo",
+     "lesion": "lesión del ligamento cruzado de la rodilla",
+     "desde": "2026-04-29",
+     "vuelta_estimada": "finales de febrero de 2027",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
@@ -3017,16 +2976,16 @@
    },
    "lesionados": [
     {
-     "jugador": "Exequiel Palacios",
-     "lesion": "lesión en los isquiotibiales",
+     "jugador": "Darnell Furlong",
+     "lesion": "lesión de rodilla",
      "desde": "2026-12-04",
      "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Darnell Furlong",
-     "lesion": "lesión de rodilla",
+     "jugador": "Exequiel Palacios",
+     "lesion": "lesión en los isquiotibiales",
      "desde": "2026-12-04",
      "vuelta_estimada": "finales de diciembre de 2026",
      "fuente": "SoccerNews",
@@ -3178,19 +3137,27 @@
    },
    "lesionados": [
     {
-     "jugador": "Ryan Gravenberch",
-     "lesion": "lesión en el talón/pie",
-     "desde": "2026-11-21",
-     "vuelta_estimada": "finales de diciembre de 2026",
+     "jugador": "Wataru Endo",
+     "lesion": "lesión muscular",
+     "desde": "2026-12-15",
+     "vuelta_estimada": "30 de enero de 2027 según FPL (SoccerNews: principios de enero)",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Conor Bradley",
-     "lesion": "lesión de rodilla",
-     "desde": "2026-01-08",
-     "vuelta_estimada": "ya entrena",
+     "jugador": "Virgil Van Dijk",
+     "lesion": "Lesión de rodilla",
+     "desde": "2026-12-08",
+     "vuelta_estimada": "Mid January 2027Next: Crystal Palace (H) · 16 Jan",
      "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Amara Nallo",
+     "lesion": "lesión en la pierna",
+     "desde": "2026-10-06",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "Auditoría 2026-12-30",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
@@ -3202,36 +3169,12 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Wataru Endo",
-     "lesion": "lesión muscular",
-     "desde": "2026-12-15",
-     "vuelta_estimada": "30 de enero de 2027 según FPL (SoccerNews: principios de enero)",
+     "jugador": "Conor Bradley",
+     "lesion": "lesión de rodilla",
+     "desde": "2026-01-08",
+     "vuelta_estimada": "ya entrena",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Vitezslav Jaros",
-     "lesion": "lesión grave de rodilla (ligamento cruzado)",
-     "desde": "2026-02-20",
-     "vuelta_estimada": "objetivo: recuperar forma/entrenar en enero de 2027; sin fecha firme",
-     "fuente": "Football Edge Lab (datos Fantasy Premier League)",
-     "url": "https://www.thisisanfield.com/2026/12/liverpool-team-news-vs-aston-villa-dec-2026/"
-    },
-    {
-     "jugador": "Amara Nallo",
-     "lesion": "lesión en la pierna",
-     "desde": "2026-10-06",
-     "vuelta_estimada": "principios de enero de 2027",
-     "fuente": "Auditoría 2026-12-30",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Bradley Barcola",
-     "lesion": "se retiró lesionado ante el Aston Villa; sin diagnóstico publicado",
-     "desde": "2026-12-30",
-     "vuelta_estimada": "sin plazo, parte del club pendiente",
-     "fuente": "This Is Anfield",
-     "url": "https://www.thisisanfield.com/2026/12/aston-villa-2-5-liverpool-reds-come-back-to-finish-2026-in-style/"
     }
    ]
   },
@@ -3360,6 +3303,22 @@
     }
    },
    "lesionados": [
+    {
+     "jugador": "Mason Mount",
+     "lesion": "Molestias físicas",
+     "desde": "2026-12-29",
+     "vuelta_estimada": "Late January 2027Next: CF Villarreal (A) · 27 Jan",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Matheus Cunha",
+     "lesion": "Enfermedad",
+     "desde": "2026-12-27",
+     "vuelta_estimada": "Early January 2027Next: Newcastle United (H) · 7 Jan",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
     {
      "jugador": "Leny Yoro",
      "lesion": "lesión en los isquiotibiales",
@@ -3543,10 +3502,10 @@
    },
    "lesionados": [
     {
-     "jugador": "Chris Wood",
-     "lesion": "lesión en los isquiotibiales",
-     "desde": "2026-12-18",
-     "vuelta_estimada": "principios de enero de 2027 (FPL: 5 de enero)",
+     "jugador": "Dan Ndoye",
+     "lesion": "Lesión de cadera",
+     "desde": "2026-12-31",
+     "vuelta_estimada": "Late January 2027Next: Chelsea (A) · 30 Jan",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
@@ -3626,10 +3585,26 @@
    },
    "lesionados": [
     {
-     "jugador": "Granit Xhaka",
-     "lesion": "lesión muscular en la pantorrilla",
-     "desde": "2026-11-08",
-     "vuelta_estimada": "principios de enero de 2027",
+     "jugador": "Habib Diarra",
+     "lesion": "Golpe",
+     "desde": "2027-01-01",
+     "vuelta_estimada": "Mid January 2027Next: Chelsea (A) · 16 Jan",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Dayann Methalie",
+     "lesion": "Golpe",
+     "desde": "2027-01-01",
+     "vuelta_estimada": "Mid January 2027Next: Chelsea (A) · 16 Jan",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Thomas Meunier",
+     "lesion": "Lesión muscular",
+     "desde": "2026-12-27",
+     "vuelta_estimada": "Early January 2027Next: Liverpool (H) · 5 Jan",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
@@ -3642,6 +3617,14 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
+     "jugador": "Alan Browne",
+     "lesion": "lesión de tobillo",
+     "desde": "2026-12-15",
+     "vuelta_estimada": "mediados de enero de 2027",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
      "jugador": "Chemsdine Talbi",
      "lesion": "lesión en los isquiotibiales",
      "desde": "2026-12-13",
@@ -3650,18 +3633,18 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Romaine Mundle",
-     "lesion": "lesión de rodilla",
-     "desde": "2026-09-10",
-     "vuelta_estimada": "principios de enero de 2027 (FPL: 2 de enero)",
+     "jugador": "Granit Xhaka",
+     "lesion": "lesión muscular en la pantorrilla",
+     "desde": "2026-11-08",
+     "vuelta_estimada": "principios de enero de 2027",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Alan Browne",
-     "lesion": "lesión de tobillo",
-     "desde": "2026-12-15",
-     "vuelta_estimada": "mediados de enero de 2027",
+     "jugador": "Romaine Mundle",
+     "lesion": "lesión de rodilla",
+     "desde": "2026-09-10",
+     "vuelta_estimada": "principios de enero de 2027 (FPL: 2 de enero)",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     }
@@ -3743,14 +3726,6 @@
    },
    "lesionados": [
     {
-     "jugador": "Sávio",
-     "lesion": "lesión muscular en los isquiotibiales",
-     "desde": "2026-11-21",
-     "vuelta_estimada": "finales de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
      "jugador": "Tosin Adarabioyo",
      "lesion": "lesión en la pantorrilla",
      "desde": "2026-12-18",
@@ -3759,12 +3734,20 @@
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
-     "jugador": "Martin Dubravka",
-     "lesion": "lesión de rodilla",
-     "desde": "2026-12-28",
-     "vuelta_estimada": "3 de enero de 2027",
-     "fuente": "Football Edge Lab (datos Fantasy Premier League)",
-     "url": "https://footballedgelab.com/premier-league/injuries"
+     "jugador": "Sávio",
+     "lesion": "lesión muscular en los isquiotibiales",
+     "desde": "2026-11-21",
+     "vuelta_estimada": "finales de enero de 2027",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
+    },
+    {
+     "jugador": "Mykhailo Mudryk",
+     "lesion": "lesión de tobillo",
+     "desde": "2026-09-10",
+     "vuelta_estimada": "principios de enero de 2027",
+     "fuente": "SoccerNews",
+     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
     },
     {
      "jugador": "Xavi Simons",
@@ -3781,22 +3764,6 @@
      "vuelta_estimada": "mediados de enero de 2027",
      "fuente": "SoccerNews",
      "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Mykhailo Mudryk",
-     "lesion": "lesión de tobillo",
-     "desde": "2026-09-10",
-     "vuelta_estimada": "principios de enero de 2027",
-     "fuente": "SoccerNews",
-     "url": "https://www.soccernews.com/soccer-stats/english-premier-league/injuries-suspensions/"
-    },
-    {
-     "jugador": "Brandon Austin",
-     "lesion": "lesión en la pantorrilla",
-     "desde": "2026-12-29",
-     "vuelta_estimada": null,
-     "fuente": "Football Edge Lab (datos Fantasy Premier League)",
-     "url": "https://footballedgelab.com/premier-league/injuries"
     }
    ]
   },

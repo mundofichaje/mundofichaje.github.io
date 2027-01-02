@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/tammy-abraham-coventry-city.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T08:09:00+01:00</news:publication_date>
+      <news:title>Lampard quiere rescatar a Tammy Abraham: el Coventry va a por el delantero al que el Villa ha abierto la puerta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/chido-obi-manchester-united.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T08:09:00+01:00</news:publication_date>
+      <news:title>Oficial: el Manchester United corta la cesión de Chido Obi en el Willem II y lo trae de vuelta a Carrington</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/harvey-elliott-hull-city.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -105,46 +121,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mundofichaje.github.io/noticia/jj-gabriel-real-madrid.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
-      <news:title>JJ Gabriel ya es del Real Madrid: quinta academia con 16 años y contrato hasta 2029</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/andoni-gorosabel-sevilla.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
-      <news:title>Gorosabel, la vía rápida que estudia el Sevilla para tapar el agujero del lateral derecho</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/rio-ngumoha-bayern.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
-      <news:title>El Bayern mueve ficha por Rio Ngumoha y abre contacto directo con el Liverpool</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/marcos-senesi-salida-tottenham.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
-      <news:title>Senesi, seis meses después: el fichaje gratis que ya escucha ofertas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/endrick-milan.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T00:00:00+00:00</news:publication_date>
-      <news:title>Una fractura en el pie cierra la salida de Endrick en enero y deja al Milan esperando al verano</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mundofichaje.github.io/noticia/andre-napoli.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -246,62 +222,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
       <news:title>Vitinha entra en la recta final hacia el Cagliari: cesión con obligación de compra de 5 millones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/faitout-maouassa-angers.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Maouassa convence a prueba en Angers y Boissier ya lo da por fichado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/vinicius-junior-arsenal.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Vinícius Júnior, entre el Manchester United y el Arsenal: rumor de verano con enero frenado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/gleison-bremer-liverpool.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Liverpool y Tottenham preguntan por Bremer y la Juventus cierra la puerta para enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/igor-matanovic-bayern.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Bayern y United se fijan en Matanović, el goleador que el Friburgo no quiere soltar en enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/marcus-rashford-bayern-munich.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Pochettino frena el Bayern-Rashford: «Es nuestro jugador»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/jeremie-frimpong-borussia-dortmund.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Frimpong se enfría para el Dortmund: su plan pasa por seguir en el Liverpool</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/federico-chiesa-roma.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T08:09:00+01:00</news:publication_date>
-      <news:title>Chiesa marca con el Liverpool y la Roma se enfría: ofrecido, pero fuera de su lista</news:title>
     </news:news>
   </url>
   <url>

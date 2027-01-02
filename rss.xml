@@ -7,6 +7,24 @@
     <description>Rumores, oficiales y última hora del mercado</description>
     <language>es</language>
     <item>
+      <title>El Forest ofrece 20 millones por Leif Davis y el Ipswich cierra la puerta: habrá segunda oferta</title>
+      <link>https://mundofichaje.github.io/noticia/leif-davis-nottingham-forest.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/leif-davis-nottingham-forest.html</guid>
+      <pubDate>Sat, 02 Jan 2027 11:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>El Ipswich Town ha rechazado la primera oferta del Nottingham Forest por Leif Davis: 20 millones de libras más variables, presentada el 1 de enero, el primer día del mercado. The Athletic adelantó el rechazo y talkSPORT añade que el Forest prepara una segunda propuesta. Davis, lateral izquierdo de…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Leif_Davis_2024.jpg/1280px-Leif_Davis_2024.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>El Arsenal pregunta por Alex Scott y el Bournemouth responde con un precio: 100 millones de libras</title>
+      <link>https://mundofichaje.github.io/noticia/alex-scott-arsenal.html</link>
+      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/alex-scott-arsenal.html</guid>
+      <pubDate>Sat, 02 Jan 2027 11:09:00 +0100</pubDate>
+      <category>Premier League</category>
+      <description>El Arsenal ha preguntado al Bournemouth por Alex Scott en los últimos días y se ha colocado como rival serio del Chelsea por el centrocampista inglés, de 23 años. El Bournemouth mantiene su oferta de renovación sobre la mesa, Scott no la ha firmado y el club solo se plantearía vender en enero ante…</description>
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Alex_Scott_09052026_%285%29.jpg/1280px-Alex_Scott_09052026_%285%29.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Lampard quiere rescatar a Tammy Abraham: el Coventry va a por el delantero al que el Villa ha abierto la puerta</title>
       <link>https://mundofichaje.github.io/noticia/tammy-abraham-coventry-city.html</link>
       <guid isPermaLink="true">https://mundofichaje.github.io/noticia/tammy-abraham-coventry-city.html</guid>
@@ -437,24 +455,6 @@
       <category>Premier League</category>
       <description>El Nottingham Forest hizo una aproximación formal al Sporting CP y negocia directamente por Maxi Araújo, carrilero izquierdo uruguayo de 26 años. El paquete del Forest llegaría hasta 40 millones de libras y el Sporting pide más para dejarlo salir en enero, con cifras que varían entre versiones; su…</description>
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Derby_de_Lisboa_Kick-off.jpg/1280px-Derby_de_Lisboa_Kick-off.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Oficial: Lucca ya es del Genoa, cedido por el Napoli y con el 23 a la espalda</title>
-      <link>https://mundofichaje.github.io/noticia/lorenzo-lucca-genoa.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/lorenzo-lucca-genoa.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>Oficial: el Genoa anunció la cesión de Lucca con opción de compra y contraopción del Napoli, firma en Villa Rostan, reconocimiento médico ya hecho y dorsal 23. Las cifras publicadas en Italia son 30 millones de opción y 31,5 de contraopción.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lorenzo_Lucca_Pisa.jpg/1280px-Lorenzo_Lucca_Pisa.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Oficial: Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más</title>
-      <link>https://mundofichaje.github.io/noticia/mario-hermoso-roma-renovacion.html</link>
-      <guid isPermaLink="true">https://mundofichaje.github.io/noticia/mario-hermoso-roma-renovacion.html</guid>
-      <pubDate>Wed, 30 Dec 2026 20:09:00 +0100</pubDate>
-      <category>Serie A</category>
-      <description>La Roma anunció oficialmente el 30 de diciembre de 2026 la renovación de Mario Hermoso hasta 2028, con opción a un año más; el central suma 68 partidos y 9 goles con el club desde 2024.</description>
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Stadio_Olimpico_di_Roma_before_the_match_AS_Roma_vs_HJK_Helsinki_%282022%29.jpg/1280px-The_Stadio_Olimpico_di_Roma_before_the_match_AS_Roma_vs_HJK_Helsinki_%282022%29.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

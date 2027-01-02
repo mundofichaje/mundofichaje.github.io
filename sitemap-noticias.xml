@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mundofichaje.github.io/noticia/leif-davis-nottingham-forest.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:09:00+01:00</news:publication_date>
+      <news:title>El Forest ofrece 20 millones por Leif Davis y el Ipswich cierra la puerta: habrá segunda oferta</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mundofichaje.github.io/noticia/alex-scott-arsenal.html</loc>
+    <news:news>
+      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:09:00+01:00</news:publication_date>
+      <news:title>El Arsenal pregunta por Alex Scott y el Bournemouth responde con un precio: 100 millones de libras</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mundofichaje.github.io/noticia/tammy-abraham-coventry-city.html</loc>
     <news:news>
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
@@ -174,54 +190,6 @@
       <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T14:09:00+01:00</news:publication_date>
       <news:title>La Juventus contacta con el City por Aït-Nouri: quiere cesión y el City prefiere vender</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/sergi-canos-salida-valencia.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
-      <news:title>Sergi Canós, rescisión acordada con el Valencia para hacer sitio al nueve</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/kenan-yildiz-arsenal.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
-      <news:title>Yıldız y el PSG: contacto abierto y todavía ninguna oferta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/jean-philippe-mateta-manchester-united.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
-      <news:title>Mateta mira a Old Trafford y el Palace cierra la puerta con llave</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/nico-schlotterbeck-manchester-united.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
-      <news:title>Schlotterbeck tiene precio de portazo: más de 80 millones o nada en enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/ludovic-ajorque-olympique-lyon.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
-      <news:title>El Lyon busca un nueve y pone los ojos en Ajorque, el gigante del Brest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mundofichaje.github.io/noticia/vitinha-cagliari.html</loc>
-    <news:news>
-      <news:publication><news:name>Mundo Fichaje</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T11:09:00+01:00</news:publication_date>
-      <news:title>Vitinha entra en la recta final hacia el Cagliari: cesión con obligación de compra de 5 millones</news:title>
     </news:news>
   </url>
   <url>
